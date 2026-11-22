@@ -1851,26 +1851,32 @@
           <div class="pearl-tile bg-white border border-slate-200 p-6 sm:p-8">
             <h3 class="text-lg font-bold text-slate-900 mb-4 font-['Inter_Tight']">Direct Inquiry &amp; Technical Collaboration Portal</h3>
 
-            <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+            <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4 relative">
+              <!-- Invisible spam honeypot field (kept out of tab order & screen readers) -->
+              <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none;" aria-hidden="true">
+                <label for="contact-website">Leave this field blank</label>
+                <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off" value="">
+              </div>
+
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label for="contact-name" class="block text-xs font-semibold text-slate-700 mb-1">Your Full Name</label>
-                  <input type="text" id="contact-name" required placeholder="Alex Vance / Dr. Sarah Lin" class="form-input text-sm">
+                  <input type="text" id="contact-name" name="name" required minlength="2" maxlength="120" autocomplete="name" placeholder="Alex Vance / Dr. Sarah Lin" class="form-input text-sm">
                 </div>
                 <div>
                   <label for="contact-email" class="block text-xs font-semibold text-slate-700 mb-1">Official / Work Email</label>
-                  <input type="email" id="contact-email" required placeholder="name@agency.gov / name@company.com" class="form-input text-sm">
+                  <input type="email" id="contact-email" name="email" required maxlength="254" autocomplete="email" placeholder="name@agency.gov / name@company.com" class="form-input text-sm">
                 </div>
               </div>
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label for="contact-org" class="block text-xs font-semibold text-slate-700 mb-1">Organization / Agency</label>
-                  <input type="text" id="contact-org" required placeholder="e.g. Regional Park District, Watershed Council, Engineering Team" class="form-input text-sm">
+                  <input type="text" id="contact-org" name="org" required minlength="2" maxlength="160" autocomplete="organization" placeholder="e.g. Regional Park District, Watershed Council, Engineering Team" class="form-input text-sm">
                 </div>
                 <div>
                   <label for="contact-type" class="block text-xs font-semibold text-slate-700 mb-1">Collaboration Objective</label>
-                  <select id="contact-type" class="form-select text-sm">
+                  <select id="contact-type" name="type" class="form-select text-sm">
                     <option value="testbed-demo">Park, Ag or Backcountry Mesh Pilot / Field Testbed</option>
                     <option value="grant-research">Open-Source &amp; Cloud Grant / Research Inquiry (NLnet, Google, NSF)</option>
                     <option value="afwerx-teaming">SBIR / STTR &amp; R&amp;D Subcontracting</option>
@@ -1882,7 +1888,7 @@
 
               <div>
                 <label for="contact-scope" class="block text-xs font-semibold text-slate-700 mb-1">Mission Requirements / Project Details</label>
-                <textarea id="contact-scope" rows="4" required placeholder="Outline your operational context (e.g., node count, target frequency, sensor streams, deployment timeline)..." class="form-input text-sm"></textarea>
+                <textarea id="contact-scope" name="scope" rows="4" required minlength="10" maxlength="4000" placeholder="Outline your operational context (e.g., node count, target frequency, sensor streams, deployment timeline)..." class="form-input text-sm"></textarea>
               </div>
 
               <div class="flex items-center justify-between pt-2">
@@ -1894,12 +1900,27 @@
               </div>
 
               <!-- Live Submission Confirmation Banner -->
-              <div id="contact-feedback" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs">
-                <div class="flex items-center gap-2 font-bold mb-1">
-                  <i data-lucide="check-circle" class="w-4 h-4 text-emerald-600"></i>
-                  Inquiry Successfully Transmitted to 49Caliber Operations
+              <div id="contact-feedback" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs">
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <div class="flex items-center gap-2 font-bold">
+                    <i data-lucide="check-circle" class="w-4 h-4 text-emerald-600"></i>
+                    Inquiry Sent to 49Caliber Operations
+                  </div>
+                  <span id="contact-ref-id" class="font-mono font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded"></span>
                 </div>
-                <span>Your configuration and mission parameters have been logged. An engineering lead will reply with relevant technical datasheets and contracting documents within 24 hours.</span>
+                <p class="leading-relaxed">Your message has been delivered to <span class="font-semibold">jthreet@49caliber.com</span> and logged with your reference ID above. An engineering lead will respond within 24 business hours.</p>
+                <button type="button" onclick="resetContactForm()" class="mt-2.5 text-[11px] font-semibold text-emerald-800 underline hover:text-emerald-950">
+                  Send another inquiry
+                </button>
+              </div>
+
+              <!-- Honest Delivery Error Banner -->
+              <div id="contact-error" class="hidden mt-4 p-4 rounded-xl bg-red-50 border border-red-200 text-red-900 text-xs" role="alert">
+                <div class="flex items-center gap-2 font-bold mb-1">
+                  <i data-lucide="alert-circle" class="w-4 h-4 text-red-600"></i>
+                  Unable to Complete Transmission
+                </div>
+                <p id="contact-error-text" class="leading-relaxed"></p>
               </div>
             </form>
           </div>
@@ -2022,9 +2043,6 @@
       </div>
     </div>
   </footer>
-
-  <!-- State persistence shim component -->
-  <api-shim></api-shim>
 
   <script>
     // ==========================================
@@ -3274,35 +3292,128 @@ MODELED RF & TELEMETRY METRICS:
     }
 
     // ==========================================
-    // CONTACT & COLLABORATION FORM
+    // CONTACT & COLLABORATION FORM (FIRST-PARTY API + RESEND)
     // ==========================================
-    function handleContactSubmit(e) {
-      e.preventDefault();
-      const name = document.getElementById('contact-name').value;
-      const email = document.getElementById('contact-email').value;
-      const org = document.getElementById('contact-org').value;
-      const type = document.getElementById('contact-type').value;
-      const scope = document.getElementById('contact-scope').value;
+    function resolveCollaborateEndpoint() {
+      const host = (window.location && window.location.hostname ? window.location.hostname : '').toLowerCase();
+      if (host === 'caliber-labs.web.app' || host === 'caliber-labs.firebaseapp.com') {
+        return '/api/collaborate';
+      }
+      return 'https://caliber-labs.web.app/api/collaborate';
+    }
 
-      currentAppState.savedInquiry = {
-        name, email, org, type, scope, timestamp: new Date().toISOString()
-      };
+    function setContactSubmitButtonState(mode) {
+      const submitBtn = document.getElementById('btn-submit-contact');
+      if (!submitBtn) return;
+
+      if (mode === 'sending') {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i data-lucide="loader-2" class="w-4 h-4 animate-spin"></i> Transmitting...';
+        submitBtn.className = "btn-primary-coastal text-sm py-2.5 px-6 opacity-80 cursor-wait";
+      } else if (mode === 'sent') {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i data-lucide="check" class="w-4 h-4"></i> Inquiry Sent';
+        submitBtn.className = "btn-secondary-coastal text-sm py-2.5 px-6 opacity-80 cursor-default";
+      } else {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<i data-lucide="send" class="w-4 h-4"></i> Send Collaboration Inquiry';
+        submitBtn.className = "btn-primary-coastal text-sm py-2.5 px-6";
+      }
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function resetContactForm() {
+      const form = document.getElementById('contact-form');
+      const feedback = document.getElementById('contact-feedback');
+      const errorBox = document.getElementById('contact-error');
+      if (form) form.reset();
+      if (feedback) feedback.classList.add('hidden');
+      if (errorBox) errorBox.classList.add('hidden');
+      setContactSubmitButtonState('idle');
+    }
+
+    async function handleContactSubmit(e) {
+      e.preventDefault();
 
       const feedback = document.getElementById('contact-feedback');
-      if (feedback) {
-        feedback.classList.remove('hidden');
-        feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      }
+      const errorBox = document.getElementById('contact-error');
+      const errorText = document.getElementById('contact-error-text');
+      const refBadge = document.getElementById('contact-ref-id');
 
-      const submitBtn = document.getElementById('btn-submit-contact');
-      if (submitBtn) {
-        submitBtn.innerHTML = '<i data-lucide="check" class="w-4 h-4"></i> Inquiry Logged';
-        submitBtn.disabled = true;
-        submitBtn.className = "btn-secondary-coastal text-sm py-2.5 px-6 opacity-75 cursor-default";
-        if (window.lucide) window.lucide.createIcons();
-      }
+      if (feedback) feedback.classList.add('hidden');
+      if (errorBox) errorBox.classList.add('hidden');
 
-      persistAppState();
+      const payload = {
+        name: (document.getElementById('contact-name').value || '').trim(),
+        email: (document.getElementById('contact-email').value || '').trim(),
+        org: (document.getElementById('contact-org').value || '').trim(),
+        type: document.getElementById('contact-type').value || 'general-inquiry',
+        scope: (document.getElementById('contact-scope').value || '').trim(),
+        website: (document.getElementById('contact-website')?.value || '').trim(),
+      };
+
+      setContactSubmitButtonState('sending');
+
+      try {
+        const response = await fetch(resolveCollaborateEndpoint(), {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+
+        let data = {};
+        try {
+          data = await response.json();
+        } catch {
+          data = {};
+        }
+
+        if (!response.ok || !data.ok) {
+          const message =
+            (data && data.error) ||
+            'Unable to send inquiry right now. Please try again or email jthreet@49caliber.com directly.';
+          if (errorText) errorText.textContent = message;
+          if (errorBox) {
+            errorBox.classList.remove('hidden');
+            errorBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+          setContactSubmitButtonState('idle');
+          return;
+        }
+
+        currentAppState.savedInquiry = {
+          referenceId: data.referenceId || null,
+          name: payload.name,
+          email: payload.email,
+          org: payload.org,
+          type: payload.type,
+          timestamp: data.submittedAt || new Date().toISOString(),
+        };
+        persistAppState();
+
+        if (refBadge) {
+          refBadge.textContent = data.referenceId ? `Ref: ${data.referenceId}` : 'Delivered';
+        }
+        const form = document.getElementById('contact-form');
+        if (form) form.reset();
+
+        if (feedback) {
+          feedback.classList.remove('hidden');
+          feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+        setContactSubmitButtonState('sent');
+      } catch (_err) {
+        if (errorText) {
+          errorText.textContent =
+            'Network error reaching 49Caliber API. Please verify your connection or email jthreet@49caliber.com directly.';
+        }
+        if (errorBox) {
+          errorBox.classList.remove('hidden');
+          errorBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+        setContactSubmitButtonState('idle');
+      }
     }
 
     function downloadCapabilitySummary() {
