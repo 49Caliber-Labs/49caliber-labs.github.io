@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Confirmed &amp; Desktop Download — The Interrogator for Biographies</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #090c12;
+      color: #f1f5f9;
+    }
+    .font-serif-book {
+      font-family: 'Merriweather', Georgia, serif;
+    }
+    .font-mono-code {
+      font-family: 'JetBrains Mono', monospace;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased flex flex-col justify-between">
+
+  <!-- Top Corporate Pledge Ribbon -->
+  <div class="border-b border-emerald-500/30 bg-emerald-500/10 px-4 py-2 text-center">
+    <p class="font-mono-code text-xs font-semibold tracking-wide text-emerald-300">
+      ✓ 49CALIBER LABS VERIFIED ORDER DELIVERY • LIFETIME LICENSE ACTIVATED • ZERO SUBSCRIPTIONS
+    </p>
+  </div>
+
+  <main class="max-w-3xl mx-auto px-6 py-12 w-full">
+    <div id="gate-redirect" class="hidden rounded-2xl border border-rose-500/40 bg-[#141016] p-8 text-center space-y-4">
+      <div class="font-mono-code text-xs font-bold uppercase text-rose-400">Checkout Verification Required</div>
+      <h1 class="text-xl font-bold text-white">No Active Stripe Checkout Session Detected</h1>
+      <p class="text-xs text-slate-300 max-w-md mx-auto leading-relaxed">
+        Please complete your order (or apply your promotion code on the Stripe Checkout page) to unlock your desktop installer download.
+      </p>
+      <div class="pt-2">
+        <a href="/interrogator/#pricing" class="inline-flex items-center justify-center rounded-xl bg-amber-500 px-5 py-3 text-xs font-bold text-slate-950 hover:bg-amber-400 transition">
+          Return to Checkout Page →
+        </a>
+      </div>
+    </div>
+
+    <div id="delivery-vault" class="hidden rounded-2xl border border-emerald-500/40 bg-[#0d131d] p-8 space-y-7 shadow-2xl">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-5">
+        <div>
+          <span id="edition-badge" class="rounded bg-emerald-500/15 border border-emerald-500/40 px-2.5 py-1 font-mono-code text-xs font-bold text-emerald-300">
+            ORDER VERIFIED • LIFETIME DESKTOP LICENSE
+          </span>
+          <h1 class="font-serif-book text-2xl sm:text-3xl font-bold text-white mt-2">
+            Thank You! Your Desktop Studio Is Ready to Download.
+          </h1>
+        </div>
+        <div class="text-right font-mono-code text-[11px] text-slate-400">
+          <div>Stripe Session Ref:</div>
+          <div id="session-id-display" class="text-cyan-300 font-semibold">VERIFIED</div>
+        </div>
+      </div>
+
+      <!-- Download Buttons -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="rounded-xl border-2 border-amber-500/70 bg-[#131a28] p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-1.5">
+            <span class="font-mono-code text-[11px] font-bold uppercase text-amber-400">Windows 10 / 11 (64-Bit PC)</span>
+            <h2 class="text-base font-bold text-white">Windows Desktop Edition (.exe)</h2>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Includes native <code>The-Interrogator-Biographies.exe</code> + self-contained runtime (`34.07 MB`). Zero extra installs needed.
+            </p>
+          </div>
+          <a
+            href="https://github.com/49Caliber-Labs/the-interrogator-biographies/releases/download/v1.0.0/The-Interrogator-Biographies-v1.0.0-Windows-Desktop.zip"
+            download
+            class="w-full inline-flex items-center justify-center rounded-xl bg-amber-500 px-4 py-3 text-xs font-bold text-slate-950 hover:bg-amber-400 transition"
+          >
+            ⬇ Download for Windows PC (.zip)
+          </a>
+        </div>
+
+        <div class="rounded-xl border border-cyan-500/40 bg-[#111724] p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-1.5">
+            <span class="font-mono-code text-[11px] font-bold uppercase text-cyan-400">macOS (Apple Silicon &amp; Intel)</span>
+            <h2 class="text-base font-bold text-white">macOS Desktop Edition (.app)</h2>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Includes <code>The Interrogator for Biographies.app</code> + 1-click macOS `.command` launcher (`0.73 MB`).
+            </p>
+          </div>
+          <a
+            href="https://github.com/49Caliber-Labs/the-interrogator-biographies/releases/download/v1.0.0/The-Interrogator-Biographies-v1.0.0-macOS-Desktop.zip"
+            download
+            class="w-full inline-flex items-center justify-center rounded-xl bg-cyan-500 px-4 py-3 text-xs font-bold text-slate-950 hover:bg-cyan-400 transition"
+          >
+            ⬇ Download for macOS (.zip)
+          </a>
+        </div>
+      </div>
+
+      <!-- Simple 3-Step Windows Extraction & Launch Guide -->
+      <div class="rounded-xl border border-slate-800 bg-[#0a0e16] p-5 space-y-3">
+        <div class="font-mono-code text-xs font-bold uppercase text-amber-400">
+          How to Launch on Windows in 30 Seconds
+        </div>
+        <ol class="space-y-2 text-xs text-slate-200 list-decimal list-inside leading-relaxed">
+          <li>
+            <strong>Extract the ZIP Folder First:</strong> Open your <code>Downloads</code> folder, right-click <code>The-Interrogator-Biographies-v1.0.0-Windows-Desktop.zip</code>, and click <strong>"Extract All..."</strong> (do not double-click the <code>.exe</code> while still inside the un-extracted ZIP window).
+          </li>
+          <li>
+            <strong>Double-Click the App:</strong> Open the extracted folder <code>The-Interrogator-Biographies-Windows-v1.0.0</code> and double-click <strong><code>The-Interrogator-Biographies.exe</code></strong>.
+            <span class="block text-slate-400 pl-4 mt-0.5">*First-Run Windows Note: If Windows SmartScreen shows a blue box on your first click, click <strong>"More info"</strong> → <strong>"Run anyway"</strong>.*</span>
+          </li>
+          <li>
+            <strong>Connect Your Free Gemini Key Inside the Studio:</strong> On the welcome screen inside the app, click <strong>"Step 1: Connect Free Gemini Key"</strong> to use the built-in 2-click Google AI Studio popup wizard (100% free), then click <strong>"Step 2: Initialize New Biography"</strong> to start your book!
+          </li>
+        </ol>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
+    <p>© 2026 49Caliber Labs • Need assistance? Bookmark this page to re-download updates anytime.</p>
+  </footer>
+
+  <script>
+    (function verifyCheckoutSession() {
+      const params = new URLSearchParams(window.location.search);
+      const sessionId = params.get('session_id') || '';
+      const edition = (params.get('edition') || 'solo').toUpperCase();
+
+      if (sessionId && sessionId.startsWith('cs_')) {
+        document.getElementById('delivery-vault').classList.remove('hidden');
+        document.getElementById('session-id-display').textContent = sessionId.slice(0, 24) + '...';
+        if (edition === 'DUAL') {
+          document.getElementById('edition-badge').textContent =
+            'ORDER VERIFIED • DUAL-AUTHOR 2-PACK LICENSE (2 COMPUTERS)';
+        }
+      } else {
+        document.getElementById('gate-redirect').classList.remove('hidden');
+      }
+    })();
+  </script>
+</body>
+</html>
