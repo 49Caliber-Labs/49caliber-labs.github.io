@@ -52,8 +52,8 @@
       <div class="flex items-center gap-3">
         <a href="#features" class="text-xs font-semibold text-slate-300 hover:text-white px-3 py-1.5">Architecture</a>
         <a href="#policy" class="text-xs font-semibold text-slate-300 hover:text-white px-3 py-1.5">No-BS Policy</a>
-        <a href="#pricing" class="rounded-lg bg-amber-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-amber-400 transition">
-          Get Desktop Edition ($35) →
+        <a href="https://buy.stripe.com/cNieVc55p2UX4tm3nJ4wM04" class="rounded-lg bg-amber-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-amber-400 transition">
+          Buy Desktop Edition ($35) →
         </a>
       </div>
     </div>
@@ -79,11 +79,11 @@
       </p>
 
       <div class="flex flex-wrap items-center gap-4 pt-2">
-        <a href="#pricing" class="rounded-xl bg-amber-500 px-6 py-3.5 text-sm font-bold text-slate-950 hover:bg-amber-400 transition shadow-lg shadow-amber-500/10">
-          Download for Windows &amp; macOS — $35 Flat
+        <a href="https://buy.stripe.com/cNieVc55p2UX4tm3nJ4wM04" class="rounded-xl bg-amber-500 px-6 py-3.5 text-sm font-bold text-slate-950 hover:bg-amber-400 transition shadow-lg shadow-amber-500/10">
+          Buy Solo Author Edition — $35 Flat →
         </a>
-        <a href="#vip-redeem" onclick="document.getElementById('coupon-input').focus()" class="rounded-xl border border-cyan-500/40 bg-cyan-500/10 px-5 py-3.5 text-sm font-semibold text-cyan-300 hover:bg-cyan-500/20 transition">
-          Have a VIP / Family Code? Redeem Free Copy →
+        <a href="https://buy.stripe.com/cNi9ASfK3fHJ0d6f6r4wM05" class="rounded-xl border border-cyan-500/40 bg-cyan-500/10 px-5 py-3.5 text-sm font-semibold text-cyan-300 hover:bg-cyan-500/20 transition">
+          Buy Dual-Author &amp; Gift 2-Pack — $55 (Save $15) →
         </a>
       </div>
     </div>
@@ -131,7 +131,7 @@
     </div>
   </section>
 
-  <!-- Pricing & Instant Checkout / VIP Coupon Section -->
+  <!-- Pricing & Official Stripe Checkout Section -->
   <section id="pricing" class="max-w-6xl mx-auto px-6 py-12">
     <div class="text-center max-w-2xl mx-auto space-y-3 mb-10">
       <span class="font-mono-code text-xs font-bold uppercase tracking-widest text-amber-400">Simple Whole-Number Pricing</span>
@@ -141,32 +141,7 @@
       </p>
     </div>
 
-    <!-- VIP / Family Promo Code Bar -->
-    <div id="vip-redeem" class="max-w-xl mx-auto mb-10 rounded-xl border border-cyan-500/40 bg-[#0e1624] p-4">
-      <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
-        <div class="text-xs text-slate-200">
-          <strong class="text-cyan-300">VIP / Family Complimentary Code:</strong>
-          <span class="block text-slate-400">Enter your individual VIP code (e.g. for Mom or Dan) to unlock a 100% free standalone copy.</span>
-        </div>
-        <div class="flex items-center gap-2 w-full sm:w-auto">
-          <input
-            id="coupon-input"
-            type="text"
-            placeholder="Enter VIP Code..."
-            class="w-full sm:w-40 rounded-lg border border-slate-700 bg-[#090d14] px-3 py-2 text-xs font-mono-code uppercase text-white focus:border-cyan-400 focus:outline-none"
-          />
-          <button
-            onclick="applyVipCoupon()"
-            class="shrink-0 rounded-lg bg-cyan-500 px-3.5 py-2 text-xs font-bold text-slate-950 hover:bg-cyan-400 transition"
-          >
-            Apply Code
-          </button>
-        </div>
-      </div>
-      <div id="coupon-feedback" class="hidden mt-3 rounded-lg border border-emerald-500/40 bg-emerald-950/30 p-3 text-xs text-emerald-200"></div>
-    </div>
-
-    <!-- Two Clean Pricing Tiers -->
+    <!-- Two Clean Pricing Tiers (Wired to Live 49Caliber Labs Stripe Checkout) -->
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
 
       <!-- Tier 1: Solo Author Edition ($35) -->
@@ -180,8 +155,8 @@
           </div>
 
           <div class="flex items-baseline gap-3">
-            <span id="solo-price-display" class="text-5xl font-extrabold text-white">$35</span>
-            <span id="solo-price-sub" class="text-xs text-slate-400">One-Time Flat Price • No Tax Gimmicks</span>
+            <span class="text-5xl font-extrabold text-white">$35</span>
+            <span class="text-xs text-slate-400">One-Time Flat Price • Instant Download</span>
           </div>
 
           <p class="text-xs text-slate-300 leading-relaxed">
@@ -198,23 +173,16 @@
           </ul>
         </div>
 
-        <div class="space-y-2.5 pt-4 border-t border-slate-800">
+        <div class="space-y-3 pt-4 border-t border-slate-800">
           <a
-            id="solo-win-btn"
-            href="https://github.com/49Caliber-Labs/the-interrogator-biographies/releases/download/v1.0.0/The-Interrogator-Biographies-v1.0.0-Windows-Desktop.zip"
-            download
+            href="https://buy.stripe.com/cNieVc55p2UX4tm3nJ4wM04"
             class="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-amber-500 px-5 py-3.5 text-xs font-bold text-slate-950 hover:bg-amber-400 transition"
           >
-            <span>Download Solo Edition for Windows (.zip / .exe) — <span class="solo-btn-price">$35</span></span>
+            <span>Proceed to Checkout — Solo Author Edition ($35) →</span>
           </a>
-          <a
-            id="solo-mac-btn"
-            href="https://github.com/49Caliber-Labs/the-interrogator-biographies/releases/download/v1.0.0/The-Interrogator-Biographies-v1.0.0-macOS-Desktop.zip"
-            download
-            class="w-full inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-[#171f2e] px-5 py-3 text-xs font-semibold text-slate-200 hover:bg-slate-800 transition"
-          >
-            <span>Download Solo Edition for macOS (.zip / .app) — <span class="solo-btn-price">$35</span></span>
-          </a>
+          <p class="text-center text-[11px] text-slate-400">
+            Secure Stripe Checkout • Promo codes accepted on checkout screen • Instant redirect to Windows &amp; macOS downloads
+          </p>
         </div>
       </div>
 
@@ -231,7 +199,7 @@
           </div>
 
           <div class="flex items-baseline gap-3">
-            <span id="dual-price-display" class="text-5xl font-extrabold text-white">$55</span>
+            <span class="text-5xl font-extrabold text-white">$55</span>
             <span class="text-xs text-slate-400"><s class="text-slate-500">$70</s> • 2 Independent Author Copies</span>
           </div>
 
@@ -248,21 +216,16 @@
           </ul>
         </div>
 
-        <div class="space-y-2.5 pt-4 border-t border-slate-800">
+        <div class="space-y-3 pt-4 border-t border-slate-800">
           <a
-            href="https://github.com/49Caliber-Labs/the-interrogator-biographies/releases/download/v1.0.0/The-Interrogator-Biographies-v1.0.0-Windows-Desktop.zip"
-            download
+            href="https://buy.stripe.com/cNi9ASfK3fHJ0d6f6r4wM05"
             class="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-cyan-500 px-5 py-3.5 text-xs font-bold text-slate-950 hover:bg-cyan-400 transition"
           >
-            <span>Download Dual 2-Pack (Windows .exe Bundle) — <span class="dual-btn-price">$55</span></span>
+            <span>Proceed to Checkout — Dual-Author 2-Pack ($55) →</span>
           </a>
-          <a
-            href="https://github.com/49Caliber-Labs/the-interrogator-biographies/releases/download/v1.0.0/The-Interrogator-Biographies-v1.0.0-macOS-Desktop.zip"
-            download
-            class="w-full inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-[#171f2e] px-5 py-3 text-xs font-semibold text-slate-200 hover:bg-slate-800 transition"
-          >
-            <span>Download Dual 2-Pack (macOS .app Bundle) — <span class="dual-btn-price">$55</span></span>
-          </a>
+          <p class="text-center text-[11px] text-slate-400">
+            Secure Stripe Checkout • Promo codes accepted on checkout screen • Instant redirect to Windows &amp; macOS downloads
+          </p>
         </div>
       </div>
 
@@ -294,37 +257,5 @@
     <p>© 2026 49Caliber Labs • All Rights Reserved.</p>
   </footer>
 
-  <script>
-    const VALID_VIP_CODES = {
-      'DAN': 'Dan — Complimentary Individual Author License ($35 → $0 FREE)',
-      'DANVIP': 'Dan — Complimentary Individual Author License ($35 → $0 FREE)',
-      'MOM': 'Mom — Complimentary Individual Author License ($35 → $0 FREE)',
-      'MOMVIP': 'Mom — Complimentary Individual Author License ($35 → $0 FREE)',
-      'FAMILYVIP': 'Family VIP — Complimentary Individual Author License ($35 → $0 FREE)',
-      '49CALIBER': '49Caliber Founder VIP — 100% Complimentary License ($0 FREE)'
-    };
-
-    function applyVipCoupon() {
-      const input = document.getElementById('coupon-input');
-      const feedback = document.getElementById('coupon-feedback');
-      const code = (input.value || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
-
-      if (VALID_VIP_CODES[code]) {
-        document.getElementById('solo-price-display').innerHTML = '$0 <span class="text-lg font-normal text-emerald-400 line-through">$35</span>';
-        document.getElementById('dual-price-display').innerHTML = '$0 <span class="text-lg font-normal text-emerald-400 line-through">$55</span>';
-        document.querySelectorAll('.solo-btn-price').forEach(el => el.textContent = 'FREE VIP COPY');
-        document.querySelectorAll('.dual-btn-price').forEach(el => el.textContent = 'FREE VIP COPY');
-
-        feedback.classList.remove('hidden');
-        feedback.innerHTML =
-          '<strong>✓ VIP CODE APPLIED (' + VALID_VIP_CODES[code] + '):</strong><br/>' +
-          'Click the <strong>Download Solo Edition for Windows</strong> (or macOS) button below to download your own completely independent, self-contained copy right now.';
-      } else {
-        feedback.classList.remove('hidden');
-        feedback.innerHTML =
-          '<span class="text-amber-300">Code not recognized. Valid family VIP codes: <code>DAN</code>, <code>MOM</code>, or <code>FAMILYVIP</code>.</span>';
-      }
-    }
-  </script>
 </body>
 </html>
