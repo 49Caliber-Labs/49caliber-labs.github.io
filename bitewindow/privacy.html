@@ -62,26 +62,27 @@
 <body>
   <span class="badge">Official Google Play &amp; Apple App Store Policy</span>
   <h1>BiteWindow Vector7 Privacy Policy</h1>
-  <p><strong>Effective Date:</strong> November 13, 2026<br>
-  <strong>Developer:</strong> 49Caliber Labs (Solano County, California)</p>
+  <p><strong>Effective Date:</strong> December 2, 2026<br>
+  <strong>Developer:</strong> 49Caliber Labs (Solano County, California)<br>
+  <strong>Package ID:</strong> <code>com.caliber49labs.bitewindow</code></p>
 
   <div class="box">
     <h3>Core Commitment: Zero Advertising, Zero User Data Monetization</h3>
-    <p>BiteWindow Vector7 was engineered by 49Caliber Labs for serious anglers and mariners. We operate on a strict, transparent <strong>One-Time Lifetime Purchase ($9.99 flat)</strong> with free lifetime updates, ZERO recurring subscriptions, and <strong>ABSOLUTELY NO ADS, NO TRACKERS, AND NO THIRD-PARTY MARKETING SDKs</strong>. We never sell, rent, or trade your data to marketing firms or data brokers.</p>
+    <p>BiteWindow Vector7 was engineered by 49Caliber Labs for serious anglers and mariners. We operate on a strict, transparent <strong>One-Time Lifetime Purchase ($10.00 flat)</strong> with free lifetime updates, ZERO recurring subscriptions, and <strong>ABSOLUTELY NO ADS, NO IN-APP TRACKERS, AND NO THIRD-PARTY MARKETING SDKs</strong>. We never sell, rent, or trade your data to marketing firms or data brokers.</p>
   </div>
 
   <h2>1. Data We Do NOT Collect</h2>
   <ul>
     <li><strong>No Account Sign-Ups:</strong> You do not need to register an email, password, or phone number to access all core bite window calculations.</li>
     <li><strong>No Secret GPS Tracking:</strong> Your device GPS coordinates are processed locally on your hardware to identify nearby USGS stations and solunar celestial angles. Your exact fishing spots ("Honey Holes") never leave your phone unless you explicitly trigger an off-grid LoRa broadcast.</li>
-    <li><strong>No Commercial Analytics or Telemetry:</strong> We do not track what you search, how many hours you fish, or what tackle you browse.</li>
+    <li><strong>No Commercial Analytics or Telemetry in Native App Builds:</strong> Native Android and iOS builds embed zero advertising or behavioral analytics SDKs.</li>
   </ul>
 
   <h2>2. Device Permissions &amp; Why They Are Requested</h2>
   <ul>
-    <li><strong>Precise &amp; Approximate Location (GPS):</strong> Used strictly on-device to center tactical nautical cartography, sort nearest USGS/NOAA telemetry gages, and scan local Bluetooth Low Energy (BLE) LoRa transceivers on Android. If denied, you can manually select any state, county, or waterbody offline.</li>
-    <li><strong>Bluetooth Low Energy (BLE GATT), USB-Serial OTG &amp; Connected-Device Foreground Service:</strong> Optional local radio bridge permissions used solely when pairing with a user-owned 915 MHz Meshtastic/MeshMule LoRa transceiver for off-grid telemetry.</li>
-    <li><strong>Local Storage &amp; IndexedDB:</strong> Saves your selected watershed, personal catch logs, waypoints, and offline forecast snapshots strictly on your device. Uninstalling removes all local data.</li>
+    <li><strong>Precise &amp; Approximate Location (GPS):</strong> Used strictly in the foreground on-device to center tactical nautical cartography and sort nearest public USGS/NOAA telemetry gages via encrypted HTTPS. If denied, you can manually select any state, county, or waterbody offline.</li>
+    <li><strong>Bluetooth Low Energy (BLE GATT) &amp; USB-Serial OTG:</strong> Optional local radio bridge permissions (with <code>neverForLocation</code> enforced on Android BLE scan) used solely when pairing with a user-owned 915 MHz Meshtastic/MeshMule LoRa transceiver for off-grid telemetry.</li>
+    <li><strong>Local Storage &amp; IndexedDB:</strong> Saves your selected watershed, personal catch logs, waypoints, and offline forecast snapshots strictly on your device. Uninstalling or clearing app storage permanently removes all local data.</li>
   </ul>
 
   <h2>3. Non-Commercial Bait &amp; Tackle Guidance</h2>
