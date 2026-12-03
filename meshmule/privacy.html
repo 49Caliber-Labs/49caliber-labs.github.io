@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | MeshMule-Core 915 MHz DTN &amp; SAR (49Caliber Labs)</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070b14;
+      --card: #0f172a;
+      --ink: #f8fafc;
+      --muted: #cbd5e1;
+      --border: #1e293b;
+      --accent: #34d399;
+      --link: #38bdf8;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    header {
+      background: #0b132b;
+      border-bottom: 3px solid var(--accent);
+      padding: 28px 20px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    main {
+      padding: 32px 20px 64px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+    }
+    h1 {
+      margin: 4px 0 6px;
+      font-size: 1.75rem;
+      color: #ffffff;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.15rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(52, 211, 153, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    p, li {
+      color: var(--muted);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    code {
+      background: #1e293b;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.88em;
+      color: #e2e8f0;
+    }
+    a {
+      color: var(--link);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: #94a3b8;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="meta">49Caliber Labs, Inc. &bull; Solano County, California &bull; Package ID: <code>com.caliber49labs.meshmule</code></div>
+      <h1>Privacy Policy: MeshMule-Core &bull; 915 MHz DTN &amp; SAR Utility</h1>
+      <div class="meta">Effective Date: December 2, 2026 &bull; Free Open-Source Utility (MIT License)</div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="card">
+        <span class="badge">100% Free Open-Source &bull; Zero Ads Ever &bull; Zero Subscriptions &bull; Zero Tracking</span>
+
+        <p>
+          <strong>49Caliber Labs, Inc.</strong> develops and distributes <strong>MeshMule-Core</strong> (<code>com.caliber49labs.meshmule</code>) as a free, MIT-licensed open-source 868/915 MHz LoRa / Meshtastic transceiver workbench, delay-tolerant citizen-science data-mule utility, distributed barometric phased-array solver, and GPS-denied canyon search-and-rescue (SAR) tool.
+        </p>
+
+        <h2>1. Zero Personal Data Collection &amp; Zero Advertising</h2>
+        <ul>
+          <li><strong>Zero Developer Server Tracking:</strong> 49Caliber Labs collects zero personal names, emails, phone numbers, advertising IDs, analytics events, or location histories from MeshMule-Core users.</li>
+          <li><strong>Zero Ads &amp; Zero Subscriptions:</strong> In accordance with 49Caliber Labs company policy, MeshMule-Core contains zero third-party advertising SDKs, zero behavioral trackers, and zero recurring subscriptions.</li>
+          <li><strong>Zero-Identity Citizen-Science Hashing:</strong> Environmental sensor frames harvested in the field (<code>0xA1</code> / <code>0xB2</code> 32-byte SipHash-2-4 authenticated packets) strip hardware MAC identifiers on-device using a one-way non-reversible witness hash and a random local token (<code>MULE-XXXX-XXXX</code>).</li>
+        </ul>
+
+        <h2>2. Hardware Permissions &amp; Strictly User-Initiated Operation</h2>
+        <ul>
+          <li><strong>Bluetooth Low Energy (<code>BLUETOOTH_SCAN</code> with <code>neverForLocation</code>, <code>BLUETOOTH_CONNECT</code>):</strong> Used strictly on-device when you tap <em>Bluetooth</em> to pair with local Meshtastic LoRa transceivers (ESP32-S3, nRF52840, Heltec, RAK, LILYGO, SenseCAP). Bluetooth scanning is never used to infer or track physical user location.</li>
+          <li><strong>USB-C Serial &amp; Local Wi-Fi HTTP:</strong> Used strictly when initiated by the operator to communicate with directly attached Meshtastic radio hardware.</li>
+          <li><strong>Coordinates &amp; Barometric Calculations:</strong> All barometric phased-array (&nabla;P), RF link tomography, and canyon SAR trilateration solvers execute 100% locally on your device. Coordinates or telemetry frames are transmitted over RF or exported to GeoJSON/CSV/agency endpoints strictly when explicitly triggered by you.</li>
+        </ul>
+
+        <h2>3. On-Device Storage &amp; Deletion</h2>
+        <p>
+          Harvested sensor envelopes, radio diagnostics snapshots, and optional custom collector gateway URLs are stored locally on your device in <code>IndexedDB</code> and <code>localStorage</code>. Clearing app storage or uninstalling MeshMule-Core immediately and permanently deletes all local state.
+        </p>
+
+        <h2>4. Source Code &amp; Compliance Contact</h2>
+        <p>
+          <strong>Publisher:</strong> 49Caliber Labs, Inc. (Solano County, California, USA)<br />
+          <strong>Open-Source Repository (MIT):</strong> <a href="https://github.com/49Caliber-Labs/MeshMule-core">https://github.com/49Caliber-Labs/MeshMule-core</a><br />
+          <strong>Support &amp; Compliance Email:</strong> <a href="mailto:jthreet@49caliber.com">jthreet@49caliber.com</a>
+        </p>
+      </div>
+
+      <footer>
+        &copy; 2026 49Caliber Labs, Inc. &bull; <a href="https://github.com/49Caliber-Labs/MeshMule-core">GitHub Repository</a> &bull; <a href="https://www.49caliber.com/privacy.html">Master Privacy Index</a>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
