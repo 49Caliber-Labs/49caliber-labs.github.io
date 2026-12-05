@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="provBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#131b2e" />
+      <stop offset="100%" stop-color="#080b12" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="18" fill="url(#provBg)" />
+
+  <!-- Studio Header Bar -->
+  <rect x="20" y="18" width="760" height="68" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="1.8" />
+  <rect x="36" y="30" width="236" height="20" rx="10" fill="#f59e0b" />
+  <text x="154" y="44" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="900" fill="#0f172a">WINDOWS (.EXE) + MACOS (.APP)</text>
+  <text x="36" y="72" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#ffffff" xml:space="preserve">The Provocateur  Fiction</text>
+
+  <rect x="536" y="30" width="228" height="44" rx="10" fill="#131c2e" stroke="#38bdf8" stroke-width="1.4" />
+  <text x="650" y="48" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#7dd3fc">INTEGRATED SCI-FI LAB</text>
+  <text x="650" y="65" text-anchor="middle" font-family="monospace" font-size="12" font-weight="900" fill="#ffffff" xml:space="preserve">The Theorist  Sci-Fi</text>
+
+  <!-- 3-Pane Desktop Studio Architecture -->
+  <!-- Left Pane: Canon Ledger -->
+  <rect x="20" y="102" width="228" height="270" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+  <text x="36" y="126" font-family="monospace" font-size="10.5" font-weight="900" fill="#38bdf8">LEFT PANE • STORY BIBLE</text>
+  <text x="36" y="148" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">12-Chapter Spine &amp; Lore</text>
+
+  <rect x="34" y="162" width="200" height="44" rx="8" fill="#1e293b" />
+  <text x="44" y="180" font-family="monospace" font-size="10" font-weight="700" fill="#7dd3fc">WORLD &amp; CANON RULES</text>
+  <text x="44" y="196" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Auto-extracted lore &amp; dates</text>
+
+  <rect x="34" y="214" width="200" height="44" rx="8" fill="#1e293b" />
+  <text x="44" y="232" font-family="monospace" font-size="10" font-weight="700" fill="#fbbf24">CAST DOSSIERS &amp; ARCS</text>
+  <text x="44" y="248" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Motivations, secrets &amp; voices</text>
+
+  <rect x="34" y="266" width="200" height="44" rx="8" fill="#1e293b" />
+  <text x="44" y="284" font-family="monospace" font-size="10" font-weight="700" fill="#34d399">LOCAL AUTHOR VAULT</text>
+  <text x="44" y="300" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Rolling 25-snapshot backups</text>
+
+  <text x="36" y="352" font-family="monospace" font-size="10" font-weight="700" fill="#94a3b8">100% Local Disk (.md / .json)</text>
+
+  <!-- Center Pane: Gentle Story Archivist & Manuscript -->
+  <rect x="262" y="102" width="276" height="270" rx="12" fill="#131c2e" stroke="#f59e0b" stroke-width="1.8" />
+  <text x="278" y="126" font-family="monospace" font-size="10.5" font-weight="900" fill="#fbbf24">CENTER • GENTLE ARCHIVIST</text>
+  <text x="278" y="148" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Persistent Muse &amp; Fact-Check</text>
+
+  <rect x="276" y="162" width="248" height="58" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1" />
+  <text x="288" y="180" font-family="monospace" font-size="10" font-weight="700" fill="#fde68a">✓ CANON &amp; REAL-WORLD CHECK</text>
+  <text x="288" y="196" font-family="Arial, sans-serif" font-size="10.5" fill="#e2e8f0">Flags timeline drift &amp; real-world</text>
+  <text x="288" y="210" font-family="Arial, sans-serif" font-size="10.5" fill="#e2e8f0">anachronisms gently as you talk</text>
+
+  <rect x="276" y="230" width="248" height="54" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1" />
+  <text x="288" y="248" font-family="monospace" font-size="10" font-weight="700" fill="#7dd3fc">✦ OPTIONAL "WHAT-IF" SPARKS</text>
+  <text x="288" y="264" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Rooted strictly in your Story Bible</text>
+  <text x="288" y="277" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">when you ask for inspiration</text>
+
+  <rect x="276" y="294" width="248" height="62" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="288" y="312" font-family="monospace" font-size="10" font-weight="700" fill="#6ee7b7">21 VOICES • STAGED DIFF GUARD</text>
+  <text x="288" y="328" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Streams prose live; never overwrites</text>
+  <text x="288" y="343" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">your draft without side-by-side approval</text>
+
+  <!-- Right Pane: Continuity, Clues & 6x9 Typesetter -->
+  <rect x="552" y="102" width="228" height="270" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="1.5" />
+  <text x="568" y="126" font-family="monospace" font-size="10.5" font-weight="900" fill="#34d399">RIGHT • CONTINUITY STUDIO</text>
+  <text x="568" y="148" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">POV Lock, Clues &amp; Print</text>
+
+  <rect x="566" y="162" width="200" height="44" rx="8" fill="#1e293b" />
+  <text x="576" y="180" font-family="monospace" font-size="10" font-weight="700" fill="#6ee7b7">POV &amp; TENSE LOCK</text>
+  <text x="576" y="196" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Chapter-by-chapter voice guard</text>
+
+  <rect x="566" y="214" width="200" height="44" rx="8" fill="#1e293b" />
+  <text x="576" y="232" font-family="monospace" font-size="10" font-weight="700" fill="#fbbf24">CLUE &amp; PAYOFF LEDGER</text>
+  <text x="576" y="248" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Tracks planted vs. paid-off threads</text>
+
+  <rect x="566" y="266" width="200" height="44" rx="8" fill="#1e293b" />
+  <text x="576" y="284" font-family="monospace" font-size="10" font-weight="700" fill="#7dd3fc">6"×9" KDP TYPESETTER</text>
+  <text x="576" y="300" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Drop-cap trade paperback export</text>
+
+  <text x="568" y="352" font-family="monospace" font-size="10" font-weight="700" fill="#6ee7b7">Free Gemini Key Wizard Built In</text>
+
+  <!-- Bottom Pledge Footer -->
+  <rect x="20" y="388" width="760" height="92" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.6" />
+  <g font-family="Arial, sans-serif" font-size="13" font-weight="800">
+    <text x="42" y="420" fill="#fbbf24">✓ $10 Flat One-Time Desktop License (Windows + macOS)</text>
+    <text x="42" y="452" fill="#6ee7b7">✓ Lifetime Free Updates + Upcoming Mobile Companion Free</text>
+    <text x="458" y="420" fill="#ffffff">✓ Zero Subscriptions • Zero Ads Ever</text>
+    <text x="458" y="452" fill="#7dd3fc">✓ 100% Private Local-First Author Vault</text>
+  </g>
+</svg>
