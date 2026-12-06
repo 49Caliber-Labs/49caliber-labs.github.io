@@ -21,28 +21,178 @@
     <meta name="apple-mobile-web-app-title" content="NFL Pool" />
     <meta name="theme-color" content="#1b3a2b" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <title>NFL Football Pool</title>
+    <title>Branham Hills Legacy Edition NFL Pool | 49Caliber Labs</title>
     <meta name="description" content="40th Annual NFL Football Pool featuring zero-login straight-up mobile picks, legacy leaderboard matrix, automated weekly dispatches via Gmail, and global cross-browser sync." />
-    <meta property="og:title" content="NFL Football Pool" />
+    <meta property="og:title" content="Branham Hills Legacy Edition NFL Pool" />
     <meta property="og:description" content="40th Annual NFL Football Pool featuring zero-login straight-up mobile picks, legacy leaderboard matrix, automated weekly dispatches via Gmail, and global cross-browser sync." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700;800&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
     <script src="https://accounts.google.com/gsi/client" async defer></script>
-    <script type="module" crossorigin src="./assets/index-D1d0Mcv1.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-B5_fwpln.css">
   </head>
   <body>
     <div id="root"></div>
+    <div id="nfl-paywall-gate" style="display:none;min-height:100vh;background:#0d1f17;color:#f8fafc;font-family:'Inter',system-ui,sans-serif;padding:2rem 1.25rem;align-items:center;justify-content:center;">
+      <div style="max-width:640px;width:100%;background:#132a1f;border:1px solid rgba(245,158,11,0.4);border-radius:20px;padding:2rem;box-shadow:0 24px 48px rgba(0,0,0,0.45);">
+        <div style="display:inline-block;background:rgba(245,158,11,0.15);border:1px solid rgba(245,158,11,0.45);color:#fcd34d;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;">
+          49Caliber Labs &bull; Verified Commissioner &amp; Contender Access
+        </div>
+        <h1 style="font-size:1.75rem;font-weight:800;margin:0.85rem 0 0.5rem;line-height:1.2;color:#ffffff;">
+          Branham Hills Legacy Edition NFL Pool
+        </h1>
+        <p style="font-size:0.92rem;color:#cbd5e1;line-height:1.6;margin:0 0 1.4rem;">
+          Launching a league requires a verified one-time Commissioner License (<strong>$10 Standard &le;20 Contenders</strong> or <strong>$20 League &le;50 Contenders</strong> — zero ads, zero subscriptions). Invited contenders join free using the league link or code shared by their Commissioner.
+        </p>
+
+        <div id="gate-status-msg" style="display:none;margin-bottom:1rem;padding:0.75rem 1rem;border-radius:10px;background:rgba(220,38,38,0.16);border:1px solid rgba(248,113,113,0.4);color:#fecaca;font-size:0.82rem;"></div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0.75rem;margin-bottom:1rem;">
+          <a href="https://buy.stripe.com/5kQ14mcxR3Z16BubUf4wM01" style="display:flex;flex-direction:column;justify-content:space-between;background:#f59e0b;color:#0f172a;text-decoration:none;padding:0.95rem 1.1rem;border-radius:12px;font-weight:800;font-size:0.9rem;">
+            <span>Buy Standard Edition — $10</span>
+            <span style="font-size:0.74rem;font-weight:600;opacity:0.85;margin-top:3px;">Up to 20 Contenders &bull; Lifetime</span>
+          </a>
+          <a href="https://buy.stripe.com/4gMcN469tanp9NG3nJ4wM02" style="display:flex;flex-direction:column;justify-content:space-between;background:#10b981;color:#052e16;text-decoration:none;padding:0.95rem 1.1rem;border-radius:12px;font-weight:800;font-size:0.9rem;">
+            <span>Buy League Edition — $20</span>
+            <span style="font-size:0.74rem;font-weight:600;opacity:0.85;margin-top:3px;">Up to 50 Contenders &bull; Lifetime</span>
+          </a>
+        </div>
+
+        <div style="margin-bottom:1.25rem;">
+          <a href="../download.html" style="display:block;text-align:center;background:#091510;border:1px solid #2d5440;color:#fde68a;text-decoration:none;padding:0.8rem 1rem;border-radius:12px;font-weight:700;font-size:0.85rem;">
+            Already Purchased? Unlock Commissioner License via Email / Stripe Receipt &rarr;
+          </a>
+        </div>
+
+        <form id="invited-league-form" style="border-top:1px solid rgba(148,163,184,0.2);padding-top:1.1rem;">
+          <label for="invited-league-input" style="display:block;font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#94a3b8;margin-bottom:0.45rem;">
+            Invited Player? Enter Your Commissioner's League Code
+          </label>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+            <input id="invited-league-input" type="text" placeholder="e.g. SUNDAY-CREW-2026" required style="flex:1;min-width:180px;background:#091510;border:1px solid #335c47;color:#ffffff;padding:0.65rem 0.85rem;border-radius:10px;font-family:monospace;font-size:0.88rem;" />
+            <button type="submit" style="background:#1e4631;border:1px solid #3d7a5a;color:#ecfdf5;font-weight:700;font-size:0.85rem;padding:0.65rem 1.1rem;border-radius:10px;cursor:pointer;">
+              Join League Picks &rarr;
+            </button>
+          </div>
+        </form>
+
+        <div style="margin-top:1rem;text-align:center;font-size:0.76rem;color:#94a3b8;">
+          <a href="../index.html#nfl-pool-card" style="color:#cbd5e1;text-decoration:underline;">&larr; Back to 49Caliber Labs Store</a>
+        </div>
+      </div>
+    </div>
+
     <script>
-      if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-        window.addEventListener('load', () => {
-          navigator.serviceWorker.register('./sw.js').catch(() => {});
-        });
-      }
+      (function () {
+        var VERIFY_API = 'https://caliber-labs.web.app/api/verify-entitlement';
+        var CONFIG_KEY = 'nfl_pool_commercial_config_v2';
+        var VERIFIED_CACHE_KEY = 'nfl_pool_server_verified_token_v1';
+        var INVITED_KEY = 'nfl_pool_invited_league_v1';
+        var TOKEN_RE = /^e1\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+$/;
+
+        function mountPoolBundle() {
+          var gate = document.getElementById('nfl-paywall-gate');
+          if (gate) gate.style.display = 'none';
+          var script = document.createElement('script');
+          script.type = 'module';
+          script.crossOrigin = 'anonymous';
+          script.src = './assets/index-D1d0Mcv1.js';
+          document.body.appendChild(script);
+          if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+            window.addEventListener('load', function () {
+              navigator.serviceWorker.register('./sw.js').catch(function () {});
+            });
+          }
+        }
+
+        function showPaywall(reason) {
+          var root = document.getElementById('root');
+          if (root) root.innerHTML = '';
+          var gate = document.getElementById('nfl-paywall-gate');
+          if (gate) gate.style.display = 'flex';
+          if (reason) {
+            var msg = document.getElementById('gate-status-msg');
+            if (msg) {
+              msg.textContent = reason;
+              msg.style.display = 'block';
+            }
+          }
+        }
+
+        var form = document.getElementById('invited-league-form');
+        if (form) {
+          form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var raw = (document.getElementById('invited-league-input').value || '').trim().toUpperCase().replace(/[^A-Z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+            if (!raw || raw.length < 3 || raw === 'BRANHAM-2026') {
+              showPaywall('Enter the custom League Code created by your paid league Commissioner.');
+              return;
+            }
+            try { window.localStorage.setItem(INVITED_KEY, raw); } catch (_e) {}
+            var next = new URL(window.location.href);
+            next.searchParams.set('league', raw);
+            window.location.href = next.toString();
+          });
+        }
+
+        var url = new URL(window.location.href);
+        var urlToken = (url.searchParams.get('entitlement') || '').trim();
+        var urlLeague = (url.searchParams.get('league') || '').trim().toUpperCase().replace(/[^A-Z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+
+        var storedToken = '';
+        try {
+          var parsed = JSON.parse(window.localStorage.getItem(CONFIG_KEY) || '{}');
+          if (parsed && typeof parsed.entitlementToken === 'string') {
+            storedToken = parsed.entitlementToken.trim();
+          }
+        } catch (_e) {}
+
+        var candidateToken = TOKEN_RE.test(urlToken) ? urlToken : (TOKEN_RE.test(storedToken) ? storedToken : '');
+
+        if (candidateToken) {
+          fetch(VERIFY_API + '?token=' + encodeURIComponent(candidateToken) + '&product=nfl-pool', {
+            method: 'GET',
+            headers: { 'Accept': 'application/json' }
+          })
+            .then(function (res) { return res.json().then(function (body) { return { ok: res.ok, body: body }; }); })
+            .then(function (result) {
+              if (result.ok && result.body && result.body.valid) {
+                try { window.localStorage.setItem(VERIFIED_CACHE_KEY, candidateToken); } catch (_e) {}
+                mountPoolBundle();
+              } else {
+                try { window.localStorage.removeItem(VERIFIED_CACHE_KEY); } catch (_e) {}
+                showPaywall((result.body && result.body.error) || 'Commissioner entitlement token could not be verified.');
+              }
+            })
+            .catch(function () {
+              var previouslyVerified = '';
+              try { previouslyVerified = window.localStorage.getItem(VERIFIED_CACHE_KEY) || ''; } catch (_e) {}
+              if (previouslyVerified && previouslyVerified === candidateToken) {
+                mountPoolBundle();
+              } else {
+                showPaywall('Connect to the internet once to verify your Stripe Commissioner License.');
+              }
+            });
+          return;
+        }
+
+        var savedInvite = '';
+        try { savedInvite = window.localStorage.getItem(INVITED_KEY) || ''; } catch (_e) {}
+        var activeInvite = (urlLeague && urlLeague !== 'BRANHAM-2026') ? urlLeague : savedInvite;
+        if (activeInvite && activeInvite.length >= 3 && activeInvite !== 'BRANHAM-2026') {
+          try { window.localStorage.setItem(INVITED_KEY, activeInvite); } catch (_e) {}
+          if (!urlLeague) {
+            url.searchParams.set('league', activeInvite);
+            window.history.replaceState({}, '', url.toString());
+          }
+          mountPoolBundle();
+          return;
+        }
+
+        showPaywall('');
+      })();
     </script>
   </body>
 </html>
-
