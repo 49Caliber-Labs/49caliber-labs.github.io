@@ -21,14 +21,14 @@ Static storefront, interactive Sub-GHz RF link-budget lab, technical whitepapers
 
 ## Product & Open-Source Catalog
 
-### Commercial Whole-Dollar Lifetime Software (`Zero Ads • Free Updates Forever`)
+### Paid Products
 - **[BiteWindow Vector7](https://49caliber.com#releases)** (`$10 USD` • `com.caliber49labs.bitewindow`) — Android & Web/PWA 7-Vector USGS hydro, NOAA tide, solunar & 915 MHz LoRa marine/trail telemetry engine ([Privacy Policy](https://49caliber.com/bitewindow/privacy.html)).
 - **[Branham Hills Legacy Edition NFL Pool](https://49caliber.com#nfl-pool-card)** (`$10 USD Standard ≤20` / `$20 USD League ≤50` • `com.caliber49labs.nflpool` & `.league`) — 40th Season Legacy Edition weekly NFL Pick'em platform ([Privacy Policy](https://49caliber.com/nfl-pool/privacy.html)).
 - **[The Interrogator: Biographies](https://49caliber.com/interrogator/)** (`$10 USD` • Windows `.exe` + macOS `.app`) — Strictly desktop 3-pane investigative biography & memoir studio ([Repository](https://github.com/49Caliber-Labs/the-interrogator-biographies)).
 - **[The Provocateur &nbsp;Fiction](https://49caliber.com/provocateur/)** (`$10 USD` • Windows `.exe` + macOS `.app`) — Strictly desktop 3-pane novel & worldbuilding studio with integrated `The Theorist  Sci-Fi` ([Repository](https://github.com/49Caliber-Labs/the-provocateur-fiction)).
 
 ### Free MIT Open-Source Releases
-- **[Umpire Pool Gear Edition](https://github.com/49Caliber-Labs/Umpire-Pool)** (`com.caliber49labs.umpirepool`) — Strictly non-monetary 20-contender youth sports officiating pick'em & protective gear wishlist tracker ([Live App](https://49caliber.com/umpire-pool/) • [Privacy](https://49caliber.com/umpire-pool/privacy.html)).
+- **[Umpire Pool](https://github.com/49Caliber-Labs/Umpire-Pool)** (`com.caliber49labs.umpirepool`) — Free MIT NFL picks-and-points tool for umpire communities. Gear fundraising and support are arranged separately and offline; the app never accepts, requests, collects, tracks, transfers, or awards money, fees, wagers, pots, donations, or dollar amounts ([Live App](https://49caliber.com/umpire-pool/) • [Privacy](https://49caliber.com/umpire-pool/privacy.html)).
 - **[ACE-10: The Architect Council Engine](https://github.com/49Caliber-Labs/ACE10-Architect-Council)** (`com.caliber49labs.ace10`) — 4-Gate cognitive system prompt compiler & deterministic Zero-Stub code linter ([Privacy](https://49caliber.com/ace10/privacy.html)).
 - **[MeshMule-Core](https://github.com/49Caliber-Labs/MeshMule-core)** (`com.caliber49labs.meshmule`) — 32-byte SipHash-2-4 868/915 MHz LoRa DTN citizen-science transport, barometric phased-array ($\nabla P$) solver & canyon SAR utility ([Privacy](https://49caliber.com/meshmule/privacy.html)).
 

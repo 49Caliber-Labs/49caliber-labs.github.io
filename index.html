@@ -306,6 +306,13 @@
       cursor: pointer;
       text-decoration: none;
     }
+    .storefront-tab-trigger {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      font: inherit;
+      line-height: inherit;
+    }
     .nav-link:hover, .nav-link.active {
       color: var(--primary);
       background: var(--primary-container);
@@ -370,6 +377,67 @@
       box-shadow: inset 0 1px 0 rgba(255,255,255,1), 0 1px 2px rgba(0,0,0,0.04);
     }
 
+    .storefront-tablist {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      overscroll-behavior-inline: contain;
+      padding: 0.75rem max(1rem, calc((100vw - 1280px) / 2));
+      scrollbar-width: thin;
+    }
+    .storefront-tab {
+      flex: 0 0 auto;
+      border: 1px solid #cbd5e1;
+      border-radius: 9999px;
+      background: #fff;
+      color: #334155;
+      cursor: pointer;
+      font: 600 0.8125rem/1.25 var(--font-body);
+      padding: 0.65rem 1rem;
+      transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+    }
+    .storefront-tab:hover {
+      border-color: var(--primary);
+      color: var(--primary-hover);
+    }
+    .storefront-tab[aria-selected="true"] {
+      background: #075985;
+      border-color: #075985;
+      color: #fff;
+    }
+    .storefront-tab:focus-visible,
+    .storefront-tab-trigger:focus-visible {
+      outline: 3px solid #f59e0b;
+      outline-offset: 3px;
+    }
+    .storefront-tab-shell {
+      position: sticky;
+      top: 0;
+      z-index: 35;
+      border-bottom: 1px solid #cbd5e1;
+      background: rgba(255, 255, 255, 0.97);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+    .storefront-panel {
+      scroll-margin-top: 4.5rem;
+    }
+    .storefront-panel[hidden] {
+      display: none !important;
+    }
+    .storefront-panel > .section-band,
+    .storefront-panel > section {
+      scroll-margin-top: 5.5rem;
+    }
+    .storefront-product-card {
+      max-width: 62rem;
+      margin-inline: auto;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .storefront-tab {
+        transition: none;
+      }
+    }
+
   </style>
 </head>
 <body class="bg-slate-50 text-slate-900 selection:bg-sky-200">
@@ -385,7 +453,7 @@
         <span class="hidden sm:inline text-sky-100">Hikers &bull; Mountain Bikers &bull; Anglers &bull; Sports Leagues &amp; Field Telemetry</span>
       </div>
       <div class="flex items-center gap-4 text-sky-200 text-[11px]">
-        <span>$10–$20 Lifetime Software</span>
+        <span>Paid Software: $10–$20</span>
         <span class="text-sky-400">&bull;</span>
         <span>Zero Ads &bull; Free Updates</span>
         <span class="text-sky-400">&bull;</span>
@@ -411,14 +479,12 @@
 
       <!-- Desktop Nav Menu -->
       <nav class="hidden lg:flex items-center gap-1 xl:gap-2">
-        <a href="#releases" class="nav-link font-bold text-sky-700">Store</a>
+        <button type="button" class="nav-link storefront-tab-trigger font-bold text-sky-700" onclick="activateStorefrontTab('about')">About</button>
+        <button type="button" class="nav-link storefront-tab-trigger" onclick="activateStorefrontTab('orion')">Orion General Contracting</button>
         <a href="./download.html" class="nav-link">My Downloads</a>
         <a href="./hydro-telemetry.html" class="nav-link">Hydro Guides</a>
         <a href="./rf-broadband.html" class="nav-link">RF &amp; Antennas</a>
-        <a href="./orion-partner.html" class="nav-link">Orion Partner</a>
-        <a href="#leadership" class="nav-link font-semibold text-slate-900">Leadership</a>
-        <a href="#simulator" class="nav-link">Mesh Lab</a>
-        <a href="#collaboration" class="nav-link">Contact</a>
+        <button type="button" class="nav-link storefront-tab-trigger" onclick="scrollToSection('collaboration')">Contact</button>
       </nav>
 
       <!-- Action Button -->
@@ -435,8 +501,13 @@
     </div>
   </header>
 
+  <div id="storefront-tab-shell" class="storefront-tab-shell" hidden>
+    <nav id="storefront-tablist" class="storefront-tablist max-w-7xl mx-auto" role="tablist" aria-label="Storefront sections and products" aria-orientation="horizontal"></nav>
+  </div>
+  <main id="storefront-panels" hidden></main>
+
   <!-- HERO SECTION -->
-  <section class="relative overflow-hidden bg-gradient-to-b from-white via-sky-50/40 to-slate-50 pt-16 pb-20 border-b border-slate-200">
+  <section id="about-hero" class="relative overflow-hidden bg-gradient-to-b from-white via-sky-50/40 to-slate-50 pt-16 pb-20 border-b border-slate-200">
     <!-- Subtle Coastal Background Accents -->
     <div class="absolute inset-0 pointer-events-none opacity-40">
       <div class="absolute -top-32 right-10 w-96 h-96 rounded-full bg-cyan-200/40 blur-3xl"></div>
@@ -448,51 +519,51 @@
         <div class="flex justify-center mb-4">
           <span class="coastal-pill-badge">
             <i data-lucide="compass" class="w-3.5 h-3.5 text-sky-600"></i>
-            Lifetime Field Apps ($10&ndash;$20) &bull; Sports League Platforms &bull; Free MIT Open-Source Tools
+            Paid Apps ($10&ndash;$20) &bull; Sports League Platforms &bull; Free MIT Open-Source Tools
           </span>
         </div>
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight">
           Practical Field Apps, League Platforms &amp; Off-Grid Radio Tools Built to Last
         </h1>
         <p class="lede text-slate-600 text-lg sm:text-xl font-normal mt-5 leading-relaxed">
-          Pay once, own forever, zero ads: <strong>BiteWindow Vector7</strong> (<strong>$10 Lifetime</strong> fishing, tide, barometer &amp; off-grid trail radio app), our strictly desktop authoring studios <strong>The Interrogator: Biographies</strong> &amp; <strong class="whitespace-pre">The Provocateur  Fiction</strong> (<strong>$10 Lifetime</strong> Windows <code>.exe</code> + macOS <code>.app</code>), and <strong>Branham Hills Legacy Edition NFL Pool</strong> (<strong>$10 Standard</strong> &le;20 / <strong>$20 League</strong> &le;50)&mdash;alongside our free MIT open-source releases: <strong>Umpire Pool</strong>, <strong>MeshMule-Core</strong>, and <strong>ACE-10</strong>.
+          Our paid apps have one-time listed prices: <strong>BiteWindow Vector7</strong> ($10), our desktop authoring studios <strong>The Interrogator: Biographies</strong> and <strong class="whitespace-pre">The Provocateur  Fiction</strong> ($10 each), and <strong>Branham Hills Legacy Edition NFL Pool</strong> ($10 Standard &le;20 / $20 League &le;50). Free MIT releases include <strong>Umpire Pool</strong>, <strong>MeshMule-Core</strong>, and <strong>ACE-10</strong>.
         </p>
       </div>
 
       <!-- Quick Action Buttons -->
       <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mb-16">
-        <button onclick="scrollToSection('releases')" class="btn-primary-coastal text-sm py-3 px-6 shadow-md">
+        <button onclick="activateStorefrontTab('bitewindow')" class="btn-primary-coastal text-sm py-3 px-6 shadow-md">
           <i data-lucide="shield-check" class="w-4 h-4"></i>
-          Get BiteWindow Vector7 ($10 Lifetime)
+          Get BiteWindow Vector7 ($10)
         </button>
-        <button type="button" onclick="scrollToSection('desktop-studios-row')" class="btn-secondary-coastal text-sm py-3 px-6 shadow-sm border-sky-500/60 text-slate-800 hover:bg-sky-50 cursor-pointer">
+        <button type="button" onclick="activateStorefrontTab('interrogator')" class="btn-secondary-coastal text-sm py-3 px-6 shadow-sm border-sky-500/60 text-slate-800 hover:bg-sky-50 cursor-pointer">
           <i data-lucide="feather" class="w-4 h-4 text-sky-600"></i>
-          Desktop Authoring Studios ($10 Lifetime)
+          Desktop Authoring Studios ($10 each)
         </button>
-        <button type="button" onclick="scrollToSection('nfl-pool-card')" class="btn-secondary-coastal text-sm py-3 px-6 shadow-sm border-amber-500/60 text-slate-800 hover:bg-amber-50 cursor-pointer">
+        <button type="button" onclick="activateStorefrontTab('nfl-pool')" class="btn-secondary-coastal text-sm py-3 px-6 shadow-sm border-amber-500/60 text-slate-800 hover:bg-amber-50 cursor-pointer">
           <i data-lucide="trophy" class="w-4 h-4 text-amber-600"></i>
           Branham Hills Legacy Edition NFL Pool ($10 / $20)
         </button>
-        <a href="./umpire-pool/" class="btn-secondary-coastal text-sm py-3 px-6 shadow-sm">
+        <button type="button" onclick="activateStorefrontTab('umpire-pool')" class="btn-secondary-coastal text-sm py-3 px-6 shadow-sm">
           <i data-lucide="award" class="w-4 h-4 text-emerald-600"></i>
           Umpire Pool (Free MIT)
-        </a>
-        <a href="https://github.com/49Caliber-Labs/MeshMule-core/releases" target="_blank" rel="noopener noreferrer" class="btn-secondary-coastal text-sm py-3 px-6 shadow-sm">
+        </button>
+        <button type="button" onclick="activateStorefrontTab('meshmule')" class="btn-secondary-coastal text-sm py-3 px-6 shadow-sm">
           <i data-lucide="code-2" class="w-4 h-4 text-cyan-600"></i>
-          MeshMule-Core Releases (Free MIT)
-        </a>
-        <a href="https://github.com/49Caliber-Labs/ACE10-Architect-Council/releases" target="_blank" rel="noopener noreferrer" class="btn-secondary-coastal text-sm py-3 px-6 shadow-sm">
+          MeshMule-Core (Free MIT)
+        </button>
+        <button type="button" onclick="activateStorefrontTab('ace10')" class="btn-secondary-coastal text-sm py-3 px-6 shadow-sm">
           <i data-lucide="cpu" class="w-4 h-4 text-emerald-600"></i>
-          ACE-10 Releases (Free MIT)
-        </a>
+          ACE-10 (Free MIT)
+        </button>
       </div>
 
       <!-- Key Performance Highlights Grid (Showroom Bento Figures) -->
       <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
         <div class="pearl-tile text-center">
-          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1 font-mono">Commercial Releases</div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1 font-mono">Paid Products</div>
           <div class="text-3xl sm:text-4xl font-extrabold text-cyan-600 font-['Inter_Tight']">$10–$20</div>
-          <p class="text-xs text-slate-500 mt-1">BiteWindow, Authoring Studios &amp; Legacy NFL Pool &bull; Lifetime</p>
+          <p class="text-xs text-slate-500 mt-1">BiteWindow, Authoring Studios &amp; Legacy NFL Pool &bull; One-Time Purchases</p>
         </div>
 
         <div class="pearl-tile text-center">
@@ -517,25 +588,61 @@
   </section>
 
   <!-- SECTION 0: COMMERCIAL & OPEN-SOURCE PRODUCT RELEASES -->
-  <section id="releases" class="section-band alt border-b border-slate-200">
+  <section id="product-catalog-source" class="section-band alt border-b border-slate-200">
     <div class="page-container">
-      <div class="headline-stack text-center max-w-4xl mx-auto">
+      <div id="releases" class="headline-stack text-center max-w-4xl mx-auto">
         <span class="coastal-pill-badge mx-auto">
           <i data-lucide="package-check" class="w-3.5 h-3.5 text-sky-600"></i>
-          49Caliber Labs Product &amp; Open-Source Release Catalog
+          49Caliber Labs Apps &amp; Open-Source Projects
         </span>
         <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 mt-2 font-['Inter_Tight']">
-          Commercial Field Applications &amp; Free Open-Source Releases
+          Software for Fieldwork, Leagues &amp; Creative Projects
         </h2>
         <p class="lede text-slate-600 mt-3">
-          We reject recurring subscription traps and ad-bloated software. Purchase <strong>BiteWindow Vector7</strong> (<strong>$10</strong>), our strictly desktop authoring studios <strong>The Interrogator: Biographies</strong> (<strong>$10</strong>) &amp; <strong class="whitespace-pre">The Provocateur  Fiction</strong> (<strong>$10</strong>), or <strong>Branham Hills Legacy Edition NFL Pool</strong> (<strong>$10 Standard</strong> / <strong>$20 League</strong>) once with lifetime free updates and zero ads ever&mdash;or run our free MIT open-source releases (<strong>Umpire Pool</strong>, <strong>ACE-10</strong>, and <strong>MeshMule-Core</strong>).
+          Explore paid products and free MIT releases. The free projects support community NFL picks, off-grid communications research, and practical guidance for AI coding tools.
         </p>
       </div>
 
-      <!-- Commercial Lifetime Applications Row (2 Cards) -->
+      <section id="free-offerings-overview" class="mt-8">
+        <div class="headline-stack py-4">
+          <h3 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">Free tools with community uses</h3>
+          <p class="lede text-slate-600 mt-2">Open-source projects people can use, inspect, adapt, and share under the MIT license.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <article class="pearl-tile border border-emerald-200">
+            <p class="text-xs font-mono font-bold uppercase tracking-wide text-emerald-800">MIT &bull; Community sports</p>
+            <h4 class="text-lg font-bold text-slate-900 mt-2">Umpire Pool</h4>
+            <p class="text-sm text-slate-600 mt-2">A white-label NFL picks, scores, and points tool for umpire communities. It supports a separate offline gear fundraiser; no money changes hands through the app.</p>
+            <div class="flex flex-wrap gap-3 mt-4 text-sm">
+              <button type="button" class="text-sky-700 font-semibold hover:underline" onclick="activateStorefrontTab('umpire-pool')">Product details</button>
+              <a class="text-sky-700 font-semibold hover:underline" href="https://github.com/49Caliber-Labs/Umpire-Pool" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </article>
+          <article class="pearl-tile border border-cyan-200">
+            <p class="text-xs font-mono font-bold uppercase tracking-wide text-cyan-800">MIT &bull; Off-grid communications</p>
+            <h4 class="text-lg font-bold text-slate-900 mt-2">MeshMule-Core</h4>
+            <p class="text-sm text-slate-600 mt-2">An open-source LoRa protocol for compact radio messages, GPS pins, sensor data, and weather alerts where cellular service is limited.</p>
+            <div class="flex flex-wrap gap-3 mt-4 text-sm">
+              <button type="button" class="text-sky-700 font-semibold hover:underline" onclick="activateStorefrontTab('meshmule')">Project details</button>
+              <a class="text-sky-700 font-semibold hover:underline" href="https://github.com/49Caliber-Labs/MeshMule-core" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </article>
+          <article class="pearl-tile border border-indigo-200">
+            <p class="text-xs font-mono font-bold uppercase tracking-wide text-indigo-800">MIT &bull; AI coding tools</p>
+            <h4 class="text-lg font-bold text-slate-900 mt-2">ACE-10</h4>
+            <p class="text-sm text-slate-600 mt-2">A reusable set of engineering checks and anti-placeholder guidance for AI coding assistants, shared as open-source instruction files.</p>
+            <div class="flex flex-wrap gap-3 mt-4 text-sm">
+              <button type="button" class="text-sky-700 font-semibold hover:underline" onclick="activateStorefrontTab('ace10')">Project details</button>
+              <a class="text-sky-700 font-semibold hover:underline" href="https://github.com/49Caliber-Labs/ACE10-Architect-Council" target="_blank" rel="noopener noreferrer">Source</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Commercial Applications Row (2 Cards) -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-10 items-stretch">
-        <!-- Card 1: BiteWindow Vector7 ($10 Lifetime) -->
-        <div class="pearl-tile bg-white border-2 border-sky-500/80 p-7 flex flex-col justify-between shadow-lg relative">
+        <!-- Card 1: BiteWindow Vector7 ($10 One-Time) -->
+        <div id="bitewindow-product-card" class="pearl-tile bg-white border-2 border-sky-500/80 p-7 flex flex-col justify-between shadow-lg relative">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-sky-100 text-sky-800 border border-sky-200">
@@ -582,7 +689,7 @@
                 <span class="text-3xl font-extrabold text-slate-900 font-['Inter_Tight']">$10</span>
                 <span class="text-xs font-semibold text-slate-600 ml-1">USD One-Time</span>
               </div>
-              <span class="text-xs font-mono font-bold text-sky-700 uppercase">Lifetime License &bull; Android + Web</span>
+              <span class="text-xs font-mono font-bold text-sky-700 uppercase">One-Time License &bull; Android + Web</span>
             </div>
 
             <p class="text-sm text-slate-600 leading-relaxed mb-4">
@@ -604,15 +711,15 @@
               </li>
               <li class="flex items-start gap-2">
                 <i data-lucide="check-circle-2" class="w-4 h-4 text-sky-600 shrink-0 mt-0.5"></i>
-                <span><strong>Pay Once, Own Forever:</strong> $10 one-time purchase immediately unlocks your signed Android APK and Web/PWA app with free lifetime updates.</span>
+                <span><strong>One-Time Purchase:</strong> $10 unlocks your signed Android APK and Web/PWA app; free updates are included.</span>
               </li>
             </ul>
           </div>
 
           <div class="space-y-2.5 pt-4 border-t border-slate-100">
-            <a id="btn-buy-bitewindow-lifetime" href="https://buy.stripe.com/5kQ00idBV8fh9NG7DZ4wM00" onclick="trackCheckout('bitewindow', 'BiteWindow Vector7 Lifetime License', 10)" class="btn-primary-coastal text-xs py-3 px-4 w-full justify-center shadow-sm">
+            <a id="btn-buy-bitewindow-lifetime" href="https://buy.stripe.com/5kQ00idBV8fh9NG7DZ4wM00" onclick="trackCheckout('bitewindow', 'BiteWindow Vector7 One-Time License', 10)" class="btn-primary-coastal text-xs py-3 px-4 w-full justify-center shadow-sm">
               <i data-lucide="shopping-bag" class="w-4 h-4"></i>
-              Buy BiteWindow Vector7 &mdash; $10 Lifetime
+              Buy BiteWindow Vector7 &mdash; $10 One-Time
             </a>
             <a href="./download.html" class="btn-secondary-coastal text-xs py-2.5 px-4 w-full justify-center border-slate-300 text-slate-700 hover:bg-slate-50">
               <i data-lucide="download" class="w-4 h-4 text-slate-600"></i>
@@ -630,7 +737,7 @@
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-amber-100 text-amber-900 border border-amber-300">
-                COMMERCIAL RELEASE &bull; v1.0.1
+                PROPRIETARY PAID RELEASE &bull; v1.0.1
               </span>
               <span class="text-xs font-mono font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200">
                 Zero Ads &bull; Free Updates
@@ -730,10 +837,10 @@
         </div>
       </div>
 
-      <!-- Commercial Desktop Authoring Studios Row ($10 Flat Lifetime • Strictly Desktop Windows .exe + macOS .app) -->
+      <!-- Commercial Desktop Authoring Studios Row ($10 One-Time • Strictly Desktop Windows .exe + macOS .app) -->
       <div id="desktop-studios-row" class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-8 items-stretch">
-        <!-- Desktop Studio Card 1: The Interrogator: Biographies ($10 Lifetime) -->
-        <div class="pearl-tile bg-white border-2 border-sky-600/75 p-7 flex flex-col justify-between shadow-lg relative">
+        <!-- Desktop Studio Card 1: The Interrogator: Biographies ($10 One-Time) -->
+        <div id="interrogator-product-card" class="pearl-tile bg-white border-2 border-sky-600/75 p-7 flex flex-col justify-between shadow-lg relative">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-sky-100 text-sky-900 border border-sky-300">
@@ -786,9 +893,9 @@
           </div>
 
           <div class="space-y-2.5 pt-4 border-t border-slate-100">
-            <a href="https://buy.stripe.com/9B6dR9aSYczg0B31ub7g401" data-stripe-link="interrogator-10" onclick="trackCheckout('interrogator-biographies', 'The Interrogator: Biographies Lifetime Desktop License', 10)" class="btn-primary-coastal text-xs py-3 px-4 w-full justify-center shadow-sm">
+            <a href="https://buy.stripe.com/9B6dR9aSYczg0B31ub7g401" data-stripe-link="interrogator-10" onclick="trackCheckout('interrogator-biographies', 'The Interrogator: Biographies Desktop License', 10)" class="btn-primary-coastal text-xs py-3 px-4 w-full justify-center shadow-sm">
               <i data-lucide="shopping-bag" class="w-4 h-4"></i>
-              Buy The Interrogator: Biographies &mdash; $10 Lifetime
+              Buy The Interrogator: Biographies &mdash; $10
             </a>
             <a href="./interrogator/" class="btn-secondary-coastal text-xs py-2.5 px-4 w-full justify-center border-slate-300 text-slate-700 hover:bg-slate-50">
               <i data-lucide="layout" class="w-4 h-4 text-sky-600"></i>
@@ -801,8 +908,8 @@
           </div>
         </div>
 
-        <!-- Desktop Studio Card 2: The Provocateur  Fiction ($10 Lifetime) -->
-        <div class="pearl-tile bg-white border-2 border-amber-500/85 p-7 flex flex-col justify-between shadow-lg relative">
+        <!-- Desktop Studio Card 2: The Provocateur  Fiction ($10 One-Time) -->
+        <div id="provocateur-product-card" class="pearl-tile bg-white border-2 border-amber-500/85 p-7 flex flex-col justify-between shadow-lg relative">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-amber-100 text-amber-900 border border-amber-300">
@@ -855,9 +962,9 @@
           </div>
 
           <div class="space-y-2.5 pt-4 border-t border-slate-100">
-            <a href="https://buy.stripe.com/5kQ00j1io2YG83vdcT7g402" data-stripe-link="provocateur-10" onclick="trackCheckout('provocateur-fiction', 'The Provocateur  Fiction Lifetime Desktop License', 10)" class="btn-primary-coastal text-xs py-3 px-4 w-full justify-center shadow-sm bg-amber-600 hover:bg-amber-700 border-amber-600">
+            <a href="https://buy.stripe.com/5kQ00j1io2YG83vdcT7g402" data-stripe-link="provocateur-10" onclick="trackCheckout('provocateur-fiction', 'The Provocateur  Fiction Desktop License', 10)" class="btn-primary-coastal text-xs py-3 px-4 w-full justify-center shadow-sm bg-amber-600 hover:bg-amber-700 border-amber-600">
               <i data-lucide="shopping-bag" class="w-4 h-4"></i>
-              <span class="whitespace-pre">Buy The Provocateur  Fiction &mdash; $10 Lifetime</span>
+              <span class="whitespace-pre">Buy The Provocateur  Fiction &mdash; $10</span>
             </a>
             <a href="./provocateur/" class="btn-secondary-coastal text-xs py-2.5 px-4 w-full justify-center border-slate-300 text-slate-700 hover:bg-slate-50">
               <i data-lucide="layout" class="w-4 h-4 text-amber-600"></i>
@@ -874,7 +981,7 @@
       <!-- Free Open-Source MIT Releases Row (3 Cards) -->
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-8 items-stretch">
         <!-- Card 3: Umpire Pool: Youth Sports Officiating Edition (Free Open Source) -->
-        <div class="pearl-tile bg-white border-2 border-emerald-500/50 p-7 flex flex-col justify-between shadow-sm">
+        <div id="umpire-pool-product-card" class="pearl-tile bg-white border-2 border-emerald-500/50 p-7 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
@@ -888,7 +995,7 @@
 
             <!-- Interactive 3-Screenshot Preview Strip (Click any to Zoom Fullscreen) -->
             <div class="grid grid-cols-3 gap-2 my-4">
-              <div onclick="openLightbox('assets/img/umpire-pool-live-hub.png', 'Umpire Pool — Live NFL Scoreboard, Admin Dugout & Youth Officiating Fundraiser Hub')" class="group relative rounded-xl overflow-hidden bg-slate-950 border border-emerald-200 aspect-[4/3] cursor-pointer shadow-xs">
+              <div onclick="openLightbox('assets/img/umpire-pool-live-hub.png', 'Umpire Pool — NFL Picks & Points, with Gear Fundraising Arranged Offline')" class="group relative rounded-xl overflow-hidden bg-slate-950 border border-emerald-200 aspect-[4/3] cursor-pointer shadow-xs">
                 <img src="assets/img/umpire-pool-live-hub.png" alt="Umpire Pool Live Scoreboard & Admin Hub" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
                 <span class="absolute bottom-1 left-1 right-1 bg-slate-950/90 text-emerald-300 text-[10px] font-mono font-semibold px-1 py-0.5 rounded text-center truncate">Live Pool Hub</span>
               </div>
@@ -911,13 +1018,13 @@
             </div>
 
             <p class="text-sm text-slate-600 leading-relaxed mb-4">
-              Free white-label NFL Pick&rsquo;em pool built for Little Leagues, youth sports associations, and officiating crews raising funds for volunteer umpire masks, chest protectors, and field gear.
+              Free white-label NFL picks-and-points tool for Little Leagues, youth sports associations, and umpire communities. Gear fundraising and support for volunteer umpires are arranged separately and offline.
             </p>
 
             <ul class="space-y-2.5 text-xs text-slate-700 mb-6">
               <li class="flex items-start gap-2">
                 <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
-                <span><strong>Built for Youth Sports &amp; Little Leagues:</strong> Clean white-label fundraiser template with zero ads, zero tracking, and printable weekly landscape scoresheets.</span>
+                <span><strong>Built for Umpire Communities:</strong> Organize NFL picks and points with printable weekly landscape scoresheets. Native Android builds have no third-party ads or analytics SDKs; the web app uses Google Analytics.</span>
               </li>
               <li class="flex items-start gap-2">
                 <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
@@ -926,6 +1033,10 @@
               <li class="flex items-start gap-2">
                 <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
                 <span><strong>Automatic Backup &amp; Kickoff Locks:</strong> Rolling <code>.bak.json</code> crash recovery, per-game kickoff lockouts, and hardened pick protection.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                <span><strong>No Money or Wagers:</strong> The app never accepts, requests, collects, tracks, transfers, or awards money, fees, wagers, pots, donations, or dollar amounts.</span>
               </li>
             </ul>
           </div>
@@ -941,13 +1052,13 @@
             </a>
             <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 font-mono px-1">
               <a href="https://github.com/49Caliber-Labs/Umpire-Pool" target="_blank" rel="noopener noreferrer" class="text-sky-700 font-semibold hover:underline">Source Repository &rarr;</a>
-              <span>MIT License &bull; Free Forever</span>
+              <span>MIT License &bull; Free</span>
             </div>
           </div>
         </div>
 
         <!-- Card 4: ACE-10 (The Architect Council Engine - Free Open Source) -->
-        <div class="pearl-tile bg-white border-2 border-indigo-500/40 p-7 flex flex-col justify-between shadow-sm">
+        <div id="ace10-product-card" class="pearl-tile bg-white border-2 border-indigo-500/40 p-7 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
@@ -1012,7 +1123,7 @@
         </div>
 
         <!-- Card 5: MeshMule-Core (Free Open Source) -->
-        <div class="pearl-tile bg-white border-2 border-cyan-500/50 p-7 flex flex-col justify-between shadow-sm">
+        <div id="meshmule-product-card" class="pearl-tile bg-white border-2 border-cyan-500/50 p-7 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
               <span class="px-3 py-1 rounded-full text-xs font-mono font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
@@ -1954,7 +2065,7 @@
             </div>
           </div>
 
-          <div class="rounded-2xl bg-slate-900 text-white border border-amber-500/40 p-6 flex-1 flex flex-col justify-between space-y-4 shadow-md">
+          <div id="orion-card" class="rounded-2xl bg-slate-900 text-white border border-amber-500/40 p-6 flex-1 flex flex-col justify-between space-y-4 shadow-md">
             <div class="space-y-2">
               <div class="text-[11px] font-mono font-bold uppercase tracking-wider text-amber-400">
                 Sister Infrastructure Entity &bull; CA Corp #6187889
@@ -2098,7 +2209,7 @@
               </div>
               <div class="flex justify-between py-1.5 border-b border-slate-100">
                 <span class="text-slate-500">Open-Source Licensing:</span>
-                <span class="font-medium text-slate-800">MIT Open-Source &amp; Lifetime Commercial</span>
+                <span class="font-medium text-slate-800">MIT Open-Source &amp; Paid Software</span>
               </div>
             </div>
 
@@ -2185,7 +2296,7 @@
           <span>&bull;</span>
           <span>DUNS / SAM.gov UEI Track</span>
           <span>&bull;</span>
-          <span>MIT Open-Source &amp; Lifetime Commercial Software</span>
+          <span>MIT Open-Source &amp; Paid Software</span>
         </div>
       </div>
     </div>
@@ -2298,16 +2409,175 @@
         badge: "Commercial App & Open GeoJSON",
         details: "Presents live peer waypoints, trailhead relay health, barometric squall vectors, and 7-vector bite/tide scoring inside BiteWindow Vector7 or exports standard GeoJSON and Cursor-on-Target (CoT) feeds for federal park agencies, watersheds, and wilderness SAR teams.",
         specs: [
-          { label: "Commercial Field App", val: "BiteWindow Vector7 — Hiker, Biker, Angler & Agency HUD ($10 Lifetime)" },
+          { label: "Commercial Field App", val: "BiteWindow Vector7 — Hiker, Biker, Angler & Agency HUD ($10 one-time)" },
           { label: "Park & Ag Exports", val: "Offline GeoJSON Contours, CSV Telemetry Logs & Frost Threshold Alerts" },
           { label: "R&D Interop (TRL 2–3)", val: "Experimental Cursor-on-Target (CoT) XML & WNLLS Covariance Ellipses" }
         ]
       }
     };
 
+    const STOREFRONT_TABS = [
+      { id: 'about', label: 'About', sections: ['about-hero', 'releases', 'free-offerings-overview', 'overview', 'leadership'] },
+      { id: 'orion', label: 'Orion General Contracting', sections: ['orion-card'] },
+      { id: 'bitewindow', label: 'BiteWindow Vector7', product: 'bitewindow-product-card' },
+      { id: 'nfl-pool', label: 'Legacy NFL Pool', product: 'nfl-pool-card' },
+      { id: 'interrogator', label: 'The Interrogator', product: 'interrogator-product-card' },
+      { id: 'provocateur', label: 'The Provocateur', product: 'provocateur-product-card' },
+      { id: 'umpire-pool', label: 'Umpire Pool', product: 'umpire-pool-product-card' },
+      { id: 'ace10', label: 'ACE-10', product: 'ace10-product-card' },
+      { id: 'meshmule', label: 'MeshMule-Core', product: 'meshmule-product-card' },
+      { id: 'field-rf', label: 'Field & RF', sections: ['capabilities', 'architecture', 'simulator'] },
+      { id: 'research', label: 'Research & Development', sections: ['rd-trajectories', 'rd-tax'] },
+      { id: 'contact', label: 'Contact', sections: ['collaboration'] }
+    ];
+
+    let activeStorefrontTab = 'about';
+
+    function activateStorefrontTab(tabId, options = {}) {
+      const tab = document.getElementById('storefront-tab-' + tabId);
+      const panel = document.getElementById('storefront-panel-' + tabId);
+      if (!tab || !panel) return;
+
+      const previousPanel = document.getElementById('storefront-panel-' + activeStorefrontTab);
+      if (previousPanel !== panel) {
+        const previousTab = document.getElementById('storefront-tab-' + activeStorefrontTab);
+        if (previousTab) {
+          previousTab.setAttribute('aria-selected', 'false');
+          previousTab.tabIndex = -1;
+        }
+        if (previousPanel) previousPanel.hidden = true;
+
+        tab.setAttribute('aria-selected', 'true');
+        tab.tabIndex = 0;
+        panel.hidden = false;
+        activeStorefrontTab = tabId;
+
+        if (options.scroll !== false) {
+          const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+          requestAnimationFrame(() => panel.scrollIntoView({ behavior, block: 'start' }));
+        }
+      }
+
+      if (tabId === 'field-rf' && canvas) {
+        requestAnimationFrame(() => {
+          window.dispatchEvent(new Event('resize'));
+          updateSimulation();
+        });
+      }
+    }
+
+    function initializeStorefrontTabs() {
+      const tablist = document.getElementById('storefront-tablist');
+      const panels = document.getElementById('storefront-panels');
+      const shell = document.getElementById('storefront-tab-shell');
+      const catalog = document.getElementById('product-catalog-source');
+      if (!tablist || !panels || !shell || !catalog) return;
+
+      STOREFRONT_TABS.forEach((item, index) => {
+        const tab = document.createElement('button');
+        tab.type = 'button';
+        tab.id = 'storefront-tab-' + item.id;
+        tab.className = 'storefront-tab';
+        tab.setAttribute('role', 'tab');
+        tab.setAttribute('aria-controls', 'storefront-panel-' + item.id);
+        tab.setAttribute('aria-selected', index === 0 ? 'true' : 'false');
+        tab.tabIndex = index === 0 ? 0 : -1;
+        tab.textContent = item.label;
+        tab.addEventListener('click', () => activateStorefrontTab(item.id));
+        tablist.appendChild(tab);
+
+        const panel = document.createElement('section');
+        panel.id = 'storefront-panel-' + item.id;
+        panel.className = 'storefront-panel';
+        panel.setAttribute('role', 'tabpanel');
+        panel.setAttribute('aria-labelledby', tab.id);
+        panel.tabIndex = 0;
+        panel.hidden = index !== 0;
+        panels.appendChild(panel);
+
+        if (item.product) {
+          const sourceCard = document.getElementById(item.product);
+          if (!sourceCard) {
+            console.error('Missing storefront product card:', item.product);
+            return;
+          }
+          const section = document.createElement('section');
+          section.className = 'section-band alt';
+          const container = document.createElement('div');
+          container.className = 'page-container';
+          sourceCard.classList.add('storefront-product-card');
+          container.appendChild(sourceCard);
+          section.appendChild(container);
+          panel.appendChild(section);
+          return;
+        }
+
+        if (item.id === 'orion') {
+          const section = document.createElement('section');
+          section.className = 'section-band';
+          const container = document.createElement('div');
+          container.className = 'page-container max-w-4xl mx-auto';
+          const heading = document.createElement('div');
+          heading.className = 'headline-stack';
+          heading.innerHTML = '<span class="coastal-pill-badge">Field Infrastructure</span><h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 mt-2">Orion General Contracting, Inc.</h2><p class="lede text-slate-600 mt-3">Company profile and link to the Orion General Contracting portal.</p>';
+          container.appendChild(heading);
+          section.appendChild(container);
+          panel.appendChild(section);
+        }
+
+        item.sections.forEach((sectionId) => {
+          const section = document.getElementById(sectionId);
+          if (!section) {
+            console.error('Missing storefront section:', sectionId);
+            return;
+          }
+          if (item.id === 'orion' && sectionId === 'orion-card') {
+            section.classList.remove('flex-1');
+            section.classList.add('mt-6');
+          }
+          panel.appendChild(section);
+        });
+      });
+
+      tablist.addEventListener('keydown', (event) => {
+        const currentIndex = STOREFRONT_TABS.findIndex((item) => item.id === activeStorefrontTab);
+        let nextIndex = currentIndex;
+        if (event.key === 'ArrowRight') nextIndex = (currentIndex + 1) % STOREFRONT_TABS.length;
+        else if (event.key === 'ArrowLeft') nextIndex = (currentIndex - 1 + STOREFRONT_TABS.length) % STOREFRONT_TABS.length;
+        else if (event.key === 'Home') nextIndex = 0;
+        else if (event.key === 'End') nextIndex = STOREFRONT_TABS.length - 1;
+        else return;
+
+        event.preventDefault();
+        const nextTab = STOREFRONT_TABS[nextIndex];
+        activateStorefrontTab(nextTab.id, { scroll: false });
+        document.getElementById('storefront-tab-' + nextTab.id).focus();
+      });
+
+      catalog.remove();
+      panels.hidden = false;
+      shell.hidden = false;
+      const requestedHash = decodeURIComponent(window.location.hash.slice(1));
+      const hashTarget = requestedHash && document.getElementById(requestedHash);
+      const hashPanel = hashTarget && hashTarget.closest('[role="tabpanel"]');
+      if (hashPanel) {
+        activateStorefrontTab(hashPanel.id.replace('storefront-panel-', ''), { scroll: false });
+        requestAnimationFrame(() => hashTarget.scrollIntoView({ behavior: 'auto', block: 'start' }));
+      }
+    }
+
     // Helper: Scroll To Section
     function scrollToSection(id) {
+      const panelByLegacyId = {
+        'desktop-studios-row': 'interrogator',
+        'releases': 'about'
+      };
       const el = document.getElementById(id);
+      const panel = el && el.closest('[role="tabpanel"]');
+      const tabId = panel
+        ? panel.id.replace('storefront-panel-', '')
+        : panelByLegacyId[id];
+      if (tabId) activateStorefrontTab(tabId);
       if (el) {
         el.scrollIntoView({ behavior: 'smooth' });
       }
@@ -3576,9 +3846,9 @@ Open-Source Repositories:
 - https://github.com/49Caliber-Labs/ACE10-Architect-Council (MIT)
 
 COMMERCIAL & OPEN-SOURCE RELEASES
-- BiteWindow Vector7 ($10 One-Time Lifetime License + Free Updates Forever): Offline-first coastal, tidal, 7-vector hydro-meteo bite intelligence, and 915 MHz LoRa off-grid communicator for Android and Web.
-- The Interrogator: Biographies ($10 One-Time Lifetime Desktop License + Free Updates Forever): Strictly desktop Windows (.exe) & macOS (.app) biography and memoir studio with 4 investigative personas, Verified Fact Bible, and 1-Click Legal Pseudonym Shield.
-- The Provocateur  Fiction ($10 One-Time Lifetime Desktop License + Free Updates Forever): Strictly desktop Windows (.exe) & macOS (.app) novel and worldbuilding studio with gentle Story Archivist, Canon & Real-World Fact-Checker, Clue Continuity Ledger, and integrated The Theorist  Sci-Fi Lab.
+- BiteWindow Vector7 ($10 one-time purchase; free updates): Offline-first coastal, tidal, 7-vector hydro-meteo bite intelligence, and 915 MHz LoRa off-grid communicator for Android and Web.
+- The Interrogator: Biographies ($10 one-time desktop purchase; free updates): Strictly desktop Windows (.exe) & macOS (.app) biography and memoir studio with 4 investigative personas, Verified Fact Bible, and 1-Click Legal Pseudonym Shield.
+- The Provocateur  Fiction ($10 one-time desktop purchase; free updates): Strictly desktop Windows (.exe) & macOS (.app) novel and worldbuilding studio with gentle Story Archivist, Canon & Real-World Fact-Checker, Clue Continuity Ledger, and integrated The Theorist  Sci-Fi Lab.
 - ACE-10 (Free MIT Open Source): 4-Gate cognitive execution architecture and Zero-Stub Anti-Bluffing system instruction for frontier AI coding agents.
 - MeshMule-Core (Free MIT Open Source): 23 TypeScript modules for compact sub-GHz (915/868 MHz) binary telemetry framing, CRC-16 integrity, and COTS LoRa radio bridging over BLE GATT & USB-Serial OTG.
 - Distributed Barometric Phased-Array (Nabla-P): Multi-node least-squares spatial pressure-gradient solver for localized weather-front tracking in sparse or unreliable service areas.
@@ -3711,6 +3981,7 @@ CALIFORNIA & FEDERAL R&D PATHWAYS
     }
 
     window.addEventListener('DOMContentLoaded', () => {
+      initializeStorefrontTabs();
       initializeApplication();
     });
 
