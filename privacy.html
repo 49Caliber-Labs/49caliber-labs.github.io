@@ -38,19 +38,31 @@
     <div class="bg-white rounded-2xl border border-slate-200 p-8 sm:p-10 shadow-sm space-y-6">
       <div class="border-b border-slate-200 pb-6">
         <span class="text-xs font-mono uppercase tracking-wider text-sky-600 font-semibold">Legal & Play Store Compliance</span>
-        <h1 class="text-3xl font-extrabold text-slate-900 mt-1">Privacy Policy & Offline Telemetry Governance</h1>
-        <p class="text-xs text-slate-500 mt-2">Effective Date: November 13, 2026 &bull; 49Caliber Labs (Solano County, California)</p>
+        <h1 class="text-3xl font-extrabold text-slate-900 mt-1">Privacy Policy</h1>
+        <p class="text-xs text-slate-500 mt-2">Effective Date: December 6, 2026 &bull; 49Caliber Labs (Solano County, California)</p>
       </div>
 
       <section class="space-y-2">
-        <h2 class="text-lg font-bold text-slate-900">1. Edge-First, Zero-Tracking Architecture</h2>
+        <h2 class="text-lg font-bold text-slate-900">1. Privacy Overview</h2>
         <p class="text-sm text-slate-600 leading-relaxed">
-          49Caliber Labs builds offline-first mobile applications (including <strong>BiteWindow Vector7</strong>) and open-source sub-GHz mesh telemetry protocols (<strong>MeshMule-Core</strong>). We do not sell, rent, or monetize personal user data, location histories, or behavioral telemetry.
+          49Caliber Labs does not sell, rent, or monetize personal user data. Website and storefront processing is described below and is separate from the local storage, permissions, and network behavior of native apps, which are covered by their individual policies.
         </p>
       </section>
 
       <section class="space-y-2">
-        <h2 class="text-lg font-bold text-slate-900">2. Hardware Permissions (Bluetooth LE, USB OTG, & Location)</h2>
+        <h2 class="text-lg font-bold text-slate-900">2. Website, Analytics &amp; Storefront Processing</h2>
+        <ul class="list-disc list-inside text-sm text-slate-600 space-y-1.5">
+          <li><strong>Google Analytics:</strong> Public website pages load Google Analytics with two measurement IDs and a cross-domain linker configured for the storefront and associated domains. Google Analytics may process website usage, interaction, and device/browser information. The website is tracked; we do not claim zero website tracking.</li>
+          <li><strong>Account and Download Verification:</strong> Download pages use Firebase Authentication (Google sign-in or email-link sign-in) and Firestore-backed purchase lookups. Verification can involve an account email, authenticated account information, or a Stripe Checkout session ID.</li>
+          <li><strong>Orders and Payments:</strong> Stripe Checkout handles purchases, and download pages use Stripe order/receipt lookups to verify purchases. Payment and order information is processed by Stripe and the services used to fulfill downloads.</li>
+        </ul>
+        <p class="text-sm text-slate-600 leading-relaxed">
+          These website and storefront services are distinct from claims about native app builds. The individual app policies below describe app-specific data practices and do not describe website analytics or storefront order verification.
+        </p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-slate-900">3. Hardware Permissions (Bluetooth LE, USB OTG, &amp; Location)</h2>
         <ul class="list-disc list-inside text-sm text-slate-600 space-y-1.5">
           <li><strong>Bluetooth Low Energy (BLE GATT) & USB-Serial OTG:</strong> Used strictly on-device to pair with local 902–928 MHz / 868 MHz LoRa transceivers and barometric sensors.</li>
           <li><strong>Geolocation & Barometric Sensors:</strong> Processed locally on the user's device to compute environmental pressure gradients (&nabla;P), tidal harmonics, and local mesh coordinates. Coordinates are only transmitted over RF mesh when explicitly initiated by the operator.</li>
@@ -58,18 +70,18 @@
       </section>
 
       <section class="space-y-2">
-        <h2 class="text-lg font-bold text-slate-900">3. Data Retention & Local Storage</h2>
+        <h2 class="text-lg font-bold text-slate-900">4. Data Retention &amp; Local Storage</h2>
         <p class="text-sm text-slate-600 leading-relaxed">
           Field logs, waypoints, and sensor snapshots are persisted locally on your device (`IndexedDB` / SQLite). Uninstalling the application or clearing local storage permanently removes all on-device data.
         </p>
       </section>
 
       <section class="space-y-2">
-        <h2 class="text-lg font-bold text-slate-900">4. Application-Specific Google Play &amp; App Store Privacy Policies</h2>
+        <h2 class="text-lg font-bold text-slate-900">5. Application-Specific Google Play &amp; App Store Privacy Policies</h2>
         <ul class="list-disc list-inside text-sm text-slate-600 space-y-1.5">
           <li><a href="./bitewindow/privacy.html" class="text-sky-600 font-semibold underline">BiteWindow Vector7</a> (<code>com.caliber49labs.bitewindow</code> &bull; $10 One-Time &bull; Zero Ads)</li>
           <li><a href="./nfl-pool/privacy.html" class="text-sky-600 font-semibold underline">Branham Hills Legacy Edition NFL Pool</a> (<code>com.caliber49labs.nflpool</code> Standard &le;20 &amp; <code>com.caliber49labs.nflpool.league</code> League &le;50 &bull; Zero Ads)</li>
-          <li><a href="./umpire-pool/privacy.html" class="text-sky-600 font-semibold underline">Umpire Pool Gear Edition</a> (<code>com.caliber49labs.umpirepool</code> &bull; Free Open-Source Youth Officiating Gear Edition &le;20)</li>
+          <li><a href="./umpire-pool/privacy.html" class="text-sky-600 font-semibold underline">Umpire Pool</a> (<code>com.caliber49labs.umpirepool</code> &bull; Free MIT NFL Picks &amp; Points &bull; Gear Fundraising Offline)</li>
           <li><a href="./ace10/privacy.html" class="text-sky-600 font-semibold underline">ACE-10 &bull; The Architect Council Engine</a> (<code>com.caliber49labs.ace10</code> &bull; Free Open-Source MIT Release)</li>
           <li><a href="./meshmule/privacy.html" class="text-sky-600 font-semibold underline">MeshMule-Core &bull; 915 MHz DTN &amp; SAR Utility</a> (<code>com.caliber49labs.meshmule</code> &bull; Free Open-Source MIT Release)</li>
           <li><a href="./interrogator/privacy.html" class="text-sky-600 font-semibold underline">Interrogator Field Companion</a> (<code>com.caliber49labs.interrogator</code> &bull; Free Android Field Companion for The Interrogator: Biographies &bull; Zero Ads)</li>
@@ -78,7 +90,7 @@
       </section>
 
       <section class="space-y-2">
-        <h2 class="text-lg font-bold text-slate-900">5. Contact Information</h2>
+        <h2 class="text-lg font-bold text-slate-900">6. Contact Information</h2>
         <p class="text-sm text-slate-600 leading-relaxed">
           For privacy, security, or compliance inquiries regarding 49Caliber Labs applications or hardware:<br>
           <strong>49Caliber Labs</strong> &bull; Solano County, Vallejo, CA &bull; <a href="mailto:jthreet@49caliber.com" class="text-sky-600 underline">jthreet@49caliber.com</a> &bull; <a href="https://github.com/49Caliber-Labs" class="text-sky-600 underline">github.com/49Caliber-Labs</a>
