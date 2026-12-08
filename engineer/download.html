@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <!-- Google tag (gtag.js) — 49Caliber Labs Dual-Property & Cross-Domain Linker -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W81F0VN40N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('set', 'linker', {
+      'domains': ['49caliber.com', 'www.49caliber.com', 'caliber-labs.web.app', 'caliber-labs.firebaseapp.com', '49caliber-labs.github.io'],
+      'accept_incoming': true
+    });
+    gtag('config', 'G-W81F0VN40N');
+    gtag('config', 'G-6S9T9EQYT6');
+  </script>
+  <title>Verified Desktop Download — The Engineer: Technical | 49Caliber Labs</title>
+  <link rel="icon" type="image/svg+xml" href="../49caliber_logo_vector.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #080d18; color: #f8fafc; }
+    .font-serif-book { font-family: 'Merriweather', Georgia, serif; }
+    .font-mono-code { font-family: 'JetBrains Mono', monospace; }
+  </style>
+</head>
+<body class="min-h-screen antialiased flex flex-col justify-between">
+
+  <div class="border-b border-emerald-500/30 bg-emerald-500/10 px-4 py-2 text-center">
+    <p class="font-mono-code text-xs font-semibold tracking-wide text-emerald-300">
+      49CALIBER LABS PRIVATE SIGNED DELIVERY • $10 LIFETIME LICENSE • FREE UPDATES • ZERO ADS EVER
+    </p>
+  </div>
+
+  <main class="max-w-3xl mx-auto px-6 py-12 w-full">
+    <div id="state-loading" class="rounded-2xl border border-cyan-500/30 bg-[#0d1424] p-8 text-center space-y-3">
+      <div class="font-mono-code text-xs font-bold uppercase text-cyan-400">Verifying Stripe Checkout Session</div>
+      <p id="loading-msg" class="text-sm text-slate-300">Confirming payment directly with Stripe and minting private HMAC-signed desktop installer links...</p>
+    </div>
+
+    <div id="gate-redirect" class="hidden rounded-2xl border border-rose-500/40 bg-[#141016] p-8 text-center space-y-5">
+      <div class="font-mono-code text-xs font-bold uppercase text-rose-400">Live Stripe Verification Required</div>
+      <h1 class="text-xl font-bold text-white">Verified Purchase Session Required</h1>
+      <p id="gate-error-detail" class="text-xs text-slate-300 max-w-md mx-auto leading-relaxed">
+        Complete your $10 order on Stripe Checkout (or unlock previous purchases by email on our My Downloads portal) to generate private signed Windows and macOS download links.
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
+        <a href="./#pricing" class="inline-flex items-center justify-center rounded-xl bg-emerald-500 px-5 py-3 text-xs font-bold text-slate-950 hover:bg-emerald-400 transition">
+          Proceed to Checkout ($10) →
+        </a>
+        <a href="../download.html" class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-900 px-5 py-3 text-xs font-semibold text-slate-200 hover:border-cyan-400 transition">
+          Returning Buyer Email Unlock →
+        </a>
+      </div>
+    </div>
+
+    <div id="delivery-vault" class="hidden rounded-2xl border border-emerald-500/40 bg-[#0d1424] p-8 space-y-7 shadow-2xl">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-5">
+        <div>
+          <span class="rounded bg-emerald-500/15 border border-emerald-500/40 px-2.5 py-1 font-mono-code text-xs font-bold text-emerald-300">
+            STRIPE SERVER-VERIFIED • LIFETIME DESKTOP LICENSE (WINDOWS + MACOS)
+          </span>
+          <h1 class="font-serif-book text-2xl sm:text-3xl font-bold text-white mt-2">
+            Thank You! The Engineer: Technical Is Ready to Download.
+          </h1>
+        </div>
+        <div class="text-right font-mono-code text-[11px] text-slate-400">
+          <div>Verified Session:</div>
+          <div id="session-id-display" class="text-cyan-300 font-semibold">VERIFIED</div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="rounded-xl border-2 border-emerald-500/70 bg-[#121c2d] p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-1.5">
+            <span class="font-mono-code text-[11px] font-bold uppercase text-emerald-400">Windows 10 / 11 (64-Bit PC)</span>
+            <h2 class="text-base font-bold text-white">Windows Desktop Edition (.exe)</h2>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Private signed archive containing native <code>The-Engineer-Technical.exe</code> + self-contained runtime (<code>37.67 MB</code>).
+            </p>
+          </div>
+          <a id="win-download-btn" href="#" class="w-full inline-flex items-center justify-center rounded-xl bg-emerald-500 px-4 py-3 text-xs font-bold text-slate-950 hover:bg-emerald-400 transition">
+            ⬇ Download for Windows PC (.zip)
+          </a>
+        </div>
+
+        <div class="rounded-xl border border-cyan-500/40 bg-[#111827] p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-1.5">
+            <span class="font-mono-code text-[11px] font-bold uppercase text-cyan-400">macOS (Apple Silicon &amp; Intel)</span>
+            <h2 class="text-base font-bold text-white">macOS Desktop Edition (.app)</h2>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Private signed archive containing <code>The Engineer - Technical.app</code> + 1-click macOS <code>.command</code> launcher (<code>0.94 MB</code>).
+            </p>
+          </div>
+          <a id="mac-download-btn" href="#" class="w-full inline-flex items-center justify-center rounded-xl bg-cyan-500 px-4 py-3 text-xs font-bold text-slate-950 hover:bg-cyan-400 transition">
+            ⬇ Download for macOS (.zip)
+          </a>
+        </div>
+      </div>
+
+      <p id="expiry-note" class="font-mono-code text-[11px] text-slate-400"></p>
+
+      <div class="rounded-xl border border-slate-800 bg-[#090f1c] p-5 space-y-3">
+        <div class="font-mono-code text-xs font-bold uppercase text-emerald-400">
+          How to Launch on Windows in 30 Seconds
+        </div>
+        <ol class="space-y-2 text-xs text-slate-200 list-decimal list-inside leading-relaxed">
+          <li><strong>Extract the ZIP Folder First:</strong> Right-click <code>The-Engineer-Technical-v1.0.0-Windows-Desktop.zip</code> in <code>Downloads</code> and select <strong>"Extract All..."</strong>.</li>
+          <li><strong>Double-Click the App:</strong> Open <code>The-Engineer-Technical-Windows-v1.0.0</code> and double-click <strong><code>The-Engineer-Technical.exe</code></strong>.</li>
+          <li><strong>Automatic Suite Keychain or 15-Second Setup:</strong> If you already own <em>The Interrogator</em> or <em>The Provocateur</em>, your free Google Gemini key is detected automatically via <code>suite-keychain.json</code>—otherwise click <strong>Connect Free Gemini API Key</strong> on the launchpad.</li>
+        </ol>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
+    <p>© 2026 49Caliber Labs, Inc. • Bookmark this verified receipt page or visit <a href="../download.html" class="underline text-slate-300">49caliber.com/download.html</a> to mint fresh signed links anytime.</p>
+  </footer>
+
+  <script>
+    (function () {
+      const API_BASE = window.location.hostname === 'caliber-labs.web.app' || window.location.hostname === 'caliber-labs.firebaseapp.com'
+        ? ''
+        : 'https://caliber-labs.web.app';
+      const params = new URLSearchParams(window.location.search);
+      const sessionId = (params.get('session_id') || '').trim();
+      const validPattern = /^cs_(test|live)_[A-Za-z0-9_]{8,}$/;
+
+      function showBlocked(msg) {
+        document.getElementById('state-loading').classList.add('hidden');
+        document.getElementById('delivery-vault').classList.add('hidden');
+        if (msg) {
+          document.getElementById('gate-error-detail').textContent = msg;
+        }
+        document.getElementById('gate-redirect').classList.remove('hidden');
+      }
+
+      if (!sessionId || !validPattern.test(sessionId)) {
+        showBlocked('');
+        return;
+      }
+
+      function verifyLive(attempt) {
+        fetch(API_BASE + '/api/fulfill?session_id=' + encodeURIComponent(sessionId), {
+          method: 'GET',
+          headers: { 'Accept': 'application/json' },
+        })
+          .then(function (res) { return res.json().then(function (data) { return { status: res.status, ok: res.ok, data: data }; }); })
+          .then(function (result) {
+            if (!result.ok || !result.data || !result.data.paid) {
+              if (result.status === 404 && attempt < 3) {
+                document.getElementById('loading-msg').textContent = 'Finalizing Stripe confirmation (' + (attempt + 1) + '/3)...';
+                setTimeout(function () { verifyLive(attempt + 1); }, 2000);
+                return;
+              }
+              showBlocked((result.data && result.data.error) || 'Could not verify an active paid Stripe session for this ID.');
+              return;
+            }
+            if (result.data.sku && result.data.sku !== 'the-engineer') {
+              window.location.href = '../download.html?session_id=' + encodeURIComponent(sessionId);
+              return;
+            }
+            document.getElementById('state-loading').classList.add('hidden');
+            document.getElementById('delivery-vault').classList.remove('hidden');
+            document.getElementById('session-id-display').textContent = sessionId.slice(0, 24) + '...';
+            document.getElementById('win-download-btn').href = result.data.downloadUrl;
+            document.getElementById('mac-download-btn').href = result.data.macDownloadUrl || (result.data.downloadUrl + '&platform=mac');
+            if (result.data.expiresAt) {
+              document.getElementById('expiry-note').textContent =
+                'Private HMAC-signed download links expire at ' + new Date(result.data.expiresAt).toLocaleTimeString() + ' (reload anytime for a fresh link).';
+            }
+            if (typeof window.gtag === 'function') {
+              try {
+                const dedupKey = 'caliber_ga_purchase_' + sessionId;
+                if (!window.localStorage.getItem(dedupKey)) {
+                  window.localStorage.setItem(dedupKey, '1');
+                  window.gtag('event', 'purchase', {
+                    transaction_id: sessionId,
+                    value: 10,
+                    currency: 'USD',
+                    items: [{ item_id: 'the-engineer', item_name: 'The Engineer: Technical Lifetime Desktop License', price: 10, quantity: 1 }]
+                  });
+                }
+              } catch (_e) {}
+            }
+          })
+          .catch(function () {
+            showBlocked('Could not reach the 49Caliber Labs verification server. Reload in a few seconds.');
+          });
+      }
+
+      verifyLive(0);
+    })();
+  </script>
+</body>
+</html>

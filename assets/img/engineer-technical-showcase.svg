@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="engBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080d18" />
+      <stop offset="50%" stop-color="#0f1b2e" />
+      <stop offset="100%" stop-color="#070b14" />
+    </linearGradient>
+    <linearGradient id="engAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="18" fill="url(#engBg)" />
+
+  <!-- Studio Header Bar -->
+  <rect x="20" y="18" width="760" height="68" rx="14" fill="#0d1526" stroke="#22d3ee" stroke-width="1.8" />
+  <rect x="20" y="83" width="760" height="3" fill="url(#engAccent)" />
+  <rect x="36" y="30" width="236" height="20" rx="10" fill="#10b981" />
+  <text x="154" y="44" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="900" fill="#071118">WINDOWS (.EXE) + MACOS (.APP)</text>
+  <text x="36" y="72" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#ffffff">The Engineer: Technical</text>
+
+  <rect x="498" y="30" width="266" height="44" rx="10" fill="#131e33" stroke="#f97316" stroke-width="1.5" />
+  <text x="631" y="48" text-anchor="middle" font-family="monospace" font-size="9.8" font-weight="700" fill="#fdba74">MANUALS • HOW-TO • COOKBOOKS</text>
+  <text x="631" y="65" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="900" fill="#ffffff">Procedural &amp; Compilation Engine</text>
+
+  <!-- Left Pane: BOM Ledger, Standards & Pin Studio -->
+  <rect x="20" y="102" width="228" height="270" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5" />
+  <text x="36" y="126" font-family="monospace" font-size="10.5" font-weight="900" fill="#22d3ee">LEFT PANE • SPEC &amp; BOM</text>
+  <text x="36" y="148" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Spine, BOM &amp; Pin Diagrams</text>
+
+  <rect x="34" y="162" width="200" height="44" rx="8" fill="#1e293b" />
+  <text x="44" y="180" font-family="monospace" font-size="10" font-weight="700" fill="#6ee7b7">ZERO-ORPHAN BOM LINTER</text>
+  <text x="44" y="196" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Tools, parts &amp; recipe ingredients</text>
+
+  <rect x="34" y="214" width="200" height="44" rx="8" fill="#1e293b" />
+  <text x="44" y="232" font-family="monospace" font-size="10" font-weight="700" fill="#fb923c">ANSI Z535 &amp; USDA GATES</text>
+  <text x="44" y="248" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Pre-step safety &amp; critical temps</text>
+
+  <rect x="34" y="266" width="200" height="44" rx="8" fill="#1e293b" />
+  <text x="44" y="284" font-family="monospace" font-size="10" font-weight="700" fill="#38bdf8">(1)(2)(3) CALLOUT PIN STUDIO</text>
+  <text x="44" y="300" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">CSV uploads &amp; annotated photos</text>
+
+  <text x="36" y="352" font-family="monospace" font-size="10" font-weight="700" fill="#94a3b8">Shared 49Caliber Suite Keychain</text>
+
+  <!-- Center Pane: Q&A Scoping & Staged Diff Compiler -->
+  <rect x="262" y="102" width="276" height="270" rx="12" fill="#131e33" stroke="#10b981" stroke-width="1.8" />
+  <text x="278" y="126" font-family="monospace" font-size="10.5" font-weight="900" fill="#6ee7b7">CENTER • Q&amp;A &amp; COMPILER</text>
+  <text x="278" y="148" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Natural Q&amp;A to Clean Steps</text>
+
+  <rect x="276" y="162" width="248" height="58" rx="8" fill="#0f172a" stroke="#22d3ee" stroke-width="1" />
+  <text x="288" y="180" font-family="monospace" font-size="10" font-weight="700" fill="#7dd3fc">✓ 4-PHASE SCOPING &amp; STANDARDS</text>
+  <text x="288" y="196" font-family="Arial, sans-serif" font-size="10.5" fill="#e2e8f0">ASD-STE100 Crisp Imperative,</text>
+  <text x="288" y="210" font-family="Arial, sans-serif" font-size="10.5" fill="#e2e8f0">Shop Manual, DIY &amp; Test Kitchen</text>
+
+  <rect x="276" y="230" width="248" height="54" rx="8" fill="#0f172a" stroke="#f97316" stroke-width="1" />
+  <text x="288" y="248" font-family="monospace" font-size="10" font-weight="700" fill="#fdba74">✦ DUAL-UNIT &amp; BATCH SCALER</text>
+  <text x="288" y="264" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">N·m [ft-lbs], g [cups], °C [°F]</text>
+  <text x="288" y="277" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">+ non-linear batch physics alerts</text>
+
+  <rect x="276" y="294" width="248" height="62" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1" />
+  <text x="288" y="312" font-family="monospace" font-size="10" font-weight="700" fill="#6ee7b7">20 VOICES • STAGED DIFF GUARD</text>
+  <text x="288" y="328" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Streams procedures, tables &amp; rescue</text>
+  <text x="288" y="343" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">matrices behind 25 vault snapshots</text>
+
+  <!-- Right Pane: Onboard Inspector & Multi-Trim Print Press -->
+  <rect x="552" y="102" width="228" height="270" rx="12" fill="#0f172a" stroke="#f97316" stroke-width="1.5" />
+  <text x="568" y="126" font-family="monospace" font-size="10.5" font-weight="900" fill="#fb923c">RIGHT • INSPECTOR &amp; PRESS</text>
+  <text x="568" y="148" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Step Tester &amp; Print Press</text>
+
+  <rect x="566" y="162" width="200" height="44" rx="8" fill="#1e293b" />
+  <text x="576" y="180" font-family="monospace" font-size="10" font-weight="700" fill="#7dd3fc">BLINDFOLD STEP SIMULATOR</text>
+  <text x="576" y="196" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Catches skipped &amp; vague steps</text>
+
+  <rect x="566" y="214" width="200" height="44" rx="8" fill="#1e293b" />
+  <text x="576" y="232" font-family="monospace" font-size="10" font-weight="700" fill="#fdba74">MULTI-TRIM PRINT PRESS</text>
+  <text x="576" y="248" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">8.5×11 Coil, 8×10 Cook, 6×9 KDP</text>
+
+  <rect x="566" y="266" width="200" height="44" rx="8" fill="#1e293b" />
+  <text x="576" y="284" font-family="monospace" font-size="10" font-weight="700" fill="#6ee7b7">COMPANION DISPATCH INBOX</text>
+  <text x="576" y="300" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1">Ingests voice &amp; field .json notes</text>
+
+  <text x="568" y="352" font-family="monospace" font-size="10" font-weight="700" fill="#fdba74">PDF • .MD • .HTML • BOM .CSV</text>
+
+  <!-- Bottom Pledge Footer -->
+  <rect x="20" y="388" width="760" height="92" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.6" />
+  <g font-family="Arial, sans-serif" font-size="13" font-weight="800">
+    <text x="42" y="420" fill="#22d3ee">✓ $10 Flat One-Time Desktop License (Windows + macOS)</text>
+    <text x="42" y="452" fill="#6ee7b7">✓ Lifetime Free Updates + Free Mobile Field Companion</text>
+    <text x="458" y="420" fill="#ffffff">✓ Zero Subscriptions • Zero Ads Ever</text>
+    <text x="458" y="452" fill="#fb923c">✓ 100% Private Local-First Author Vault</text>
+  </g>
+</svg>

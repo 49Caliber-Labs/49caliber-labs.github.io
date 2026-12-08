@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google tag (gtag.js) — 49Caliber Labs Dual-Property & Cross-Domain Linker -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W81F0VN40N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('set', 'linker', {
+      'domains': ['49caliber.com', 'www.49caliber.com', 'caliber-labs.web.app', 'caliber-labs.firebaseapp.com', '49caliber-labs.github.io'],
+      'accept_incoming': true
+    });
+    gtag('config', 'G-W81F0VN40N');
+    gtag('config', 'G-6S9T9EQYT6');
+    window.trackCheckout = function(sku, itemName, priceUsd) {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'begin_checkout', {
+          currency: 'USD',
+          value: priceUsd,
+          items: [{ item_id: sku, item_name: itemName, price: priceUsd, quantity: 1 }]
+        });
+      }
+    };
+  </script>
+  <title>The Engineer: Technical — $10 Lifetime Desktop Manual, How-To &amp; Cookbook Studio | 49Caliber Labs</title>
+  <meta name="description" content="Strictly desktop authoring studio for Windows (.exe) and macOS (.app). Build Technical Manuals, How-To Trade Guides, and Cookbooks with ANSI Z535.6 / ASD-STE100 / USDA standards, BOM & Ingredient Orphan Linter, Interactive Callout Pin Studio, Dual-Unit Batch Scaler, and 4-Trim Print Press. $10 flat, lifetime free updates, zero ads ever." />
+  <link rel="icon" type="image/svg+xml" href="../49caliber_logo_vector.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #080d18;
+      color: #f8fafc;
+    }
+    .font-serif-book {
+      font-family: 'Merriweather', Georgia, serif;
+    }
+    .font-mono-code {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .blueprint-grid {
+      background-image:
+        radial-gradient(circle at 14% 0%, rgba(16, 185, 129, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 86% 0%, rgba(34, 211, 238, 0.12) 0%, transparent 40%),
+        linear-gradient(to right, rgba(34, 211, 238, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(34, 211, 238, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased blueprint-grid selection:bg-emerald-500 selection:text-slate-950">
+
+  <!-- Top Corporate Pledge Ribbon -->
+  <div class="border-b border-emerald-500/30 bg-emerald-500/10 px-4 py-2 text-center">
+    <p class="font-mono-code text-xs font-semibold tracking-wide text-emerald-300">
+      49CALIBER LABS CORPORATE PLEDGE: $10 WHOLE-NUMBER PRICING • LIFETIME FREE UPDATES • ZERO SUBSCRIPTIONS • ZERO ADS EVER • 100% LOCAL-FIRST PRIVACY
+    </p>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="border-b border-slate-800/80 bg-[#0c1322]/90 backdrop-blur sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <a href="../#prong-software" class="h-11 w-11 rounded-xl border border-emerald-500/50 overflow-hidden shrink-0" title="Back to 49Caliber Labs Trident Hub">
+          <img src="../49caliber_logo_vector.svg" alt="49Caliber Labs" class="w-full h-full object-cover" />
+        </a>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="font-bold tracking-wide text-white text-base">THE ENGINEER: TECHNICAL</span>
+            <span class="rounded bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 font-mono-code text-[10px] font-bold text-emerald-300">
+              WINDOWS (.EXE) + MACOS (.APP)
+            </span>
+          </div>
+          <p class="text-xs text-slate-400">49Caliber Labs • Technical Manuals, How-To Guides &amp; Culinary Cookbooks Studio (v1.0.0)</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="../#releases" class="text-xs font-semibold text-slate-400 hover:text-white px-2.5 py-1.5">← 49Caliber Store</a>
+        <a href="#features" class="text-xs font-semibold text-slate-300 hover:text-white px-2.5 py-1.5">Architecture</a>
+        <a href="../interrogator/" class="text-xs font-semibold text-cyan-300 hover:text-cyan-200 px-2.5 py-1.5">Biographies</a>
+        <a href="../provocateur/" class="text-xs font-semibold text-amber-300 hover:text-amber-200 px-2.5 py-1.5 whitespace-pre">The Provocateur  Fiction</a>
+        <a
+          href="https://caliber-labs.web.app/api/checkout?sku=the-engineer"
+          data-stripe-link="the-engineer-10"
+          onclick="trackCheckout('the-engineer', 'The Engineer: Technical Lifetime Desktop License', 10)"
+          class="rounded-lg bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-emerald-400 transition"
+        >
+          Buy Desktop Edition ($10) →
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-6xl mx-auto px-6 pt-14 pb-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex flex-wrap items-center gap-2 rounded-full border border-emerald-500/40 bg-emerald-500/10 px-3.5 py-1 text-xs font-semibold text-emerald-300">
+          <span>Strictly Desktop App: Windows (.exe) &amp; macOS (.app)</span>
+          <span>•</span>
+          <span>$10 Flat Lifetime</span>
+          <span>•</span>
+          <span>Shared Suite Gemini Keychain</span>
+        </div>
+
+        <h1 class="font-serif-book text-4xl sm:text-5xl font-bold leading-tight text-white">
+          Turn bench notes, trade SOPs, and tested recipes into<br />
+          <span class="text-emerald-400">zero-ambiguity manuals and counter-ready books.</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+          Generic word processors lose track of missing tools, bury safety warnings after the hazard step, and mangle recipe scaling.
+          <strong>The Engineer: Technical</strong> pairs natural-language scoping Q&amp;A with deterministic <strong>BOM &amp; Ingredient Orphan Linting</strong>, interactive <strong>(1)(2)(3) Diagram Callout Pins</strong>, industry standards (<code>ANSI Z535.6</code>, <code>ASD-STE100</code>, <code>ISO/IEC 82079</code>, <code>USDA Food Code</code>), and a <strong>4-Trim Print Press</strong>.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a
+            href="https://caliber-labs.web.app/api/checkout?sku=the-engineer"
+            data-stripe-link="the-engineer-10"
+            onclick="trackCheckout('the-engineer', 'The Engineer: Technical Lifetime Desktop License', 10)"
+            class="rounded-xl bg-emerald-500 px-6 py-3.5 text-sm font-bold text-slate-950 hover:bg-emerald-400 transition shadow-lg shadow-emerald-500/15"
+          >
+            Buy Lifetime Desktop License — $10 Flat →
+          </a>
+          <a href="#pricing" class="rounded-xl border border-slate-700 bg-slate-900/80 px-5 py-3.5 text-sm font-semibold text-slate-200 hover:border-emerald-500/50 hover:text-white transition">
+            See Everything Included (Free Updates + Unified Companion)
+          </a>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-mono-code text-slate-400 pt-1">
+          <span class="text-emerald-400">✓ Windows 10/11 (.exe) + macOS (.app)</span>
+          <span>•</span>
+          <span>✓ Auto-Shares Free Gemini Key Across Suite</span>
+          <span>•</span>
+          <span>✓ Zero Subscriptions • Zero Ads Ever</span>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl border border-slate-800 bg-[#0d1424] p-3 shadow-2xl">
+          <img
+            src="../assets/img/engineer-technical-showcase.svg"
+            alt="The Engineer: Technical 3-Pane Desktop Studio Architecture"
+            class="w-full h-auto rounded-xl border border-slate-800"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Pane Studio Preview Grid -->
+  <section id="features" class="max-w-6xl mx-auto px-6 py-10">
+    <div class="rounded-2xl border border-slate-800 bg-[#0c1322] p-6 sm:p-8 space-y-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-6">
+        <div>
+          <span class="font-mono-code text-xs uppercase tracking-widest text-emerald-400">3-Pane Desktop Procedural &amp; Culinary Studio</span>
+          <h2 class="text-2xl font-bold text-white mt-1">Engineered for Shop Manuals, Trade How-To Books &amp; Precision Cookbooks</h2>
+        </div>
+        <span class="font-mono-code text-xs text-cyan-300">Local Author Vault + 25 Rolling Snapshots</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Left Pane -->
+        <div class="rounded-xl border border-cyan-500/30 bg-[#101829] p-5 space-y-3">
+          <div class="font-mono-code text-xs font-bold uppercase text-cyan-400">Left Panel • Spec Ledger &amp; Uploads</div>
+          <h3 class="text-base font-bold text-white">BOM / Mise-en-Place Ledger, CSV Ingest &amp; Callout Pin Studio</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Upload CSV parts/ingredient lists, reference Markdown notes, or workbench photos. Click directly on any diagram or photo to drop numbered <strong>(1) (2) (3) Callout Pins</strong> that bind straight to your procedure steps and print cleanly on press export.
+          </p>
+        </div>
+
+        <!-- Center Pane -->
+        <div class="rounded-xl border border-emerald-500/40 bg-[#111c2d] p-5 space-y-3">
+          <div class="font-mono-code text-xs font-bold uppercase text-emerald-400">Center Panel • Scoping Q&amp;A &amp; Compilation</div>
+          <h3 class="text-base font-bold text-white">4 Inspector Personas, Industry Standards &amp; Staged Diff Guard</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Start with natural-language Q&amp;A across <em>Lead Systems Architect</em>, <em>ANSI Safety &amp; Compliance Officer</em>, <em>Novice Bench Tester</em>, or <em>Test Kitchen Food Scientist</em>. Compiles numbered procedures in 10 industry voices behind a strict <strong>Non-Destructive Staged Diff Guard</strong>.
+          </p>
+        </div>
+
+        <!-- Right Pane -->
+        <div class="rounded-xl border border-orange-500/30 bg-[#101829] p-5 space-y-3">
+          <div class="font-mono-code text-xs font-bold uppercase text-orange-400">Right Panel • Inspector &amp; 4-Trim Print Press</div>
+          <h3 class="text-base font-bold text-white">Orphan BOM Linter, Dual-Unit Batch Scaler &amp; Multi-Trim Press</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Deterministic linter catches unreferenced BOM items, missing torque/temp tolerances, and trailing ANSI Z535 hazards. Convert Imperial ↔ Metric or scale recipes (<code>0.5×</code>–<code>4×</code>), then print in <strong>8.5"×11" Coil Gutter</strong>, <strong>8"×10" Cookbook</strong>, <strong>6"×9" KDP</strong>, <strong>5.5"×8.5" QRH</strong>, or <strong>Single-Section Bench Cards</strong>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Single Clean $10 Flat Pricing Card -->
+  <section id="pricing" class="max-w-6xl mx-auto px-6 py-12">
+    <div class="text-center max-w-2xl mx-auto space-y-3 mb-10">
+      <span class="font-mono-code text-xs font-bold uppercase tracking-widest text-emerald-400">Honest Whole-Number Pricing</span>
+      <h2 class="text-3xl font-bold text-white">$10 Flat. Pay Once. Own It Forever.</h2>
+      <p class="text-sm text-slate-400">
+        Clean whole-number pricing with zero psychological gimmicks. No monthly cloud rent. No ads ever. One $10 purchase unlocks both the <strong>Windows (.exe)</strong> and <strong>macOS (.app)</strong> desktop studios, automatic <strong>Shared Suite API Keychain</strong> discovery across owned 49Caliber apps, and our unified free <strong>49Caliber Field Companion</strong> mobile utility.
+      </p>
+    </div>
+
+    <div class="max-w-2xl mx-auto">
+      <div class="rounded-2xl border-2 border-emerald-500/80 bg-[#0e1626] p-8 space-y-6 shadow-2xl">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <span class="rounded-md bg-emerald-500/15 border border-emerald-500/40 px-3 py-1 font-mono-code text-xs font-bold text-emerald-300">
+            LIFETIME DESKTOP ENGINEER LICENSE
+          </span>
+          <span class="rounded bg-cyan-500/15 border border-cyan-500/30 px-2.5 py-1 font-mono-code text-xs font-bold text-cyan-300">
+            ZERO ADS EVER • FREE LIFETIME UPDATES
+          </span>
+        </div>
+
+        <div class="flex flex-wrap items-baseline justify-between gap-4 border-b border-slate-800 pb-5">
+          <div class="flex items-baseline gap-3">
+            <span class="text-5xl font-extrabold text-white">$10</span>
+            <span class="text-sm font-semibold text-slate-300">USD One-Time Flat Price</span>
+          </div>
+          <span class="font-mono-code text-xs text-emerald-300">Windows (.exe) + macOS (.app) Included</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-200">
+          <div class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>Self-Contained Windows 64-Bit Executable (<code>.exe</code>)</span></div>
+          <div class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>macOS Desktop Application Bundle (<code>.app</code>)</span></div>
+          <div class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>ANSI Z535.6, ASD-STE100, ISO 82079 &amp; USDA Standards</span></div>
+          <div class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>BOM / Ingredient Orphan Linter + Dual-Unit Batch Scaler</span></div>
+          <div class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>Interactive <code>(1)(2)(3)</code> Diagram Callout Pin Studio</span></div>
+          <div class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>4-Trim Print Press + Single-Section Laminated Bench Cards</span></div>
+          <div class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>Shared Suite Free Gemini Keychain + 25 Rolling Snapshots</span></div>
+          <div class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>Unified Free 49Caliber Field Companion Mobile App</span></div>
+        </div>
+
+        <div class="space-y-3 pt-4 border-t border-slate-800">
+          <a
+            href="https://caliber-labs.web.app/api/checkout?sku=the-engineer"
+            data-stripe-link="the-engineer-10"
+            onclick="trackCheckout('the-engineer', 'The Engineer: Technical Lifetime Desktop License', 10)"
+            class="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-500 px-5 py-4 text-sm font-bold text-slate-950 hover:bg-emerald-400 transition shadow-lg shadow-emerald-500/15"
+          >
+            <span>Proceed to Secure Stripe Checkout — $10 Lifetime →</span>
+          </a>
+          <p class="text-center text-[11px] text-slate-400">
+            49Caliber Labs Verified Stripe Checkout • Promo codes accepted on checkout screen • Instant redirect to Windows &amp; macOS desktop downloads
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sister Desktop Authoring Suite Banner -->
+  <section id="policy" class="max-w-6xl mx-auto px-6 py-10">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="rounded-xl border border-cyan-500/40 bg-[#0d1422] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <div class="font-mono-code text-xs font-bold uppercase text-cyan-400">Sister Desktop Studio • $10 Flat</div>
+          <h3 class="text-lg font-bold text-white">The Interrogator: Biographies</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Writing a biography, memoir, or company history? Shares your free Gemini API key automatically via <code>suite-keychain.json</code> and includes 4 investigative personas, Verified Fact Bible, and 1-Click Legal Pseudonym Shield.
+          </p>
+        </div>
+        <div>
+          <a href="../interrogator/" class="inline-flex items-center gap-2 rounded-lg bg-cyan-500/15 border border-cyan-500/40 px-4 py-2 text-xs font-bold text-cyan-300 hover:bg-cyan-500/25 transition">
+            Explore The Interrogator: Biographies ($10) →
+          </a>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-amber-500/40 bg-[#0d1422] p-6 flex flex-col justify-between space-y-4">
+        <div class="space-y-2">
+          <div class="font-mono-code text-xs font-bold uppercase text-amber-400">Sister Desktop Studio • $10 Flat</div>
+          <h3 class="text-lg font-bold text-white whitespace-pre">The Provocateur  Fiction</h3>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Writing novels, thrillers, fantasy, or hard sci-fi? Shares the same local Author Vault keychain and pairs a gentle Story Archivist, Clue Continuity Ledger, and integrated <strong class="whitespace-pre">The Theorist  Sci-Fi</strong> World Axiom Lab.
+          </p>
+        </div>
+        <div>
+          <a href="../provocateur/" class="inline-flex items-center gap-2 rounded-lg bg-amber-500/15 border border-amber-500/40 px-4 py-2 text-xs font-bold text-amber-300 hover:bg-amber-500/25 transition whitespace-pre">
+            Explore The Provocateur  Fiction ($10) →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500 space-y-2">
+    <p>© 2026 49Caliber Labs, Inc. • Solano County, California • All Rights Reserved.</p>
+    <p class="space-x-3">
+      <a href="../#releases" class="underline hover:text-slate-300">49Caliber Labs Store</a>
+      <span>•</span>
+      <a href="../interrogator/" class="underline hover:text-slate-300">The Interrogator: Biographies</a>
+      <span>•</span>
+      <a href="../provocateur/" class="underline hover:text-slate-300 whitespace-pre">The Provocateur  Fiction</a>
+      <span>•</span>
+      <a href="./privacy.html" class="underline hover:text-slate-300">Engineer Privacy Policy</a>
+      <span>•</span>
+      <a href="../companion/privacy.html" class="underline hover:text-slate-300">Field Companion Privacy</a>
+    </p>
+  </footer>
+
+</body>
+</html>
