@@ -970,7 +970,7 @@
       </div>
 
       <!-- Desktop Authoring Studios + Active Mobile/SDR Pipeline -->
-      <div id="desktop-studios-row" class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+      <div id="desktop-studios-row" class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
         <!-- The Interrogator: Biographies -->
         <div id="interrogator-product-card" class="reticle-card p-6 sm:p-7 flex flex-col justify-between space-y-5">
           <div class="space-y-3">
@@ -1020,6 +1020,31 @@
             </a>
           </div>
         </div>
+
+        <!-- The Engineer: Technical -->
+        <div id="engineer-product-card" class="reticle-card p-6 sm:p-7 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2 text-xs font-mono">
+              <span class="px-2.5 py-1 rounded bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 font-bold">DESKTOP STUDIO &bull; WIN + MACOS</span>
+              <span class="text-[#00F0FF] font-bold">$10.00 One-Time</span>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold text-white">The Engineer: Technical</h3>
+            <div onclick="openLightbox('assets/img/engineer-technical-showcase.svg', 'The Engineer: Technical — Tech Manual, How-To & Cookbook Studio with BOM Linter, Callout Pin Studio & 4-Trim Print Press')" class="group relative rounded-xl overflow-hidden bg-[#020617] border border-[#1E293B] hover:border-emerald-400 cursor-pointer transition">
+              <img src="assets/img/engineer-technical-showcase.svg" alt="The Engineer: Technical 3-Pane Desktop Studio" class="w-full h-auto object-cover" loading="lazy" />
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Technical manual, trade how-to, and cookbook studio for Windows (<code>.exe</code>) and macOS (<code>.app</code>). Enforces <code>ANSI Z535.6</code> / <code>ASD-STE100</code> / <code>USDA</code> standards, deterministic BOM/ingredient orphan linting, interactive <code>(1)(2)(3)</code> diagram callout pins, and a 4-Trim Print Press.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-3 border-t border-[#1E293B]">
+            <a href="https://caliber-labs.web.app/api/checkout?sku=the-engineer" data-stripe-link="the-engineer-10" onclick="trackCheckout('the-engineer', 'The Engineer: Technical Desktop License', 10)" class="btn-cyan-primary text-xs py-2.5 px-3">
+              <span>Buy Desktop ($10)</span>
+            </a>
+            <a href="./engineer/" class="btn-rf-secondary text-xs py-2.5 px-3">
+              <span>Inspect Studio &rarr;</span>
+            </a>
+          </div>
+        </div>
       </div>
 
       <!-- Upcoming Mobile & RF Software Pipeline -->
@@ -1033,14 +1058,14 @@
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
           <div class="rounded-xl bg-[#020617] border border-[#1E293B] p-4 space-y-1.5">
-            <div class="font-mono text-[10px] text-[#00F0FF] uppercase font-bold">Android Field Companion</div>
-            <div class="font-bold text-white text-sm">The Interrogator Mobile</div>
-            <p class="text-[#64748B] leading-relaxed">On-device Fact Bible &amp; Pseudonym Shield companion syncing directly with the desktop memoir vault.</p>
+            <div class="font-mono text-[10px] text-[#00F0FF] uppercase font-bold">Unified Free Suite App</div>
+            <div class="font-bold text-white text-sm">49Caliber Field Companion</div>
+            <p class="text-[#64748B] leading-relaxed">Single free Android &amp; PWA voice-note, transcription, interviewing &amp; field photo utility serving all 49Caliber Desktop Studios.</p>
           </div>
           <div class="rounded-xl bg-[#020617] border border-[#1E293B] p-4 space-y-1.5">
-            <div class="font-mono text-[10px] text-[#00F0FF] uppercase font-bold">Android Field Companion</div>
-            <div class="font-bold text-white text-sm">The Provocateur Mobile</div>
-            <p class="text-[#64748B] leading-relaxed">Pocket scene-spark capture, Cast Dossier &amp; Clue Continuity Ledger for offline worldbuilding.</p>
+            <div class="font-mono text-[10px] text-[#00F0FF] uppercase font-bold">4th Desktop Studio</div>
+            <div class="font-bold text-white text-sm">Screenplay Authoring Studio</div>
+            <p class="text-[#64748B] leading-relaxed">Flagship Windows (<code>.exe</code>) &amp; macOS (<code>.app</code>) cinema &amp; series screenplay engine completing the 4-studio suite.</p>
           </div>
           <div class="rounded-xl bg-[#020617] border border-[#1E293B] p-4 space-y-1.5">
             <div class="font-mono text-[10px] text-[#38BDF8] uppercase font-bold">R&amp;D Proposal Engine</div>
@@ -1897,6 +1922,7 @@
           <a href="#play-store-fleet" class="hover:text-[#00F0FF]">6/6 Google Play</a>
           <a href="./interrogator/" class="hover:text-[#00F0FF]">Interrogator</a>
           <a href="./provocateur/" class="hover:text-[#00F0FF] whitespace-pre">The Provocateur  Fiction</a>
+          <a href="./engineer/" class="hover:text-[#00F0FF]">The Engineer: Technical</a>
           <a href="./umpire-pool/" class="hover:text-[#00F0FF]">Umpire Pool</a>
           <a href="./hydro-telemetry.html" class="hover:text-[#38BDF8]">Hydro Telemetry</a>
           <a href="./rf-broadband.html" class="hover:text-[#38BDF8]">RF &amp; Antennas</a>
@@ -1947,6 +1973,7 @@
         'nfl-pool': 'nfl-pool-card',
         'interrogator': 'interrogator-product-card',
         'provocateur': 'provocateur-product-card',
+        'engineer': 'engineer-product-card',
         'umpire-pool': 'umpire-pool-product-card',
         'ace10': 'ace10-product-card',
         'meshmule': 'meshmule-product-card',
