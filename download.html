@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,83 +16,100 @@
     gtag('config', 'G-W81F0VN40N');
     gtag('config', 'G-6S9T9EQYT6');
   </script>
-  <title>My Downloads &amp; App Unlock | 49Caliber Labs</title>
+  <title>My Downloads &amp; App Unlock | 49Caliber Labs, Inc.</title>
   <meta name="robots" content="noindex, nofollow">
-  <link rel="icon" type="image/svg+xml" href="./assets/49caliber_logo_crosshairs_animated.svg">
+  <link rel="icon" type="image/svg+xml" href="./49caliber_logo_vector.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-auth-compat.js"></script>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      background-color: #0F172A;
+      background-image:
+        linear-gradient(to right, rgba(30, 41, 59, 0.55) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 41, 59, 0.55) 1px, transparent 1px);
+      background-size: 40px 40px;
+      color: #F8FAFC;
+      font-family: 'Inter', sans-serif;
+    }
+    .font-display { font-family: 'Inter Tight', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex flex-col">
-  <header class="bg-white border-b border-slate-200">
-    <div class="max-w-3xl mx-auto px-6 h-16 flex items-center justify-between">
-      <a href="./index.html" class="flex items-center gap-2.5">
-        <img src="./assets/49caliber_logo_crosshairs_animated.svg" alt="49Caliber Labs" class="w-9 h-9 rounded-lg border border-sky-200 object-cover" />
+<body class="antialiased min-h-screen flex flex-col selection:bg-[#00F0FF] selection:text-[#020617]">
+  <header class="bg-[#020617]/95 backdrop-blur border-b border-[#1E293B]">
+    <div class="max-w-3xl mx-auto px-6 h-18 py-3 flex items-center justify-between">
+      <a href="./index.html" class="flex items-center gap-3">
+        <img src="./49caliber_logo_vector.svg" alt="49Caliber Labs" class="w-10 h-10 rounded-xl border border-[#00F0FF]/50 object-cover" />
         <div>
-          <span class="font-extrabold text-base text-slate-900">49CALIBER</span>
-          <span class="font-light text-base text-sky-600">LABS</span>
+          <span class="font-display font-black text-base text-white">49CALIBER</span>
+          <span class="font-display font-bold text-base text-[#00F0FF] tracking-[0.16em] ml-1">LABS</span>
         </div>
       </a>
-      <a href="./index.html#releases" class="text-xs font-semibold text-sky-700 hover:text-sky-900">
-        &larr; Back to Store
+      <a href="./index.html#prong-software" class="text-xs font-mono font-semibold text-[#00F0FF] hover:underline">
+        &larr; Back to Software Fleet
       </a>
     </div>
   </header>
 
   <main class="flex-1 max-w-3xl w-full mx-auto px-6 py-10 space-y-6">
-    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-6">
-      <div class="flex items-start justify-between gap-4 border-b border-slate-100 pb-5">
+    <div class="bg-[#020617]/95 rounded-2xl border border-[#1E293B] shadow-2xl p-6 sm:p-8 space-y-6">
+      <div class="flex items-start justify-between gap-4 border-b border-[#1E293B] pb-5">
         <div>
-          <span class="inline-flex items-center text-xs font-mono uppercase tracking-wider text-sky-700 font-semibold">
-            49Caliber Labs &bull; Verified Downloads &amp; App Unlock
+          <span class="inline-flex items-center text-xs font-mono uppercase tracking-wider text-[#00F0FF] font-bold">
+            49Caliber Labs &bull; Verified Downloads &amp; License Vault
           </span>
-          <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">My Software &amp; Downloads</h1>
-          <p class="text-sm text-slate-600 mt-1">
+          <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-1">My Software &amp; Downloads</h1>
+          <p class="text-sm text-slate-300 mt-1">
             Verify your checkout email to download your signed Android APK or launch your unlocked Web / PWA app.
           </p>
         </div>
-        <span id="status-badge" class="shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200">
+        <span id="status-badge" class="shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-mono font-semibold bg-[#0F172A] text-[#38BDF8] border border-[#38BDF8]/40">
           Ready
         </span>
       </div>
 
       <!-- Loading state -->
       <div id="state-loading" class="hidden py-6 space-y-3">
-        <div class="flex items-center gap-3 text-slate-700">
-          <div class="w-5 h-5 rounded-full border-2 border-sky-600 border-t-transparent animate-spin"></div>
+        <div class="flex items-center gap-3 text-slate-200">
+          <div class="w-5 h-5 rounded-full border-2 border-[#00F0FF] border-t-transparent animate-spin"></div>
           <span id="loading-message" class="text-sm font-medium">Confirming payment directly with Stripe...</span>
         </div>
-        <p class="text-xs text-slate-500">Generating your signed download link and lifetime web unlock token.</p>
+        <p class="text-xs text-[#64748B]">Generating your signed download link and lifetime web unlock token.</p>
       </div>
 
       <!-- Paid Fulfillment / Authenticated Orders State -->
       <div id="state-paid" class="hidden space-y-5">
-        <div id="paid-banner" class="rounded-xl bg-emerald-50 border border-emerald-200 p-4 text-sm text-emerald-900">
-          <strong id="paid-banner-title">Payment Verified:</strong>
+        <div id="paid-banner" class="rounded-xl bg-emerald-950/60 border border-emerald-500/40 p-4 text-sm text-emerald-200">
+          <strong id="paid-banner-title" class="text-emerald-300">Payment Verified:</strong>
           <span id="paid-banner-subtitle">Your 49Caliber Labs software is ready below.</span>
         </div>
 
         <div id="orders-list" class="space-y-4"></div>
 
-        <p id="expiry-note" class="text-xs text-slate-500"></p>
+        <p id="expiry-note" class="text-xs font-mono text-[#64748B]"></p>
 
-        <div class="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-2 text-xs text-slate-700">
-          <div class="font-semibold text-slate-900">Install on Android (APK) or iPhone / Desktop (PWA)</div>
+        <div class="rounded-xl bg-[#0F172A] border border-[#1E293B] p-4 space-y-2 text-xs text-slate-300">
+          <div class="font-semibold text-white">Install on Android (APK) or iPhone / Desktop (PWA)</div>
           <ol class="list-decimal list-inside space-y-1">
-            <li><strong>Android:</strong> Tap <strong>Download Signed Android APK</strong> above, open the downloaded file, and confirm install when prompted.</li>
-            <li><strong>iPhone / iPad / Desktop:</strong> Tap <strong>Launch &amp; Unlock Web App</strong> above in Safari or Chrome, then tap <strong>Share &rarr; Add to Home Screen</strong>.</li>
+            <li><strong class="text-white">Android:</strong> Tap <strong>Download Signed Android APK</strong> above, open the downloaded file, and confirm install when prompted.</li>
+            <li><strong class="text-white">iPhone / iPad / Desktop:</strong> Tap <strong>Launch &amp; Unlock Web App</strong> above in Safari or Chrome, then tap <strong>Share &rarr; Add to Home Screen</strong>.</li>
           </ol>
         </div>
 
-        <div id="signed-in-bar-paid" class="hidden flex-wrap items-center justify-between gap-3 rounded-xl bg-slate-50 border border-slate-200 px-4 py-3">
-          <div class="text-xs text-slate-700">
-            Signed in as <strong id="paid-email-label" class="font-mono text-sky-700"></strong>
+        <div id="signed-in-bar-paid" class="hidden flex-wrap items-center justify-between gap-3 rounded-xl bg-[#0F172A] border border-[#1E293B] px-4 py-3">
+          <div class="text-xs text-slate-300">
+            Signed in as <strong id="paid-email-label" class="font-mono text-[#00F0FF]"></strong>
           </div>
           <div class="flex items-center gap-2">
-            <button id="paid-refresh-btn" type="button" class="rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold px-3 py-1.5 transition cursor-pointer">
+            <button id="paid-refresh-btn" type="button" class="rounded-lg bg-[#00F0FF] hover:bg-[#38BDF8] text-[#020617] text-xs font-extrabold px-3 py-1.5 transition cursor-pointer">
               Refresh Orders
             </button>
-            <button id="paid-signout-btn" type="button" class="rounded-lg border border-slate-300 hover:bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1.5 transition cursor-pointer">
+            <button id="paid-signout-btn" type="button" class="rounded-lg border border-[#1E293B] hover:border-[#38BDF8] text-slate-200 text-xs font-semibold px-3 py-1.5 transition cursor-pointer">
               Sign Out
             </button>
           </div>
@@ -101,12 +118,12 @@
 
       <!-- Email Authentication & Purchase Gate -->
       <div id="state-auth" class="space-y-5">
-        <div id="error-box" class="hidden rounded-xl bg-amber-50 border border-amber-200 p-4 text-sm text-amber-900 space-y-3"></div>
+        <div id="error-box" class="hidden rounded-xl bg-amber-950/60 border border-amber-500/40 p-4 text-sm text-amber-200 space-y-3"></div>
 
-        <!-- Cross-device email link completion prompt (only shown if user opens email link on another device) -->
-        <form id="email-complete-form" class="hidden rounded-xl border border-sky-300 bg-sky-50 p-4 space-y-3">
-          <div class="text-xs font-bold text-sky-900 uppercase tracking-wider">Confirm Email to Finish Unlock</div>
-          <p class="text-xs text-slate-700">
+        <!-- Cross-device email link completion prompt -->
+        <form id="email-complete-form" class="hidden rounded-xl border border-[#00F0FF]/40 bg-[#0F172A] p-4 space-y-3">
+          <div class="text-xs font-mono font-bold text-[#00F0FF] uppercase tracking-wider">Confirm Email to Finish Unlock</div>
+          <p class="text-xs text-slate-300">
             You opened your sign-in link in a new browser or device. Re-enter the email address where you received the link to unlock your downloads:
           </p>
           <div class="flex flex-col sm:flex-row gap-2">
@@ -115,22 +132,22 @@
               type="email"
               required
               placeholder="you@example.com"
-              class="flex-1 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"
+              class="flex-1 rounded-lg border border-[#1E293B] bg-[#020617] text-white px-3 py-2 text-sm focus:outline-none focus:border-[#00F0FF]"
             />
-            <button type="submit" class="rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold px-4 py-2 transition cursor-pointer">
+            <button type="submit" class="rounded-lg bg-[#00F0FF] hover:bg-[#38BDF8] text-[#020617] text-sm font-extrabold px-4 py-2 transition cursor-pointer">
               Complete Sign-In
             </button>
           </div>
         </form>
 
         <!-- Primary Email-Authenticated Lookup Panel -->
-        <div class="rounded-2xl border border-sky-200 bg-sky-50/60 p-5 space-y-4">
+        <div class="rounded-2xl border border-[#38BDF8]/35 bg-[#0F172A] p-5 space-y-4">
           <div class="space-y-1">
-            <div class="text-xs font-mono uppercase tracking-wider font-bold text-sky-800">
+            <div class="text-xs font-mono uppercase tracking-wider font-bold text-[#00F0FF]">
               Email-Verified Redownload &amp; License Unlock
             </div>
-            <h2 class="text-base font-bold text-slate-900">Sign In With Your Purchase Email</h2>
-            <p class="text-xs text-slate-600 leading-relaxed">
+            <h2 class="text-base font-bold text-white">Sign In With Your Purchase Email</h2>
+            <p class="text-xs text-slate-300 leading-relaxed">
               Enter the email address on your Stripe receipt and we&rsquo;ll send a 1-click sign-in link straight to your inbox&mdash;or sign in instantly with Google. Unlocks all your paid BiteWindow Vector7 and Branham Hills Legacy Edition NFL Pool downloads.
             </p>
           </div>
@@ -142,12 +159,12 @@
                 type="email"
                 required
                 placeholder="Enter checkout email address..."
-                class="flex-1 rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500"
+                class="flex-1 rounded-lg border border-[#1E293B] bg-[#020617] text-white px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#00F0FF]"
               />
               <button
                 id="email-link-submit-btn"
                 type="submit"
-                class="rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold px-4 py-2.5 shadow-xs transition whitespace-nowrap cursor-pointer"
+                class="rounded-xl bg-[#00F0FF] hover:bg-[#38BDF8] text-[#020617] text-sm font-extrabold px-4 py-2.5 transition whitespace-nowrap cursor-pointer"
               >
                 Send 1-Click Download Link
               </button>
@@ -155,43 +172,43 @@
           </form>
 
           <div class="flex items-center gap-3">
-            <div class="h-px flex-1 bg-slate-200"></div>
-            <span class="text-[11px] font-mono uppercase text-slate-400">or</span>
-            <div class="h-px flex-1 bg-slate-200"></div>
+            <div class="h-px flex-1 bg-[#1E293B]"></div>
+            <span class="text-[11px] font-mono uppercase text-[#64748B]">or</span>
+            <div class="h-px flex-1 bg-[#1E293B]"></div>
           </div>
 
           <div id="signed-out-controls" class="flex flex-wrap items-center gap-3">
             <button
               id="google-signin-btn"
               type="button"
-              class="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold px-4 py-2.5 shadow-sm transition cursor-pointer"
+              class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#020617] border border-[#38BDF8] hover:border-[#00F0FF] text-white text-sm font-semibold px-4 py-2.5 transition cursor-pointer"
             >
               Continue with Google
             </button>
           </div>
 
-          <div id="signed-in-controls" class="hidden flex-wrap items-center justify-between gap-3 rounded-xl bg-white border border-sky-200 px-4 py-3">
+          <div id="signed-in-controls" class="hidden flex-wrap items-center justify-between gap-3 rounded-xl bg-[#020617] border border-[#38BDF8]/40 px-4 py-3">
             <div class="text-xs">
-              <div class="font-semibold text-slate-900">Signed in as <span id="signed-in-email" class="font-mono text-sky-700"></span></div>
-              <div class="text-slate-500">Checked Firestore &amp; live Stripe receipts for this email.</div>
+              <div class="font-semibold text-white">Signed in as <span id="signed-in-email" class="font-mono text-[#00F0FF]"></span></div>
+              <div class="text-[#64748B]">Checked Firestore &amp; live Stripe receipts for this email.</div>
             </div>
             <div class="flex items-center gap-2">
-              <button id="refresh-orders-btn" type="button" class="rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold px-3 py-1.5 transition cursor-pointer">
+              <button id="refresh-orders-btn" type="button" class="rounded-lg bg-[#00F0FF] hover:bg-[#38BDF8] text-[#020617] text-xs font-extrabold px-3 py-1.5 transition cursor-pointer">
                 Re-check Orders
               </button>
-              <button id="signout-btn" type="button" class="rounded-lg border border-slate-300 hover:bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1.5 transition cursor-pointer">
+              <button id="signout-btn" type="button" class="rounded-lg border border-[#1E293B] hover:border-[#38BDF8] text-slate-300 text-xs font-semibold px-3 py-1.5 transition cursor-pointer">
                 Sign Out
               </button>
             </div>
           </div>
 
-          <div id="auth-feedback" class="hidden rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-xs text-emerald-950"></div>
+          <div id="auth-feedback" class="hidden rounded-xl border border-emerald-500/40 bg-emerald-950/60 p-3 text-xs text-emerald-200"></div>
         </div>
 
         <!-- Secondary Collapsible Checkout Session ID Verification -->
-        <details class="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3">
-          <summary class="text-xs font-semibold text-slate-700 cursor-pointer select-none">
-            Have a Stripe Checkout Session ID (<code>cs_live_...</code>)? Verify manually
+        <details class="rounded-xl border border-[#1E293B] bg-[#0F172A] px-4 py-3">
+          <summary class="text-xs font-semibold text-slate-300 cursor-pointer select-none">
+            Have a Stripe Checkout Session ID (<code class="font-mono text-[#38BDF8]">cs_live_...</code>)? Verify manually
           </summary>
           <form id="manual-session-form" class="mt-3 space-y-2.5">
             <div class="flex flex-col sm:flex-row gap-2">
@@ -199,58 +216,58 @@
                 id="session-id-input"
                 type="text"
                 placeholder="cs_live_..."
-                class="flex-1 rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-sky-500"
+                class="flex-1 rounded-lg border border-[#1E293B] bg-[#020617] text-white px-3 py-2 text-xs font-mono focus:outline-none focus:border-[#00F0FF]"
                 required
               />
-              <button type="submit" class="rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold px-4 py-2 transition cursor-pointer">
+              <button type="submit" class="rounded-lg bg-[#38BDF8] hover:bg-[#00F0FF] text-[#020617] text-xs font-extrabold px-4 py-2 transition cursor-pointer">
                 Verify Order
               </button>
             </div>
           </form>
         </details>
 
-        <!-- Clean Direct 1-Click Purchase Bar -->
-        <div class="rounded-2xl border border-slate-200 bg-white p-5 space-y-3">
-          <div class="text-xs font-bold uppercase tracking-wider text-slate-700">
-            Product Purchase Options
+        <!-- Direct Purchase & Google Play Fleet Bar -->
+        <div class="rounded-2xl border border-[#1E293B] bg-[#0F172A] p-5 space-y-3">
+          <div class="text-xs font-mono font-bold uppercase tracking-wider text-[#00F0FF]">
+            Direct Web/APK Checkout &amp; Live Google Play Store Fleet
           </div>
-          <p class="text-xs text-slate-600">
-            Supports Cards, Apple Pay, US Bank Account (ACH), Link &amp; Cash App. Completing checkout returns straight here with your signed APK download and unlocked Web App.
+          <p class="text-xs text-slate-300">
+            Supports Cards, Apple Pay, US Bank Account (ACH), Link &amp; Cash App&mdash;or install directly from Google Play Production.
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
             <a
               href="https://buy.stripe.com/5kQ00idBV8fh9NG7DZ4wM00"
-              class="inline-flex items-center justify-center rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-xs font-bold py-3 px-3 text-center transition shadow-xs"
+              class="inline-flex items-center justify-center rounded-xl bg-[#00F0FF] hover:bg-[#38BDF8] text-[#020617] text-xs font-extrabold py-3 px-3 text-center transition"
             >
-              Buy BiteWindow &mdash; $10
+              BiteWindow Web/APK
             </a>
             <a
               href="https://buy.stripe.com/5kQ14mcxR3Z16BubUf4wM01"
-              class="inline-flex items-center justify-center rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold py-3 px-3 text-center transition shadow-xs"
+              class="inline-flex items-center justify-center rounded-xl bg-[#020617] border border-[#38BDF8] hover:border-[#00F0FF] text-white text-xs font-bold py-3 px-3 text-center transition"
             >
-              Legacy Pool Std &mdash; $10 (&le;20)
+              NFL Pool Std &mdash; $10 (&le;20)
             </a>
             <a
               href="https://buy.stripe.com/4gMcN469tanp9NG3nJ4wM02"
-              class="inline-flex items-center justify-center rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold py-3 px-3 text-center transition shadow-xs"
+              class="inline-flex items-center justify-center rounded-xl bg-[#020617] border border-[#00F0FF] hover:bg-[#00F0FF]/10 text-[#00F0FF] text-xs font-bold py-3 px-3 text-center transition"
             >
-              Legacy Pool League &mdash; $20 (&le;50)
+              NFL Pool League &mdash; $20 (&le;50)
             </a>
           </div>
-          <div class="pt-3 border-t border-slate-100 space-y-2">
-            <div class="text-[11px] font-mono font-bold uppercase text-slate-500">
+          <div class="pt-3 border-t border-[#1E293B] space-y-2">
+            <div class="text-[11px] font-mono font-bold uppercase text-[#64748B]">
               Desktop Authoring Studios ($10 Flat &bull; Windows .exe + macOS .app)
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               <a
                 href="https://buy.stripe.com/9B6dR9aSYczg0B31ub7g401"
-                class="inline-flex items-center justify-center rounded-xl border border-sky-300 bg-sky-50 hover:bg-sky-100 text-sky-900 text-xs font-bold py-2.5 px-3 text-center transition"
+                class="inline-flex items-center justify-center rounded-xl border border-[#1E293B] bg-[#020617] hover:border-[#00F0FF] text-slate-200 text-xs font-bold py-2.5 px-3 text-center transition"
               >
                 Buy The Interrogator: Biographies &mdash; $10 &rarr;
               </a>
               <a
                 href="https://buy.stripe.com/5kQ00j1io2YG83vdcT7g402"
-                class="inline-flex items-center justify-center rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-amber-950 text-xs font-bold py-2.5 px-3 text-center transition whitespace-pre"
+                class="inline-flex items-center justify-center rounded-xl border border-[#1E293B] bg-[#020617] hover:border-[#38BDF8] text-slate-200 text-xs font-bold py-2.5 px-3 text-center transition whitespace-pre"
               >
                 Buy The Provocateur  Fiction &mdash; $10 &rarr;
               </a>
@@ -261,10 +278,10 @@
     </div>
   </main>
 
-  <footer class="border-t border-slate-200 bg-white py-5 text-center text-xs text-slate-500">
-    49Caliber Labs &bull; Solano County, California &bull;
-    <a href="./privacy.html" class="underline hover:text-slate-700">Privacy &amp; Telemetry Policy</a> &bull;
-    <a href="mailto:jthreet@49caliber.com" class="underline hover:text-slate-700">jthreet@49caliber.com</a>
+  <footer class="border-t border-[#1E293B] bg-[#020617] py-6 text-center text-xs font-mono text-[#64748B]">
+    49Caliber Labs, Inc. &bull; Solano County, California &bull;
+    <a href="./privacy.html" class="text-[#38BDF8] hover:underline">Privacy Policy</a> &bull;
+    <a href="mailto:jthreet@49caliber.com" class="text-[#38BDF8] hover:underline">jthreet@49caliber.com</a>
   </footer>
 
   <script>
@@ -339,11 +356,11 @@
       function setBadge(text, variant) {
         statusBadge.textContent = text;
         if (variant === 'paid') {
-          statusBadge.className = 'shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200';
+          statusBadge.className = 'shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-mono font-semibold bg-emerald-950/70 text-emerald-300 border border-emerald-500/40';
         } else if (variant === 'warn') {
-          statusBadge.className = 'shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200';
+          statusBadge.className = 'shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-mono font-semibold bg-amber-950/70 text-amber-300 border border-amber-500/40';
         } else {
-          statusBadge.className = 'shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200';
+          statusBadge.className = 'shrink-0 inline-flex items-center px-3 py-1 rounded-full text-xs font-mono font-semibold bg-[#0F172A] text-[#00F0FF] border border-[#00F0FF]/40';
         }
       }
 
@@ -363,8 +380,8 @@
           return;
         }
         authFeedback.className = isWarning
-          ? 'rounded-xl border border-amber-300 bg-amber-50 p-3 text-xs text-amber-950'
-          : 'rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-xs text-emerald-950';
+          ? 'rounded-xl border border-amber-500/40 bg-amber-950/60 p-3 text-xs text-amber-200'
+          : 'rounded-xl border border-emerald-500/40 bg-emerald-950/60 p-3 text-xs text-emerald-200';
         authFeedback.innerHTML = htmlMessage;
         authFeedback.classList.remove('hidden');
       }
@@ -379,7 +396,7 @@
         if (allowRecheckSessionId) {
           const btn = document.createElement('button');
           btn.type = 'button';
-          btn.className = 'inline-flex items-center rounded-lg bg-amber-800 hover:bg-amber-900 text-white text-xs font-semibold px-3 py-1.5 transition cursor-pointer';
+          btn.className = 'inline-flex items-center rounded-lg bg-[#00F0FF] hover:bg-[#38BDF8] text-[#020617] text-xs font-extrabold px-3 py-1.5 transition cursor-pointer';
           btn.textContent = 'Re-check Settlement Status';
           btn.addEventListener('click', function () {
             void verifySession(allowRecheckSessionId);
@@ -409,28 +426,24 @@
               ? (order.apkSizeBytes / (1024 * 1024)).toFixed(2) + ' MB'
               : '';
             const launchHref = order.webLaunchUrl || order.webAppUrl || './index.html';
-            const isPool = order.product === 'nfl-pool';
-            const accentBtn = isPool
-              ? 'bg-amber-600 hover:bg-amber-700 text-white'
-              : 'bg-sky-600 hover:bg-sky-700 text-white';
 
             return (
-              '<div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 space-y-4">' +
+              '<div class="rounded-2xl border border-[#1E293B] bg-[#0F172A] p-5 space-y-4">' +
                 '<div class="flex flex-wrap items-start justify-between gap-2">' +
                   '<div>' +
-                    '<div class="text-sm font-extrabold text-slate-900">' + escapeHtml(order.productName || '49Caliber Labs Release') + '</div>' +
-                    '<div class="text-xs font-mono text-slate-600 mt-0.5">' +
+                    '<div class="text-sm font-extrabold text-white">' + escapeHtml(order.productName || '49Caliber Labs Release') + '</div>' +
+                    '<div class="text-xs font-mono text-[#64748B] mt-0.5">' +
                       'Order: ' + escapeHtml(order.sessionId) + ' &bull; ' + escapeHtml(amountFmt) +
                       (order.customerEmailMasked ? ' &bull; ' + escapeHtml(order.customerEmailMasked) : '') +
                     '</div>' +
                   '</div>' +
-                  (order.maxContenders ? '<span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-100 text-amber-900">Up to ' + escapeHtml(order.maxContenders) + ' Contenders</span>' : '') +
+                  (order.maxContenders ? '<span class="px-2.5 py-1 rounded-full text-[11px] font-mono font-bold bg-[#00F0FF]/15 text-[#00F0FF] border border-[#00F0FF]/35">Up to ' + escapeHtml(order.maxContenders) + ' Contenders</span>' : '') +
                 '</div>' +
                 '<div class="flex flex-col sm:flex-row gap-3">' +
-                  '<a href="' + escapeHtml(order.downloadUrl) + '" data-track-apk="' + escapeHtml(order.sku || order.product || 'software') + '" data-track-version="' + escapeHtml(order.version || '1.0.0') + '" class="flex-1 inline-flex items-center justify-center gap-2 rounded-xl ' + accentBtn + ' font-semibold text-sm py-3 px-4 shadow-xs transition">' +
+                  '<a href="' + escapeHtml(order.downloadUrl) + '" data-track-apk="' + escapeHtml(order.sku || order.product || 'software') + '" data-track-version="' + escapeHtml(order.version || '1.0.0') + '" class="flex-1 inline-flex items-center justify-center gap-2 rounded-xl bg-[#00F0FF] hover:bg-[#38BDF8] text-[#020617] font-extrabold text-sm py-3 px-4 transition">' +
                     'Download ' + escapeHtml(order.apkFilename || 'Android APK') + (sizeMb ? ' (' + escapeHtml(sizeMb) + ')' : '') +
                   '</a>' +
-                  '<a href="' + escapeHtml(launchHref) + '" data-track-launch="' + escapeHtml(order.sku || order.product || 'software') + '" class="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm py-3 px-4 transition">' +
+                  '<a href="' + escapeHtml(launchHref) + '" data-track-launch="' + escapeHtml(order.sku || order.product || 'software') + '" class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#020617] border border-[#38BDF8] hover:border-[#00F0FF] text-white font-semibold text-sm py-3 px-4 transition">' +
                     'Launch &amp; Unlock Web App &rarr;' +
                   '</a>' +
                 '</div>' +
@@ -705,7 +718,7 @@
             if (code === 'auth/unauthorized-domain') {
               showFeedback(
                 '<strong>Open Primary Portal for Google Sign-In:</strong> ' +
-                '<a href="https://caliber-labs.web.app/download.html" class="underline font-semibold text-sky-800">caliber-labs.web.app/download.html &rarr;</a>',
+                '<a href="https://caliber-labs.web.app/download.html" class="underline font-semibold text-[#00F0FF]">caliber-labs.web.app/download.html &rarr;</a>',
                 true
               );
               return;

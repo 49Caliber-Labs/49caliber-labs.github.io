@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,87 +16,108 @@
     gtag('config', 'G-W81F0VN40N');
     gtag('config', 'G-6S9T9EQYT6');
   </script>
-  <title>Privacy Policy & Telemetry Governance | 49Caliber Labs</title>
-  <link rel="icon" type="image/svg+xml" href="./assets/49caliber_logo_crosshairs_animated.svg">
+  <title>Privacy Policy &amp; Telemetry Governance | 49Caliber Labs, Inc.</title>
+  <link rel="icon" type="image/svg+xml" href="./49caliber_logo_vector.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      background-color: #0F172A;
+      background-image:
+        linear-gradient(to right, rgba(30, 41, 59, 0.55) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 41, 59, 0.55) 1px, transparent 1px);
+      background-size: 40px 40px;
+      color: #F8FAFC;
+      font-family: 'Inter', sans-serif;
+    }
+    .font-display { font-family: 'Inter Tight', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-900 font-sans antialiased">
-  <header class="bg-white border-b border-slate-200">
+<body class="antialiased min-h-screen flex flex-col selection:bg-[#00F0FF] selection:text-[#020617]">
+  <header class="bg-[#020617]/95 backdrop-blur border-b border-[#1E293B]">
     <div class="max-w-4xl mx-auto px-6 h-20 flex items-center justify-between">
       <a href="./index.html" class="flex items-center gap-3">
-        <img src="./assets/49caliber_logo_crosshairs_animated.svg" alt="49Caliber Labs" class="w-10 h-10 rounded-xl border border-sky-200 object-cover" />
+        <img src="./49caliber_logo_vector.svg" alt="49Caliber Labs" class="w-10 h-10 rounded-xl border border-[#00F0FF]/50 object-cover" />
         <div>
-          <span class="font-extrabold text-lg text-slate-900">49CALIBER</span>
-          <span class="font-light text-lg text-sky-600">LABS</span>
+          <span class="font-display font-black text-lg text-white">49CALIBER</span>
+          <span class="font-display font-bold text-lg text-[#00F0FF] tracking-[0.16em] ml-1">LABS</span>
         </div>
       </a>
-      <a href="./index.html" class="text-sm font-semibold text-sky-600 hover:text-sky-800">&larr; Back to Main Portal</a>
+      <a href="./index.html" class="text-xs sm:text-sm font-mono font-semibold text-[#00F0FF] hover:underline">&larr; Back to Trident Hub</a>
     </div>
   </header>
 
-  <main class="max-w-4xl mx-auto px-6 py-12">
-    <div class="bg-white rounded-2xl border border-slate-200 p-8 sm:p-10 shadow-sm space-y-6">
-      <div class="border-b border-slate-200 pb-6">
-        <span class="text-xs font-mono uppercase tracking-wider text-sky-600 font-semibold">Legal & Play Store Compliance</span>
-        <h1 class="text-3xl font-extrabold text-slate-900 mt-1">Privacy Policy</h1>
-        <p class="text-xs text-slate-500 mt-2">Effective Date: December 6, 2026 &bull; 49Caliber Labs (Solano County, California)</p>
+  <main class="flex-1 max-w-4xl w-full mx-auto px-6 py-12">
+    <div class="bg-[#020617]/95 rounded-2xl border border-[#1E293B] p-8 sm:p-10 shadow-2xl space-y-6">
+      <div class="border-b border-[#1E293B] pb-6">
+        <span class="text-xs font-mono uppercase tracking-wider text-[#00F0FF] font-bold">Legal &amp; Google Play Production Compliance</span>
+        <h1 class="font-display text-3xl font-extrabold text-white mt-1">Privacy Policy &amp; Telemetry Governance</h1>
+        <p class="text-xs font-mono text-[#64748B] mt-2">Effective Date: December 6, 2026 &bull; 49Caliber Labs, Inc. (CA C-Corp #B20260491034 &bull; Solano County, CA)</p>
       </div>
 
       <section class="space-y-2">
-        <h2 class="text-lg font-bold text-slate-900">1. Privacy Overview</h2>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          49Caliber Labs does not sell, rent, or monetize personal user data. Website and storefront processing is described below and is separate from the local storage, permissions, and network behavior of native apps, which are covered by their individual policies.
+        <h2 class="text-lg font-bold text-white">1. Privacy Overview</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          49Caliber Labs, Inc. does not sell, rent, or monetize personal user data. Website and storefront processing is described below and is separate from the local storage, permissions, and network behavior of native apps, which are covered by their individual policies.
         </p>
       </section>
 
       <section class="space-y-2">
-        <h2 class="text-lg font-bold text-slate-900">2. Website, Analytics &amp; Storefront Processing</h2>
-        <ul class="list-disc list-inside text-sm text-slate-600 space-y-1.5">
-          <li><strong>Google Analytics:</strong> Public website pages load Google Analytics with two measurement IDs and a cross-domain linker configured for the storefront and associated domains. Google Analytics may process website usage, interaction, and device/browser information. The website is tracked; we do not claim zero website tracking.</li>
-          <li><strong>Account and Download Verification:</strong> Download pages use Firebase Authentication (Google sign-in or email-link sign-in) and Firestore-backed purchase lookups. Verification can involve an account email, authenticated account information, or a Stripe Checkout session ID.</li>
-          <li><strong>Orders and Payments:</strong> Stripe Checkout handles purchases, and download pages use Stripe order/receipt lookups to verify purchases. Payment and order information is processed by Stripe and the services used to fulfill downloads.</li>
+        <h2 class="text-lg font-bold text-white">2. Website, Analytics &amp; Storefront Processing</h2>
+        <ul class="list-disc list-inside text-sm text-slate-300 space-y-1.5">
+          <li><strong class="text-white">Google Analytics:</strong> Public website pages load Google Analytics with two measurement IDs and a cross-domain linker configured for the storefront and associated domains. Google Analytics may process website usage, interaction, and device/browser information. The website is tracked; we do not claim zero website tracking.</li>
+          <li><strong class="text-white">Account and Download Verification:</strong> Download pages use Firebase Authentication (Google sign-in or email-link sign-in) and Firestore-backed purchase lookups (<code class="font-mono text-xs text-[#38BDF8]">caliber-labs</code>). Verification can involve an account email, authenticated account information, or a Stripe Checkout session ID.</li>
+          <li><strong class="text-white">Orders and Payments:</strong> Stripe Checkout handles purchases, and download pages use Stripe order/receipt lookups to verify purchases. Payment and order information is processed by Stripe and the services used to fulfill downloads.</li>
         </ul>
-        <p class="text-sm text-slate-600 leading-relaxed">
+        <p class="text-sm text-slate-300 leading-relaxed">
           These website and storefront services are distinct from claims about native app builds. The individual app policies below describe app-specific data practices and do not describe website analytics or storefront order verification.
         </p>
       </section>
 
       <section class="space-y-2">
-        <h2 class="text-lg font-bold text-slate-900">3. Hardware Permissions (Bluetooth LE, USB OTG, &amp; Location)</h2>
-        <ul class="list-disc list-inside text-sm text-slate-600 space-y-1.5">
-          <li><strong>Bluetooth Low Energy (BLE GATT) & USB-Serial OTG:</strong> Used strictly on-device to pair with local 902–928 MHz / 868 MHz LoRa transceivers and barometric sensors.</li>
-          <li><strong>Geolocation & Barometric Sensors:</strong> Processed locally on the user's device to compute environmental pressure gradients (&nabla;P), tidal harmonics, and local mesh coordinates. Coordinates are only transmitted over RF mesh when explicitly initiated by the operator.</li>
+        <h2 class="text-lg font-bold text-white">3. Hardware Permissions (Bluetooth LE, USB OTG, &amp; Location)</h2>
+        <ul class="list-disc list-inside text-sm text-slate-300 space-y-1.5">
+          <li><strong class="text-white">Bluetooth Low Energy (BLE GATT) &amp; USB-Serial OTG:</strong> Used strictly on-device to pair with local 902&ndash;928 MHz / 868 MHz LoRa transceivers and barometric sensors.</li>
+          <li><strong class="text-white">Geolocation &amp; Barometric Sensors:</strong> Processed locally on the user&rsquo;s device to compute environmental pressure gradients (&nabla;P), tidal harmonics, and local mesh coordinates. Coordinates are only transmitted over RF mesh when explicitly initiated by the operator.</li>
         </ul>
       </section>
 
       <section class="space-y-2">
-        <h2 class="text-lg font-bold text-slate-900">4. Data Retention &amp; Local Storage</h2>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Field logs, waypoints, and sensor snapshots are persisted locally on your device (`IndexedDB` / SQLite). Uninstalling the application or clearing local storage permanently removes all on-device data.
+        <h2 class="text-lg font-bold text-white">4. Data Retention &amp; Local Storage</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Field logs, waypoints, and sensor snapshots are persisted locally on your device (<code class="font-mono text-xs text-[#38BDF8]">IndexedDB</code> / SQLite). Uninstalling the application or clearing local storage permanently removes all on-device data.
         </p>
       </section>
 
       <section class="space-y-2">
-        <h2 class="text-lg font-bold text-slate-900">5. Application-Specific Google Play &amp; App Store Privacy Policies</h2>
-        <ul class="list-disc list-inside text-sm text-slate-600 space-y-1.5">
-          <li><a href="./bitewindow/privacy.html" class="text-sky-600 font-semibold underline">BiteWindow Vector7</a> (<code>com.caliber49labs.bitewindow</code> &bull; $10 One-Time &bull; Zero Ads)</li>
-          <li><a href="./nfl-pool/privacy.html" class="text-sky-600 font-semibold underline">Branham Hills Legacy Edition NFL Pool</a> (<code>com.caliber49labs.nflpool</code> Standard &le;20 &amp; <code>com.caliber49labs.nflpool.league</code> League &le;50 &bull; Zero Ads)</li>
-          <li><a href="./umpire-pool/privacy.html" class="text-sky-600 font-semibold underline">Umpire Pool</a> (<code>com.caliber49labs.umpirepool</code> &bull; Free MIT NFL Picks &amp; Points &bull; Gear Fundraising Offline)</li>
-          <li><a href="./ace10/privacy.html" class="text-sky-600 font-semibold underline">ACE-10 &bull; The Architect Council Engine</a> (<code>com.caliber49labs.ace10</code> &bull; Free Open-Source MIT Release)</li>
-          <li><a href="./meshmule/privacy.html" class="text-sky-600 font-semibold underline">MeshMule-Core &bull; 915 MHz DTN &amp; SAR Utility</a> (<code>com.caliber49labs.meshmule</code> &bull; Free Open-Source MIT Release)</li>
-          <li><a href="./interrogator/privacy.html" class="text-sky-600 font-semibold underline">Interrogator Field Companion</a> (<code>com.caliber49labs.interrogator</code> &bull; Free Android Field Companion for The Interrogator: Biographies &bull; Zero Ads)</li>
-          <li><a href="./provocateur/privacy.html" class="text-sky-600 font-semibold underline">Provocateur Field Companion</a> (<code>com.caliber49labs.provocateur</code> &bull; Free Android Field Companion for <span class="whitespace-pre">The Provocateur  Fiction</span> &bull; Zero Ads)</li>
+        <h2 class="text-lg font-bold text-white">5. Application-Specific Google Play &amp; App Store Privacy Policies</h2>
+        <ul class="list-disc list-inside text-sm text-slate-300 space-y-2">
+          <li><a href="./bitewindow/privacy.html" class="text-[#00F0FF] font-semibold underline">BiteWindow Vector7</a> (<code class="font-mono text-xs text-[#38BDF8]">com.caliber49labs.bitewindow</code> &bull; $10.00 Play Store / $9.99 Web &bull; Zero Ads)</li>
+          <li><a href="./nfl-pool/privacy.html" class="text-[#00F0FF] font-semibold underline">Branham Hills Legacy Edition NFL Pool</a> (<code class="font-mono text-xs text-[#38BDF8]">com.caliber49labs.nflpool</code> Standard &le;20 &amp; <code class="font-mono text-xs text-[#38BDF8]">com.caliber49labs.nflpool.league</code> League &le;50 &bull; Zero Ads)</li>
+          <li><a href="./umpire-pool/privacy.html" class="text-[#00F0FF] font-semibold underline">Umpire Pool Gear Edition</a> (<code class="font-mono text-xs text-[#38BDF8]">com.caliber49labs.umpirepool</code> &bull; Free MIT NFL Picks &amp; Points &bull; Gear Fundraising Offline)</li>
+          <li><a href="./ace10/privacy.html" class="text-[#00F0FF] font-semibold underline">ACE-10 &bull; The Architect Council Engine</a> (<code class="font-mono text-xs text-[#38BDF8]">com.caliber49labs.ace10</code> &bull; Free Open-Source MIT Release)</li>
+          <li><a href="./meshmule/privacy.html" class="text-[#00F0FF] font-semibold underline">MeshMule-Core &bull; 915 MHz DTN &amp; SAR Utility</a> (<code class="font-mono text-xs text-[#38BDF8]">com.caliber49labs.meshmule</code> &bull; Free Open-Source MIT Release)</li>
+          <li><a href="./interrogator/privacy.html" class="text-[#00F0FF] font-semibold underline">Interrogator Field Companion</a> (<code class="font-mono text-xs text-[#38BDF8]">com.caliber49labs.interrogator</code> &bull; Free Android Field Companion for The Interrogator: Biographies &bull; Zero Ads)</li>
+          <li><a href="./provocateur/privacy.html" class="text-[#00F0FF] font-semibold underline">Provocateur Field Companion</a> (<code class="font-mono text-xs text-[#38BDF8]">com.caliber49labs.provocateur</code> &bull; Free Android Field Companion for <span class="whitespace-pre">The Provocateur  Fiction</span> &bull; Zero Ads)</li>
         </ul>
       </section>
 
       <section class="space-y-2">
-        <h2 class="text-lg font-bold text-slate-900">6. Contact Information</h2>
-        <p class="text-sm text-slate-600 leading-relaxed">
+        <h2 class="text-lg font-bold text-white">6. Contact Information</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
           For privacy, security, or compliance inquiries regarding 49Caliber Labs applications or hardware:<br>
-          <strong>49Caliber Labs</strong> &bull; Solano County, Vallejo, CA &bull; <a href="mailto:jthreet@49caliber.com" class="text-sky-600 underline">jthreet@49caliber.com</a> &bull; <a href="https://github.com/49Caliber-Labs" class="text-sky-600 underline">github.com/49Caliber-Labs</a>
+          <strong class="text-white">49Caliber Labs, Inc.</strong> &bull; 1200 Monterey St, Ste A, Vallejo, CA 94590 &bull; <a href="mailto:jthreet@49caliber.com" class="text-[#00F0FF] underline">jthreet@49caliber.com</a> &bull; <a href="https://github.com/49Caliber-Labs" class="text-[#38BDF8] underline">github.com/49Caliber-Labs</a>
         </p>
       </section>
     </div>
   </main>
+
+  <footer class="border-t border-[#1E293B] bg-[#020617] py-6 text-center text-xs font-mono text-[#64748B]">
+    &copy; 2026 49Caliber Labs, Inc. &bull; Solano County, California
+  </footer>
 </body>
 </html>

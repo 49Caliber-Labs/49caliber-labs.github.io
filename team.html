@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,122 +16,203 @@
     gtag('config', 'G-W81F0VN40N');
     gtag('config', 'G-6S9T9EQYT6');
   </script>
-  <title>Founding Team &amp; Leadership | 49Caliber Labs</title>
-  <meta name="description" content="Founding team, executive leadership, and engineering staff structure of 49Caliber Labs (Vallejo, CA) and sister field operations partner Orion General Contracting, Inc.">
+  <title>Founder Story, Leadership &amp; Trident Divisions | 49Caliber Labs, Inc.</title>
+  <meta name="description" content="Joel D. Threet Jr. — Thirty years in heavy civil and federal rigging (2,500+ hours on Alcatraz Island) rebuilt with agentic AI into 49Caliber Labs, Inc. (6/6 live on Google Play, 23 MIT RF modules) and Orion General Contracting, Inc.">
   <link rel="canonical" href="https://49caliber.com/team.html">
-  <link rel="icon" type="image/svg+xml" href="./assets/49caliber_logo_crosshairs_animated.svg">
+  <link rel="icon" type="image/svg+xml" href="./49caliber_logo_vector.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      background-color: #0F172A;
+      background-image:
+        linear-gradient(to right, rgba(30, 41, 59, 0.55) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 41, 59, 0.55) 1px, transparent 1px);
+      background-size: 40px 40px;
+      color: #F8FAFC;
+      font-family: 'Inter', sans-serif;
+    }
+    .font-display { font-family: 'Inter Tight', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    @keyframes rfPulse {
+      0% { transform: scale(0.92); opacity: 0.6; }
+      75%, 100% { transform: scale(1.2); opacity: 0; }
+    }
+    @keyframes reticleGlow {
+      0%, 100% { border-color: rgba(0, 240, 255, 0.6); box-shadow: 0 0 10px rgba(0, 240, 255, 0.16); }
+      50% { border-color: #00F0FF; box-shadow: 0 0 18px rgba(0, 240, 255, 0.38); }
+    }
+    .rf-pulse-ring {
+      position: absolute; inset: -6px; border-radius: 9999px;
+      border: 1.5px solid rgba(0, 240, 255, 0.45); pointer-events: none;
+      animation: rfPulse 3.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .reticle-card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.95) 0%, rgba(2, 6, 23, 0.94) 100%);
+      border: 1px solid #1E293B;
+      border-radius: 1rem;
+    }
+    .reticle-brackets::before, .reticle-brackets::after {
+      content: ''; position: absolute; width: 14px; height: 14px; pointer-events: none;
+      animation: reticleGlow 4s ease-in-out infinite;
+    }
+    .reticle-brackets::before { top: -1px; right: -1px; border-top: 2px solid #00F0FF; border-right: 2px solid #00F0FF; border-top-right-radius: 0.35rem; }
+    .reticle-brackets::after { bottom: -1px; left: -1px; border-bottom: 2px solid #00F0FF; border-left: 2px solid #00F0FF; border-bottom-left-radius: 0.35rem; }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-900 font-sans antialiased">
-  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-40">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-18 flex items-center justify-between gap-4">
+<body class="antialiased selection:bg-[#00F0FF] selection:text-[#020617] min-h-screen flex flex-col">
+  <!-- Telemetry Strip -->
+  <div class="bg-[#020617] border-b border-[#1E293B] text-[11px] font-mono py-2 px-4">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2 text-[#64748B]">
+      <span class="text-[#00F0FF] font-bold">CA C-Corp #B20260491034 &bull; EIN 43-2907122</span>
+      <span class="text-slate-300">6/6 Live on Google Play &bull; Orion Corp #6187889 &bull; Vallejo, CA</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-[#020617]/95 backdrop-blur-md border-b border-[#1E293B] sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
       <a href="./index.html" class="flex items-center gap-3 shrink-0">
-        <img src="./assets/49caliber_logo_crosshairs_animated.svg" alt="49Caliber Labs" class="w-10 h-10 rounded-xl border border-sky-200 object-cover" />
+        <img src="./49caliber_logo_vector.svg" alt="49Caliber Labs" class="w-11 h-11 rounded-xl border border-[#00F0FF]/50 object-cover" />
         <div>
-          <span class="font-extrabold text-lg text-slate-900">49CALIBER</span>
-          <span class="font-light text-lg text-sky-600">LABS</span>
+          <span class="font-display font-black text-lg tracking-wider text-white">49CALIBER</span>
+          <span class="font-display font-bold text-lg tracking-[0.18em] text-[#00F0FF] ml-1">LABS</span>
         </div>
       </a>
-      <nav class="hidden md:flex items-center gap-5 text-xs font-semibold text-slate-600">
-        <a href="./index.html" class="hover:text-sky-700">Home</a>
-        <a href="./team.html" class="text-sky-700 font-bold">Team</a>
-        <a href="./hydro-telemetry.html" class="hover:text-sky-700">Hydro Telemetry</a>
-        <a href="./rf-broadband.html" class="hover:text-sky-700">RF &amp; Antennas</a>
-        <a href="./orion-partner.html" class="hover:text-sky-700">Orion Partner</a>
-        <a href="./index.html#releases" class="px-3 py-1.5 rounded-lg bg-sky-600 text-white hover:bg-sky-700">Get BiteWindow ($10)</a>
+      <nav class="hidden md:flex items-center gap-5 text-xs font-semibold text-slate-300">
+        <a href="./index.html" class="hover:text-[#00F0FF] transition">Trident Hub</a>
+        <a href="./team.html" class="text-[#00F0FF] font-bold">Founder &amp; Team</a>
+        <a href="./hydro-telemetry.html" class="hover:text-[#38BDF8] transition">Hydro Telemetry</a>
+        <a href="./rf-broadband.html" class="hover:text-[#38BDF8] transition">RF &amp; Antennas</a>
+        <a href="./orion-partner.html" class="hover:text-[#38BDF8] transition">Orion Partner</a>
+        <a href="./index.html#prong-software" class="px-3.5 py-2 rounded-lg bg-[#00F0FF] text-[#020617] font-extrabold hover:bg-[#38BDF8] transition">Live Apps</a>
       </nav>
     </div>
   </header>
 
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-12 space-y-10">
-    <section class="bg-white rounded-3xl border border-slate-200 p-8 sm:p-10 shadow-sm space-y-4">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-800 text-xs font-mono font-semibold uppercase tracking-wider">
-        CA C-Corp #B20260491034 &bull; IRS EIN 43-2907122 &bull; D&amp;B DFC-736706 &bull; Vallejo, CA
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-12 space-y-10">
+    <!-- Hero Card -->
+    <section class="reticle-card reticle-brackets p-8 sm:p-10 space-y-5">
+      <div class="flex flex-wrap gap-2 text-xs font-mono">
+        <span class="px-3 py-1 rounded-full bg-[#020617] border border-[#00F0FF]/40 text-[#00F0FF] font-bold">CA C-Corp #B20260491034 | EIN 43-2907122</span>
+        <span class="px-3 py-1 rounded-full bg-[#020617] border border-[#38BDF8]/40 text-[#38BDF8] font-bold">Orion Corp #6187889 | 30-Yr Civil &amp; Federal Rigging</span>
+        <span class="px-3 py-1 rounded-full bg-[#020617] border border-[#1E293B] text-slate-300">D&amp;B DFC-736706 &bull; Vallejo, CA</span>
       </div>
-      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-        Founding Team, Leadership &amp; Engineering Organization
+
+      <h1 class="font-display text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
+        Thirty Years in the Dirt, Steel, and Concrete&mdash;<span class="text-[#00F0FF]">Rebuilt With Agentic AI.</span>
       </h1>
-      <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
-        <strong>49Caliber Labs, Inc.</strong> is headquartered at <strong>1200 Monterey Street, Ste A, Vallejo, CA 94590</strong> (Phone: <span class="font-mono text-slate-800">(541) 848-7050</span>; Billing: <strong>2635 Napa St, Box 44, Vallejo, CA 94590</strong>). We combine three decades of heavy field infrastructure execution with modern full-stack cloud engineering, AI systems architecture, and Sub-GHz RF hardware development.
+
+      <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-4xl">
+        <strong>49Caliber Labs, Inc.</strong> and sister field-infrastructure corporation <strong>Orion General Contracting, Inc.</strong> are headquartered at <strong>1200 Monterey Street, Ste A, Vallejo, CA 94590</strong> (Phone: <span class="font-mono text-white">(541) 848-7050</span>; Mail: <strong>2635 Napa St, Box 44, Vallejo, CA 94590</strong>). Together they operate as a live commercial software studio, an open-source Sub-GHz RF research group, and a physical field-validation enterprise.
       </p>
     </section>
 
-    <section class="bg-white rounded-3xl border border-slate-200 p-8 shadow-sm space-y-6">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-6">
+    <!-- Principal Profile & 4-Beat Transformation Arc -->
+    <section class="reticle-card p-8 sm:p-10 space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5 border-b border-[#1E293B] pb-6">
         <div class="flex items-center gap-4">
-          <div class="w-16 h-16 rounded-2xl bg-slate-900 text-white flex items-center justify-center font-extrabold text-xl tracking-tight border border-sky-400/40">
+          <div class="relative w-16 h-16 rounded-2xl bg-[#020617] border-2 border-[#00F0FF] text-[#00F0FF] flex items-center justify-center font-display font-black text-2xl shrink-0">
+            <div class="rf-pulse-ring hidden sm:block"></div>
             JT
           </div>
           <div>
-            <div class="text-xs font-mono font-bold uppercase tracking-wider text-sky-700">Founder &amp; Executive Leadership</div>
-            <h2 class="text-2xl font-extrabold text-slate-900">Joel D. Threet Jr.</h2>
-            <div class="text-sm font-semibold text-slate-600">Founder, Chief Executive Officer &amp; Principal Systems Architect</div>
+            <div class="text-xs font-mono font-bold uppercase tracking-wider text-[#00F0FF]">Founder &amp; Principal Systems Architect</div>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white">Joel D. Threet Jr.</h2>
+            <div class="text-xs sm:text-sm text-slate-300">Founder &amp; CEO, 49Caliber Labs, Inc. &bull; President, Orion General Contracting, Inc.</div>
           </div>
         </div>
         <div class="flex flex-wrap gap-2 text-xs font-mono">
-          <a href="mailto:jthreet@49caliber.com" class="px-3 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200">
-            jthreet@49caliber.com
-          </a>
-          <a href="https://www.linkedin.com/in/joel-threet/" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-lg bg-[#0A66C2] hover:bg-[#004182] text-white">
-            LinkedIn &rarr;
-          </a>
-          <a href="https://github.com/49Caliber-Labs" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white">
-            GitHub: 49Caliber-Labs &rarr;
-          </a>
+          <a href="mailto:jthreet@49caliber.com" class="px-3.5 py-2 rounded-lg bg-[#020617] border border-[#1E293B] hover:border-[#00F0FF] text-slate-200">jthreet@49caliber.com</a>
+          <a href="https://www.linkedin.com/in/joel-threet/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-[#0A66C2] hover:bg-[#004182] text-white font-bold">LinkedIn &rarr;</a>
+          <a href="https://github.com/49Caliber-Labs" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-[#020617] border border-[#38BDF8]/50 text-[#38BDF8] font-bold">GitHub: 49Caliber-Labs &rarr;</a>
         </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-600 leading-relaxed">
-        <div class="space-y-3">
-          <h3 class="font-bold text-slate-900 text-base">Systems, AI &amp; RF Engineering Scope</h3>
-          <p>
-            Architects 49Caliber Labs&rsquo;s hardware, open-source protocols, and commercial cloud software stack&mdash;including <strong>BiteWindow Vector7</strong> (live Web/PWA/Android telemetry app with Stripe and Google Cloud Run / Firebase fulfillment), <strong>MeshMule-Core</strong> (23-module MIT Sub-GHz LoRa protocol and barometric phased-array solver), <strong>Cal-Node V2</strong> autonomous field harvesters, and <strong>ACE-10</strong> deterministic AI engineering workflows.
+      <!-- 4 Beats -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="rounded-2xl bg-[#020617] border border-[#1E293B] p-6 space-y-2.5">
+          <div class="text-xs font-mono font-bold text-[#00F0FF] uppercase">Beat 01 // The Grit (1995&ndash;Present)</div>
+          <h3 class="font-display text-xl font-bold text-white">Heavy Civil, Crane Rigging &amp; Alcatraz Island</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Started in 1995 on commercial, industrial, and heavy civil sites. Spent three decades running bulk earthwork, hillside slope stabilization, deep excavation shoring, underground utilities, crane rigging, and <strong>2,500+ documented operational hours on Alcatraz Island</strong> leading structural restoration, high-security marine logistics, and safety/technical workforce training for active-duty military and transitioning veterans.
           </p>
         </div>
-        <div class="space-y-3">
-          <h3 class="font-bold text-slate-900 text-base">30-Year Infrastructure &amp; Field Legacy (1995&ndash;Present)</h3>
-          <p>
-            Brings 30 years of heavy civil, commercial construction, and mission-critical site leadership alongside <strong>2,500+ documented operational hours</strong> directing federal and historic structural restoration, crane rigging, high-security marine logistics, and safety/technical instruction for active military personnel and transitioning veterans.
+
+        <div class="rounded-2xl bg-[#020617] border border-[#1E293B] p-6 space-y-2.5">
+          <div class="text-xs font-mono font-bold text-[#38BDF8] uppercase">Beat 02 // The Pivot</div>
+          <h3 class="font-display text-xl font-bold text-white">Real-World Systems Instincts + Agentic AI</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Instead of aging out as a worn-down construction lifer, took 30 years of physical tolerances, load-path discipline, and failure-mode intuition and paired them with modern agentic AI engineering workflows (Antigravity + the open-source <strong>ACE-10 Architect Council</strong> 4-Gate / Zero-Stub specification).
           </p>
-          <div class="flex flex-wrap gap-1.5 pt-1 text-[11px] font-mono text-slate-700">
-            <span class="px-2 py-1 rounded bg-slate-100 border border-slate-200">3M Fall Protection Competent Person</span>
-            <span class="px-2 py-1 rounded bg-slate-100 border border-slate-200">CFTT Grade I</span>
-            <span class="px-2 py-1 rounded bg-slate-100 border border-slate-200">Procore Certified: Superintendent</span>
-            <span class="px-2 py-1 rounded bg-slate-100 border border-slate-200">EPA / HUD Certified Renovator</span>
-          </div>
         </div>
+
+        <div class="rounded-2xl bg-[#020617] border border-[#1E293B] p-6 space-y-2.5">
+          <div class="text-xs font-mono font-bold text-[#00F0FF] uppercase">Beat 03 // The Output</div>
+          <h3 class="font-display text-xl font-bold text-white">6 of 6 Live on Google Play + 23 MIT Modules</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            In weeks&mdash;not years&mdash;built and incorporated <strong>49Caliber Labs, Inc.</strong>, wired live Stripe Checkout (<code class="font-mono text-xs text-[#38BDF8]">acct_1UbVjdEi4SHIpxZb</code>) and Google Cloud Run / Enterprise Firestore fulfillment (<code class="font-mono text-xs text-[#38BDF8]">caliber-labs</code>), open-sourced 23 TypeScript RF mesh modules (64 passing tests), and shipped <strong>6 production Android apps to Google Play</strong>.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-[#020617] border border-[#1E293B] p-6 space-y-2.5">
+          <div class="text-xs font-mono font-bold text-[#38BDF8] uppercase">Beat 04 // The Full Circle</div>
+          <h3 class="font-display text-xl font-bold text-white">Bridging Software &amp; AI Back Into Field Iron</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Now connecting software and Edge AI back into rugged terrain&mdash;deploying off-grid 915 MHz canyon/estuary telemetry ($85 tags / $260 solar rim repeaters), 50-ohm VNA-tuned antenna arrays, 10 MHz&ndash;1.2 GHz RX-only broadbanding, and physical site execution with <strong>Orion General Contracting, Inc.</strong>
+          </p>
+        </div>
+      </div>
+
+      <!-- Verified Credentials -->
+      <div class="pt-2 flex flex-wrap gap-2 text-xs font-mono">
+        <span class="px-3 py-1.5 rounded-lg bg-[#020617] border border-[#00F0FF]/40 text-[#00F0FF]">Procore Certified: Superintendent</span>
+        <span class="px-3 py-1.5 rounded-lg bg-[#020617] border border-[#38BDF8]/40 text-[#38BDF8]">3M Fall Protection Competent Person</span>
+        <span class="px-3 py-1.5 rounded-lg bg-[#020617] border border-[#1E293B] text-slate-300">CFTT Grade I Concrete Technician</span>
+        <span class="px-3 py-1.5 rounded-lg bg-[#020617] border border-[#1E293B] text-slate-300">EPA / HUD Certified Renovator</span>
+        <span class="px-3 py-1.5 rounded-lg bg-[#020617] border border-[#1E293B] text-slate-300">Licensed Amateur Radio &amp; 50-&Omega; VNA Lab</span>
       </div>
     </section>
 
+    <!-- Trident Operating Divisions -->
     <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-2">
-        <div class="text-xs font-mono font-bold uppercase tracking-wider text-sky-700">Division 01</div>
-        <h3 class="text-lg font-bold text-slate-900">RF Hardware &amp; Firmware R&amp;D</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Sub-GHz canopy-penetrating mesh nodes (Cal-Node V2), ECN-X expeditionary MIMO gateways, VNA-matched 902&ndash;928 MHz antennas, and RX-only wideband LNA/SAW front ends.
+      <div class="reticle-card p-6 space-y-2.5">
+        <div class="text-xs font-mono font-bold uppercase tracking-wider text-[#00F0FF]">Prong 01 // Commercial Studio</div>
+        <h3 class="font-display text-lg font-extrabold text-white">Live Mobile, Web &amp; Desktop Apps</h3>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          BiteWindow Vector7, Branham Hills NFL Pool ($10/$20), Desktop Authoring Studios ($10 Win/macOS), Stripe Checkout, and GCP Cloud Run / Enterprise Firestore fulfillment.
         </p>
       </div>
 
-      <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-2">
-        <div class="text-xs font-mono font-bold uppercase tracking-wider text-emerald-700">Division 02</div>
-        <h3 class="text-lg font-bold text-slate-900">Cloud, AI &amp; Mobile Engineering</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Google Cloud Run, Enterprise Firestore, Vertex AI / Gemini integrations, TypeScript/React PWAs, Capacitor Android builds, and HMAC-signed release fulfillment.
+      <div class="reticle-card p-6 space-y-2.5">
+        <div class="text-xs font-mono font-bold uppercase tracking-wider text-[#38BDF8]">Prong 02 // Open-Source RF &amp; AI</div>
+        <h3 class="font-display text-lg font-extrabold text-white">Sub-GHz Mesh &amp; Edge Physics</h3>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          MeshMule-Core (24&ndash;38B CRC-16 LoRa framing, baro &nabla;P, RF moisture tomography), ACE-10 Architect Council, Umpire Pool, and 10 MHz&ndash;1.2 GHz RX-only broadband front-ends.
         </p>
       </div>
 
-      <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-2">
-        <div class="text-xs font-mono font-bold uppercase tracking-wider text-amber-700">Division 03 (Sister Corp)</div>
-        <h3 class="text-lg font-bold text-slate-900">Field Validation &amp; Infrastructure</h3>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Coordinated with sister corporation <a href="https://49caliber-labs.github.io/orion-general-contracting/" target="_blank" rel="noopener noreferrer" class="text-sky-700 underline font-semibold">Orion General Contracting, Inc.</a> (CA Corp #6187889, EIN 43-3059008, est. April 2024) directing coastal marine AIS logistics, civil engineering pre-construction, and RF field validation in Solano County.
+      <div class="reticle-card p-6 space-y-2.5">
+        <div class="text-xs font-mono font-bold uppercase tracking-wider text-[#00F0FF]">Prong 03 // Sister Corporation</div>
+        <h3 class="font-display text-lg font-extrabold text-white">Orion General Contracting, Inc.</h3>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          <a href="https://49caliber-labs.github.io/orion-general-contracting/" target="_blank" rel="noopener noreferrer" class="text-[#38BDF8] underline font-semibold">CA Corp #6187889</a> (EIN 43-3059008) executing Mare Island / Carquinez marine AIS logistics, Procore governance, and Active RF Field Validation across Northern California.
         </p>
       </div>
     </section>
   </main>
 
-  <footer class="border-t border-slate-200 bg-white py-6 text-center text-xs text-slate-500">
-    &copy; 2026 49Caliber Labs &bull; 1200 Monterey St, Ste A, Vallejo, CA 94590 &bull; <a href="./index.html" class="underline hover:text-slate-700">Home</a> &bull; <a href="./orion-partner.html" class="underline hover:text-slate-700">Orion Partner</a> &bull; <a href="./privacy.html" class="underline hover:text-slate-700">Privacy Policy</a>
+  <footer class="border-t border-[#1E293B] bg-[#020617] py-8 text-center text-xs font-mono text-[#64748B]">
+    &copy; 2026 49Caliber Labs, Inc. &bull; 1200 Monterey St, Ste A, Vallejo, CA 94590 &bull;
+    <a href="./index.html" class="text-[#38BDF8] hover:underline">Trident Hub</a> &bull;
+    <a href="./orion-partner.html" class="text-[#38BDF8] hover:underline">Orion Partner</a> &bull;
+    <a href="./privacy.html" class="text-[#38BDF8] hover:underline">Privacy Policy</a>
   </footer>
+  <script>if (window.lucide) window.lucide.createIcons();</script>
 </body>
 </html>
