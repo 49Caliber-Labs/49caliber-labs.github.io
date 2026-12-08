@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,91 +16,132 @@
     gtag('config', 'G-W81F0VN40N');
     gtag('config', 'G-6S9T9EQYT6');
   </script>
-  <title>Custom Antenna Design &amp; Receive-Only Broadband RF Telemetry | 49Caliber Labs</title>
-  <meta name="description" content="49Caliber Labs RF hardware engineering: VNA-tuned 915 MHz MeshMule antennas, marine collinear arrays, low-noise LNA front-ends, and zero-transmit receive-only broadbanding.">
+  <title>Custom VNA Antenna Design &amp; 10 MHz–1.2 GHz RX-Only Broadbanding | 49Caliber Labs</title>
+  <meta name="description" content="49Caliber Labs RF hardware engineering: 50-ohm VNA-tuned 915 MHz MeshMule antennas, $85 field tags, $260 solar rim repeaters, low-noise LNA/SAW front-ends, and zero-TX 10 MHz–1.2 GHz receive-only broadbanding.">
   <link rel="canonical" href="https://49caliber.com/rf-broadband.html">
-  <link rel="icon" type="image/svg+xml" href="./assets/49caliber_logo_crosshairs_animated.svg">
+  <link rel="icon" type="image/svg+xml" href="./49caliber_logo_vector.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      background-color: #0F172A;
+      background-image:
+        linear-gradient(to right, rgba(30, 41, 59, 0.55) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 41, 59, 0.55) 1px, transparent 1px);
+      background-size: 40px 40px;
+      color: #F8FAFC;
+      font-family: 'Inter', sans-serif;
+    }
+    .font-display { font-family: 'Inter Tight', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .reticle-card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.95) 0%, rgba(2, 6, 23, 0.94) 100%);
+      border: 1px solid #1E293B;
+      border-radius: 1rem;
+    }
+    .reticle-brackets::before, .reticle-brackets::after {
+      content: ''; position: absolute; width: 14px; height: 14px; pointer-events: none;
+    }
+    .reticle-brackets::before { top: -1px; right: -1px; border-top: 2px solid #00F0FF; border-right: 2px solid #00F0FF; border-top-right-radius: 0.35rem; }
+    .reticle-brackets::after { bottom: -1px; left: -1px; border-bottom: 2px solid #00F0FF; border-left: 2px solid #00F0FF; border-bottom-left-radius: 0.35rem; }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-900 font-sans antialiased">
-  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-40">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-18 flex items-center justify-between gap-4">
+<body class="antialiased selection:bg-[#00F0FF] selection:text-[#020617] min-h-screen flex flex-col">
+  <div class="bg-[#020617] border-b border-[#1E293B] text-[11px] font-mono py-2 px-4">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2 text-[#64748B]">
+      <span class="text-[#00F0FF] font-bold">Prong 02 // Sub-GHz Mesh &amp; Wideband RX Hardware</span>
+      <span class="text-slate-300">902&ndash;928 MHz ISM &bull; 10 MHz&ndash;1.2 GHz Zero-TX RX</span>
+    </div>
+  </div>
+
+  <header class="bg-[#020617]/95 backdrop-blur-md border-b border-[#1E293B] sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
       <a href="./index.html" class="flex items-center gap-3 shrink-0">
-        <img src="./assets/49caliber_logo_crosshairs_animated.svg" alt="49Caliber Labs" class="w-10 h-10 rounded-xl border border-sky-200 object-cover" />
+        <img src="./49caliber_logo_vector.svg" alt="49Caliber Labs" class="w-11 h-11 rounded-xl border border-[#00F0FF]/50 object-cover" />
         <div>
-          <span class="font-extrabold text-lg text-slate-900">49CALIBER</span>
-          <span class="font-light text-lg text-sky-600">LABS</span>
+          <span class="font-display font-black text-lg tracking-wider text-white">49CALIBER</span>
+          <span class="font-display font-bold text-lg tracking-[0.18em] text-[#00F0FF] ml-1">LABS</span>
         </div>
       </a>
-      <nav class="hidden md:flex items-center gap-5 text-xs font-semibold text-slate-600">
-        <a href="./index.html" class="hover:text-sky-700">Home</a>
-        <a href="./hydro-telemetry.html" class="hover:text-sky-700">Hydro Telemetry</a>
-        <a href="./rf-broadband.html" class="text-sky-700 font-bold">RF &amp; Antennas</a>
-        <a href="./orion-partner.html" class="hover:text-sky-700">Orion Partner</a>
-        <a href="./index.html#releases" class="px-3 py-1.5 rounded-lg bg-sky-600 text-white hover:bg-sky-700">Get BiteWindow ($10)</a>
+      <nav class="hidden md:flex items-center gap-5 text-xs font-semibold text-slate-300">
+        <a href="./index.html" class="hover:text-[#00F0FF] transition">Trident Hub</a>
+        <a href="./team.html" class="hover:text-[#38BDF8] transition">Founder &amp; Team</a>
+        <a href="./hydro-telemetry.html" class="hover:text-[#38BDF8] transition">Hydro Telemetry</a>
+        <a href="./rf-broadband.html" class="text-[#00F0FF] font-bold">RF &amp; Antennas</a>
+        <a href="./orion-partner.html" class="hover:text-[#38BDF8] transition">Orion Partner</a>
+        <a href="https://play.google.com/store/apps/details?id=com.caliber49labs.meshmule" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-[#00F0FF] text-[#020617] font-extrabold hover:bg-[#38BDF8] transition">MeshMule on Play &rarr;</a>
       </nav>
     </div>
   </header>
 
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-12 space-y-12">
-    <section class="bg-white rounded-3xl border border-slate-200 p-8 sm:p-10 shadow-sm space-y-5">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-50 border border-cyan-200 text-cyan-900 text-xs font-mono font-semibold uppercase tracking-wider">
-        RF Telemetry &bull; Custom Antennas &bull; RX-Only Broadbanding
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-12 space-y-10">
+    <section class="reticle-card reticle-brackets p-8 sm:p-10 space-y-5">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#020617] border border-[#00F0FF]/40 text-[#00F0FF] text-xs font-mono font-bold uppercase tracking-wider">
+        50-&Omega; VNA Bench &bull; $85 Field Tags &bull; $260 Solar Rim Repeaters
       </div>
-      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-        Custom Antenna Design &amp; Receive-Only Broadband RF Telemetry
+      <h1 class="font-display text-3xl sm:text-5xl font-black text-white tracking-tight">
+        Custom Antenna Design &amp; <span class="text-[#00F0FF]">Receive-Only Broadband RF</span>
       </h1>
-      <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
-        Off-the-shelf rubber-duck whips bleed link budget before telemetry even leaves the enclosure. 49Caliber Labs designs application-matched custom radiating elements and receive-only (<code class="font-mono text-sm">RX-Only</code>) wideband RF front-ends for coastal estuaries, wildfire corridors, and sparse-cellular recreation lands.
+      <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-4xl">
+        Off-the-shelf rubber-duck whips bleed link margin before packets ever clear the enclosure. 49Caliber Labs designs VNA-matched 915 MHz radiating elements and zero-transmit (<code class="font-mono text-[#38BDF8] text-sm">RX-Only</code>) wideband RF front-ends for coastal estuaries, steep river canyons, and wildfire corridors.
       </p>
     </section>
 
     <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
-      <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-xs space-y-4">
-        <div class="text-xs font-mono uppercase tracking-wider font-bold text-sky-700">Architecture 01 &bull; Zero-TX Spectral Hygiene</div>
-        <h2 class="text-2xl font-bold text-slate-900">Receive-Only Broadbanding</h2>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Federal park installations, utility rights-of-way, and shared aviation/marine corridors frequently restrict active RF emissions. Receive-only broadband telemetry decouples passive environmental sensing from transmitter licensing bottlenecks:
+      <div class="reticle-card p-7 space-y-4">
+        <div class="text-xs font-mono uppercase tracking-wider font-bold text-[#00F0FF]">Architecture 01 &bull; Zero-TX Spectral Hygiene</div>
+        <h2 class="font-display text-2xl font-bold text-white">Receive-Only Broadbanding (10 MHz&ndash;1.2 GHz)</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Federal parks, utility rights-of-way, and shared marine/aviation corridors frequently restrict active RF emissions. Receive-only broadband telemetry decouples passive environmental sensing from transmitter licensing bottlenecks:
         </p>
-        <ul class="space-y-2 text-sm text-slate-700 list-disc list-inside">
-          <li><strong>Wideband Passive Capture:</strong> Swept HF/VHF/UHF reception (<code class="font-mono text-xs">10 MHz &ndash; 1.2 GHz</code>) for NOAA weather broadcasts, AIS marine beacons, GOES DCP downlinks, and ambient RF noise-floor baselines.</li>
-          <li><strong>Low-Noise Front-End Conditioning:</strong> Band-selective SAW / cavity pre-filtering paired with sub-1 dB noise-figure LNAs to pull weak beacon frames out of urban Vallejo or industrial Mare Island interference.</li>
-          <li><strong>Zero-Emission Audit Profile:</strong> Passive nodes generate zero unintended out-of-band spurs, simplifying multi-agency co-location on shared fire lookouts and ridge repeaters.</li>
+        <ul class="space-y-2.5 text-sm text-slate-300 list-disc list-inside">
+          <li><strong class="text-white">Wideband Passive Capture:</strong> Swept HF/VHF/UHF reception (<code class="font-mono text-xs text-[#38BDF8]">10 MHz &ndash; 1.2 GHz</code>) for NOAA weather broadcasts, Mare Island AIS marine beacons, GOES DCP downlinks, and noise-floor baselines.</li>
+          <li><strong class="text-white">Low-Noise Front-End Conditioning:</strong> Band-selective SAW / cavity pre-filtering paired with sub-1 dB noise-figure LNAs to pull weak beacon frames out of urban/industrial interference.</li>
+          <li><strong class="text-white">Zero-Emission Audit Profile:</strong> Generates zero unintended out-of-band spurs, simplifying multi-agency co-location on shared fire lookouts and ridge repeaters.</li>
         </ul>
       </div>
 
-      <div class="bg-white rounded-2xl border border-slate-200 p-7 shadow-xs space-y-4">
-        <div class="text-xs font-mono uppercase tracking-wider font-bold text-amber-700">Architecture 02 &bull; Physical Match</div>
-        <h2 class="text-2xl font-bold text-slate-900">Custom Antenna Engineering</h2>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Every MeshMule and field telemetry node is swept on a Vector Network Analyzer (<code class="font-mono text-xs">50 &Omega;</code> reference plane) inside its actual weatherproof radome and mounting mast configuration:
+      <div class="reticle-card p-7 space-y-4">
+        <div class="text-xs font-mono uppercase tracking-wider font-bold text-[#38BDF8]">Architecture 02 &bull; Physical Match</div>
+        <h2 class="font-display text-2xl font-bold text-white">50-&Omega; VNA Antenna &amp; Relay Engineering</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Every $85 field tag and $260 solar rim repeater is swept on a Vector Network Analyzer (<code class="font-mono text-xs text-[#00F0FF]">50 &Omega;</code> reference plane) inside its actual weatherproof radome and mast geometry:
         </p>
-        <ul class="space-y-2 text-sm text-slate-700 list-disc list-inside">
-          <li><strong>902&ndash;928 MHz Sub-GHz ISM Arrays:</strong> Elevated ground-plane quarter-wave whips, stacked collinear fiberglass verticals (<code class="font-mono text-xs">VSWR &lt; 1.3:1</code>), and directional canyon Yagi feeds.</li>
-          <li><strong>Wideband Discone &amp; Fat-Dipole RX Elements:</strong> Tapered-skirt geometries maintaining stable impedance across multi-octave receive-only sweeps without mechanical band switching.</li>
-          <li><strong>Marine &amp; Wildfire Hardening:</strong> UV-stabilized fiberglass shrouds, N-type bulkhead gaskets, and DC-grounded lightning arrestor stubs engineered with Orion General Contracting field rigs.</li>
+        <ul class="space-y-2.5 text-sm text-slate-300 list-disc list-inside">
+          <li><strong class="text-white">902&ndash;928 MHz Sub-GHz Arrays:</strong> Elevated ground-plane quarter-wave whips, stacked collinear fiberglass verticals (<code class="font-mono text-xs text-[#00F0FF]">VSWR &lt; 1.3:1</code>), and directional canyon Yagi feeds.</li>
+          <li><strong class="text-white">Wideband Discone &amp; Fat-Dipole Elements:</strong> Tapered-skirt geometries maintaining stable impedance across multi-octave RX sweeps without mechanical switching.</li>
+          <li><strong class="text-white">Marine &amp; Wildfire Hardening:</strong> UV-stabilized fiberglass shrouds, N-type bulkhead gaskets, and DC-grounded lightning arrestors rigged alongside Orion General Contracting, Inc.</li>
         </ul>
       </div>
     </section>
 
-    <section class="bg-slate-900 text-white rounded-3xl p-8 space-y-5">
-      <h2 class="text-2xl font-bold">Open-Source Codec + Hardware Integration</h2>
+    <section class="reticle-card p-8 space-y-5 bg-[#020617]">
+      <h2 class="font-display text-2xl font-extrabold text-white">MeshMule-Core MIT Codec + Field Validation</h2>
       <p class="text-sm text-slate-300 leading-relaxed max-w-3xl">
-        All packet serialization (<code class="font-mono text-xs">14-byte</code> compact hydro/baro frames), link tomography scoring, and phase-array storm tracking live inside our MIT-licensed <strong>MeshMule-Core</strong> repository on GitHub, engineered to pair with physical tower mounts and off-grid power enclosures deployed alongside Orion General Contracting, Inc.
+        All packet serialization (<code class="font-mono text-xs text-[#00F0FF]">24&ndash;38 byte</code> CRC-16/CCITT &amp; SipHash-2-4 binary frames), ITU-R P.838-3 moisture tomography, and barometric phased-array (&nabla;P) storm solvers live inside our MIT-licensed <strong>MeshMule-Core</strong> repository (23 TypeScript modules, 64 passing tests) and live Android utility on Google Play.
       </p>
       <div class="flex flex-wrap gap-3">
-        <a href="https://github.com/49Caliber-Labs" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm transition">
-          49Caliber-Labs GitHub &rarr;
+        <a href="https://github.com/49Caliber-Labs/MeshMule-core" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-[#00F0FF] hover:bg-[#38BDF8] text-[#020617] font-extrabold text-xs sm:text-sm transition">
+          MeshMule-Core on GitHub &rarr;
         </a>
-        <a href="./orion-partner.html" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm border border-white/20 transition">
+        <a href="https://play.google.com/store/apps/details?id=com.caliber49labs.meshmule" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl border border-[#38BDF8] hover:border-[#00F0FF] text-white font-semibold text-xs sm:text-sm transition">
+          MeshMule on Google Play &rarr;
+        </a>
+        <a href="./orion-partner.html" class="px-5 py-2.5 rounded-xl border border-[#1E293B] hover:border-[#38BDF8] text-slate-300 font-semibold text-xs sm:text-sm transition">
           Sister Partner: Orion General Contracting
         </a>
       </div>
     </section>
   </main>
 
-  <footer class="border-t border-slate-200 bg-white py-6 text-center text-xs text-slate-500">
-    49Caliber Labs &bull; Solano County, California &bull; <a href="./index.html" class="underline hover:text-slate-700">Main Portal</a> &bull; <a href="./privacy.html" class="underline hover:text-slate-700">Privacy Policy</a>
+  <footer class="border-t border-[#1E293B] bg-[#020617] py-8 text-center text-xs font-mono text-[#64748B]">
+    49Caliber Labs, Inc. &bull; Vallejo / Solano County, California &bull;
+    <a href="./index.html" class="text-[#38BDF8] hover:underline">Trident Hub</a> &bull;
+    <a href="./privacy.html" class="text-[#38BDF8] hover:underline">Privacy Policy</a>
   </footer>
 </body>
 </html>

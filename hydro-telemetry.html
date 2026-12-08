@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,132 +16,160 @@
     gtag('config', 'G-W81F0VN40N');
     gtag('config', 'G-6S9T9EQYT6');
   </script>
-  <title>The Hydro Protocol: Mare Island Strait, Carquinez &amp; Deep-Water Telemetry | 49Caliber Labs</title>
-  <meta name="description" content="Field hydrology, estuary tidal resonance, USGS live gage assimilation, and sub-surface BiteWindow Vector7 field engineering from Vallejo and the Mare Island Strait.">
+  <title>The Hydro Protocol: Mare Island Strait, Carquinez &amp; Sub-GHz Telemetry | 49Caliber Labs</title>
+  <meta name="description" content="Field hydrology, estuary tidal resonance, USGS #11455820 live gage assimilation, and BiteWindow Vector7 field engineering from Vallejo and the Mare Island Strait.">
   <link rel="canonical" href="https://49caliber.com/hydro-telemetry.html">
-  <link rel="icon" type="image/svg+xml" href="./assets/49caliber_logo_crosshairs_animated.svg">
+  <link rel="icon" type="image/svg+xml" href="./49caliber_logo_vector.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      background-color: #0F172A;
+      background-image:
+        linear-gradient(to right, rgba(30, 41, 59, 0.55) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 41, 59, 0.55) 1px, transparent 1px);
+      background-size: 40px 40px;
+      color: #F8FAFC;
+      font-family: 'Inter', sans-serif;
+    }
+    .font-display { font-family: 'Inter Tight', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .reticle-card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.95) 0%, rgba(2, 6, 23, 0.94) 100%);
+      border: 1px solid #1E293B;
+      border-radius: 1rem;
+    }
+    .reticle-brackets::before, .reticle-brackets::after {
+      content: ''; position: absolute; width: 14px; height: 14px; pointer-events: none;
+    }
+    .reticle-brackets::before { top: -1px; right: -1px; border-top: 2px solid #00F0FF; border-right: 2px solid #00F0FF; border-top-right-radius: 0.35rem; }
+    .reticle-brackets::after { bottom: -1px; left: -1px; border-bottom: 2px solid #00F0FF; border-left: 2px solid #00F0FF; border-bottom-left-radius: 0.35rem; }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-900 font-sans antialiased">
-  <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 sticky top-0 z-40">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-18 flex items-center justify-between gap-4">
+<body class="antialiased selection:bg-[#00F0FF] selection:text-[#020617] min-h-screen flex flex-col">
+  <div class="bg-[#020617] border-b border-[#1E293B] text-[11px] font-mono py-2 px-4">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2 text-[#64748B]">
+      <span class="text-[#00F0FF] font-bold">Mare Island Strait &bull; Carquinez Basin &bull; USGS #11455820</span>
+      <span class="text-slate-300">Vallejo / Napa-Solano Field Testbed</span>
+    </div>
+  </div>
+
+  <header class="bg-[#020617]/95 backdrop-blur-md border-b border-[#1E293B] sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
       <a href="./index.html" class="flex items-center gap-3 shrink-0">
-        <img src="./assets/49caliber_logo_crosshairs_animated.svg" alt="49Caliber Labs" class="w-10 h-10 rounded-xl border border-sky-200 object-cover" />
+        <img src="./49caliber_logo_vector.svg" alt="49Caliber Labs" class="w-11 h-11 rounded-xl border border-[#00F0FF]/50 object-cover" />
         <div>
-          <span class="font-extrabold text-lg text-slate-900">49CALIBER</span>
-          <span class="font-light text-lg text-sky-600">LABS</span>
+          <span class="font-display font-black text-lg tracking-wider text-white">49CALIBER</span>
+          <span class="font-display font-bold text-lg tracking-[0.18em] text-[#00F0FF] ml-1">LABS</span>
         </div>
       </a>
-      <nav class="hidden md:flex items-center gap-5 text-xs font-semibold text-slate-600">
-        <a href="./index.html" class="hover:text-sky-700">Home</a>
-        <a href="./hydro-telemetry.html" class="text-sky-700 font-bold">Hydro Telemetry</a>
-        <a href="./rf-broadband.html" class="hover:text-sky-700">RF &amp; Antennas</a>
-        <a href="./orion-partner.html" class="hover:text-sky-700">Orion Partner</a>
-        <a href="./index.html#releases" class="px-3 py-1.5 rounded-lg bg-sky-600 text-white hover:bg-sky-700">Get BiteWindow ($10)</a>
+      <nav class="hidden md:flex items-center gap-5 text-xs font-semibold text-slate-300">
+        <a href="./index.html" class="hover:text-[#00F0FF] transition">Trident Hub</a>
+        <a href="./team.html" class="hover:text-[#38BDF8] transition">Founder &amp; Team</a>
+        <a href="./hydro-telemetry.html" class="text-[#00F0FF] font-bold">Hydro Telemetry</a>
+        <a href="./rf-broadband.html" class="hover:text-[#38BDF8] transition">RF &amp; Antennas</a>
+        <a href="./orion-partner.html" class="hover:text-[#38BDF8] transition">Orion Partner</a>
+        <a href="https://play.google.com/store/apps/details?id=com.caliber49labs.bitewindow" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-[#00F0FF] text-[#020617] font-extrabold hover:bg-[#38BDF8] transition">BiteWindow ($10) &rarr;</a>
       </nav>
     </div>
   </header>
 
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-12 space-y-12">
-    <section class="bg-white rounded-3xl border border-slate-200 p-8 sm:p-10 shadow-sm space-y-5">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-800 text-xs font-mono font-semibold uppercase tracking-wider">
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-12 space-y-10">
+    <section class="reticle-card reticle-brackets p-8 sm:p-10 space-y-5">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#020617] border border-[#00F0FF]/40 text-[#00F0FF] text-xs font-mono font-bold uppercase tracking-wider">
         Hydro Engineering &bull; Mare Island Strait &bull; Solano County, CA
       </div>
-      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-        The Hydro Protocol: The Deeper the Depth, the Lower We Ring
+      <h1 class="font-display text-3xl sm:text-5xl font-black text-white tracking-tight">
+        The Hydro Protocol: <span class="text-[#00F0FF]">The Deeper the Depth, the Lower We Ring</span>
       </h1>
-      <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
-        Born along the Mare Island Strait and Carquinez shipping channel in Vallejo, California, 49Caliber Labs treats water columns, estuaries, and mountain watersheds as coupled physical oscillators. Whether tracking salinity-wedge striped bass runs on outgoing tides or automating microclimate flood telemetry in canyons with sparse or unreliable cellular service, lower frequencies and direct physical gages carry further when surface noise peaks.
+      <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-4xl">
+        Born along the Mare Island Strait and Carquinez shipping channel in Vallejo, California, 49Caliber Labs treats water columns, estuaries, and mountain watersheds as coupled physical oscillators. Whether tracking salinity-wedge striped bass runs on outgoing tides or relaying microclimate flood telemetry out of cell-dead canyons, lower frequencies and direct physical gages carry further when surface noise peaks.
       </p>
-      <div class="flex flex-wrap gap-3 pt-2">
-        <a href="./index.html#releases" class="inline-flex items-center gap-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold px-5 py-3 shadow-sm transition">
-          Get BiteWindow Vector7 ($10)
+      <div class="flex flex-wrap gap-3 pt-1">
+        <a href="https://play.google.com/store/apps/details?id=com.caliber49labs.bitewindow" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-[#00F0FF] hover:bg-[#38BDF8] text-[#020617] font-extrabold text-xs sm:text-sm transition">
+          BiteWindow Vector7 on Google Play ($10.00) &rarr;
         </a>
-        <a href="./rf-broadband.html" class="inline-flex items-center gap-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold px-5 py-3 transition">
-          Explore Custom Antenna &amp; RF Broadbanding &rarr;
+        <a href="./index.html#bitewindow-product-card" class="px-5 py-3 rounded-xl bg-[#020617] border border-[#38BDF8] hover:border-[#00F0FF] text-white font-semibold text-xs sm:text-sm transition">
+          Web PWA &amp; Signed APK ($9.99) &rarr;
+        </a>
+        <a href="./rf-broadband.html" class="px-5 py-3 rounded-xl bg-[#020617] border border-[#1E293B] hover:border-[#38BDF8] text-slate-300 font-semibold text-xs sm:text-sm transition">
+          VNA Antennas &amp; RX Broadbanding
         </a>
       </div>
     </section>
 
     <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs space-y-3">
-        <div class="text-xs font-mono font-bold uppercase tracking-wider text-sky-700">01 &bull; Mare Island &amp; Carquinez Strait</div>
-        <h2 class="text-xl font-bold text-slate-900">Direct-Gage Tidal Coupling (USGS #11455820)</h2>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          The Carquinez Strait squeezes entire Sacramento&ndash;San Joaquin Delta outflows through a deep basalt-and-mudstone throat past Mare Island. BiteWindow Vector7 pulls direct federal gage water temperature, stage velocity, and tidal phase vectors so anglers and hydrologists read exact slack-to-ebb strike windows instead of generic almanac guesswork.
+      <article class="reticle-card p-6 space-y-3">
+        <div class="text-xs font-mono font-bold uppercase tracking-wider text-[#00F0FF]">01 &bull; Mare Island &amp; Carquinez</div>
+        <h2 class="font-display text-xl font-bold text-white">Direct-Gage Tidal Coupling (USGS #11455820)</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          The Carquinez Strait squeezes Sacramento&ndash;San Joaquin Delta outflows through a basalt-and-mudstone throat past Mare Island. BiteWindow Vector7 pulls direct federal gage water temperature, stage velocity, and tidal phase vectors so anglers and hydrologists read exact slack-to-ebb windows.
         </p>
       </article>
 
-      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs space-y-3">
-        <div class="text-xs font-mono font-bold uppercase tracking-wider text-teal-700">02 &bull; Low-Frequency Resonance</div>
-        <h2 class="text-xl font-bold text-slate-900">Depth-Scaled Acoustic &amp; Sub-GHz Sensing</h2>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          High-frequency clutter attenuates fast in turbid delta current, timber canopies, and deep canyon walls. Dropping carrier frequency &mdash; Sub-GHz LoRa at 902&ndash;928 MHz for terrain bypass and VLF/HF receive-only spectral monitoring &mdash; preserves signal-to-noise ratio when conditions tighten.
+      <article class="reticle-card p-6 space-y-3">
+        <div class="text-xs font-mono font-bold uppercase tracking-wider text-[#38BDF8]">02 &bull; Low-Frequency Penetration</div>
+        <h2 class="font-display text-xl font-bold text-white">Sub-GHz Canyon &amp; Canopy Relay</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          High-frequency carriers attenuate rapidly in timber canopies and steep granite gorges. Dropping to 902&ndash;928 MHz LoRa with 24&ndash;38 byte binary frames and $260 solar rim repeaters preserves link margin without recurring carrier subscriptions.
         </p>
       </article>
 
-      <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs space-y-3">
-        <div class="text-xs font-mono font-bold uppercase tracking-wider text-amber-700">03 &bull; 50-State Virtual Synthesis</div>
-        <h2 class="text-xl font-bold text-slate-900">Baro Phased Array Across Un-Gaged Basins</h2>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Where a wilderness creek or high-alpine lake lacks a physical USGS streamgage, MeshMule-Core synthesizes nearby watershed surrogates, regional barometric derivatives (<code class="font-mono text-xs">dP/dt</code>), and seasonal thermal lag into calibrated local telemetry.
+      <article class="reticle-card p-6 space-y-3">
+        <div class="text-xs font-mono font-bold uppercase tracking-wider text-[#00F0FF]">03 &bull; 50-State Synthesis</div>
+        <h2 class="font-display text-xl font-bold text-white">Barometric Phased-Array (&nabla;P)</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Where a wilderness creek or high-alpine basin lacks an on-site USGS streamgage, MeshMule-Core synthesizes nearby watershed surrogates, planar barometric derivatives (<code class="font-mono text-xs text-[#38BDF8]">dP/dt</code>), and seasonal thermal lag into calibrated local telemetry.
         </p>
       </article>
     </section>
 
-    <section class="bg-white rounded-2xl border border-slate-200 p-8 shadow-xs space-y-6">
-      <h2 class="text-2xl font-extrabold text-slate-900">Regional Field Calibration Benchmarks</h2>
+    <section class="reticle-card p-8 space-y-6">
+      <h2 class="font-display text-2xl font-extrabold text-white">Regional Field Calibration Benchmarks</h2>
       <div class="overflow-x-auto">
         <table class="w-full text-left text-sm border-collapse">
           <thead>
-            <tr class="border-b border-slate-200 text-xs font-mono uppercase text-slate-500">
+            <tr class="border-b border-[#1E293B] text-xs font-mono uppercase text-[#64748B]">
               <th class="py-3 pr-4">Watershed Corridor</th>
               <th class="py-3 pr-4">Primary Telemetry Vector</th>
               <th class="py-3 pr-4">Target Profile</th>
               <th class="py-3">Deployment Mode</th>
             </tr>
           </thead>
-          <tbody class="divide-y divide-slate-100 text-slate-700">
+          <tbody class="divide-y divide-[#1E293B] text-slate-300">
             <tr>
-              <td class="py-3 pr-4 font-semibold text-slate-900">Mare Island Strait / Carquinez (Solano, CA)</td>
-              <td class="py-3 pr-4">USGS #11455820 Direct Gage + Salinity/Tide</td>
-              <td class="py-3 pr-4">Striped Bass, Sturgeon, Marine Transit</td>
-              <td class="py-3">Live Hydro + Shore Mast</td>
+              <td class="py-3.5 pr-4 font-semibold text-white">Mare Island Strait / Carquinez (Solano, CA)</td>
+              <td class="py-3.5 pr-4 font-mono text-xs text-[#00F0FF]">USGS #11455820 + Salinity/Tide</td>
+              <td class="py-3.5 pr-4">Striped Bass, Sturgeon, Marine AIS</td>
+              <td class="py-3.5 font-mono text-xs text-[#38BDF8]">Live Hydro + Orion Shore Mast</td>
             </tr>
             <tr>
-              <td class="py-3 pr-4 font-semibold text-slate-900">Lake Shasta &amp; Upper Sacramento Basin</td>
-              <td class="py-3 pr-4">Thermocline Depth + Canyon Baro Derivative</td>
-              <td class="py-3 pr-4">Rainbow/Brown Trout, Spotted Bass</td>
-              <td class="py-3">Sub-GHz Canyon Relay + PWA</td>
+              <td class="py-3.5 pr-4 font-semibold text-white">Lake Shasta &amp; Upper Sacramento Basin</td>
+              <td class="py-3.5 pr-4 font-mono text-xs text-[#00F0FF]">Thermocline + Canyon Baro &nabla;P</td>
+              <td class="py-3.5 pr-4">Rainbow/Brown Trout, Spotted Bass</td>
+              <td class="py-3.5 font-mono text-xs text-[#38BDF8]">$260 Solar Rim Relay + PWA</td>
             </tr>
             <tr>
-              <td class="py-3 pr-4 font-semibold text-slate-900">West Sonoma Coast &amp; Russian River</td>
-              <td class="py-3 pr-4">Coastal Fog/Microclimate + Estuary Flow</td>
-              <td class="py-3 pr-4">Steelhead Run Timing &amp; Frost Alert</td>
-              <td class="py-3">RX-Only Broadband + LoRa</td>
+              <td class="py-3.5 pr-4 font-semibold text-white">Napa-Solano &amp; Russian River Corridors</td>
+              <td class="py-3.5 pr-4 font-mono text-xs text-[#00F0FF]">Coastal Fog/Frost + Estuary Flow</td>
+              <td class="py-3.5 pr-4">Steelhead Timing &amp; Vineyard Frost</td>
+              <td class="py-3.5 font-mono text-xs text-[#38BDF8]">RX-Only Broadband + 915 MHz LoRa</td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
-
-    <section class="bg-slate-900 text-white rounded-3xl p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-      <div class="space-y-2 max-w-2xl">
-        <div class="text-xs font-mono uppercase tracking-wider text-sky-400">Cross-Domain Stack</div>
-        <h2 class="text-2xl font-bold">Need Custom RF Antennas or Field Tower Integration?</h2>
-        <p class="text-sm text-slate-300">
-          Review our receive-only broadband RF specifications or connect with our sister infrastructure partner, Orion General Contracting, Inc., for ruggedized mounting and field deployment support.
-        </p>
-      </div>
-      <div class="flex flex-wrap gap-3 shrink-0">
-        <a href="./rf-broadband.html" class="px-4 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm transition">RF &amp; Antennas</a>
-        <a href="./orion-partner.html" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm border border-white/20 transition">Orion Partner</a>
-      </div>
-    </section>
   </main>
 
-  <footer class="border-t border-slate-200 bg-white py-6 text-center text-xs text-slate-500">
-    49Caliber Labs &bull; Solano County, California &bull; <a href="./index.html" class="underline hover:text-slate-700">Main Portal</a> &bull; <a href="./privacy.html" class="underline hover:text-slate-700">Privacy Policy</a>
+  <footer class="border-t border-[#1E293B] bg-[#020617] py-8 text-center text-xs font-mono text-[#64748B]">
+    49Caliber Labs, Inc. &bull; Vallejo / Solano County, California &bull;
+    <a href="./index.html" class="text-[#38BDF8] hover:underline">Trident Hub</a> &bull;
+    <a href="./orion-partner.html" class="text-[#38BDF8] hover:underline">Orion Partner</a> &bull;
+    <a href="./privacy.html" class="text-[#38BDF8] hover:underline">Privacy Policy</a>
   </footer>
 </body>
 </html>
