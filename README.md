@@ -5,7 +5,7 @@
 [![GitHub Org](https://img.shields.io/badge/GitHub-49Caliber--Labs-0F172A.svg)](https://github.com/49Caliber-Labs)
 [![Orion Sister Corp](https://img.shields.io/badge/Sister_Corp-Orion_General_Contracting,_Inc.-38BDF8.svg?labelColor=020617)](https://49caliber-labs.github.io/orion-general-contracting/)
 
-Official corporate storefront, interactive Sub-GHz Canyon DEM & Fresnel link simulator, open-source R&D hub, and Google Play production compliance portal for **49Caliber Labs, Inc.** (`CA C-Corp #B20260491034` • `EIN 43-2907122` • Vallejo, California) and sister field-infrastructure corporation **Orion General Contracting, Inc.** (`CA Corp #6187889` • `EIN 43-3059008`).
+Official corporate storefront, interactive Sub-GHz Canyon DEM & Fresnel link simulator, open-source R&D hub, and Google Play production compliance portal for **49Caliber Labs, Inc.** (`CA C-Corp #B20260491034` • Vallejo, California) and sister field-infrastructure corporation **Orion General Contracting, Inc.** (`CA Corp #6187889`).
 
 ---
 
@@ -23,7 +23,7 @@ Official corporate storefront, interactive Sub-GHz Canyon DEM & Fresnel link sim
    - **[Umpire Pool Gear Edition](https://github.com/49Caliber-Labs/Umpire-Pool)** (`MIT` • [Google Play](https://play.google.com/store/apps/details?id=com.caliber49labs.umpirepool) • `com.caliber49labs.umpirepool`) — Free community NFL picks-and-points organizer (gear fundraising arranged offline; zero in-app money).
    - **[RX-Only Broadbanding & VNA Antennas](https://49caliber.com/rf-broadband.html)** (`10 MHz–1.2 GHz` passive capture, `$85` field tags, `$260` solar rim repeaters).
 3. **Prong 03 — Field Deployments & Physical Infrastructure ([Orion General Contracting, Inc.](https://49caliber-labs.github.io/orion-general-contracting/))**
-   - **30-Year Heavy-Civil Pedigree (`1995–Present`):** Commercial structures, bulk earthwork, slope stabilization, deep excavation shoring, underground utilities, and **2,500+ documented hours on Alcatraz Island** leading structural restoration, crane rigging, marine logistics, and military/veteran workforce training.
+   - **30-Year Heavy-Civil Pedigree (`1995–Present`):** Commercial structures, bulk earthwork, slope stabilization, deep excavation shoring, underground utilities, and supervising federal structural restoration, crane rigging, marine logistics, and military/veteran workforce training on Alcatraz Island.
    - **Credentials:** Procore Certified Superintendent, 3M Fall Protection Competent Person, CFTT Grade I, EPA/HUD Certified Renovator.
 
 ---
