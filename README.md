@@ -22,9 +22,9 @@ Official corporate storefront, interactive Sub-GHz Canyon DEM & Fresnel link sim
    - **[ACE-10 Architect Council](https://github.com/49Caliber-Labs/ACE10-Architect-Council)** (`MIT` • [Google Play](https://play.google.com/store/apps/details?id=com.caliber49labs.ace10) • `com.caliber49labs.ace10`) — 4-Gate cognitive execution architecture & Zero-Stub specification.
    - **[Umpire Pool Gear Edition](https://github.com/49Caliber-Labs/Umpire-Pool)** (`MIT` • [Google Play](https://play.google.com/store/apps/details?id=com.caliber49labs.umpirepool) • `com.caliber49labs.umpirepool`) — Free community NFL picks-and-points organizer (gear fundraising arranged offline; zero in-app money).
    - **[RX-Only Broadbanding & VNA Antennas](https://49caliber.com/rf-broadband.html)** (`10 MHz–1.2 GHz` passive capture, `$85` field tags, `$260` solar rim repeaters).
-3. **Prong 03 — Field Deployments & Physical Infrastructure ([Orion General Contracting, Inc.](https://49caliber-labs.github.io/orion-general-contracting/))**
-   - **30-Year Heavy-Civil Pedigree (`1995–Present`):** Commercial structures, bulk earthwork, slope stabilization, deep excavation shoring, underground utilities, and supervising federal structural restoration, crane rigging, marine logistics, and military/veteran workforce training on Alcatraz Island.
-   - **Credentials:** Procore Certified Superintendent, 3M Fall Protection Competent Person, CFTT Grade I, EPA/HUD Certified Renovator.
+3. **Prong 03 — Field Deployments & Multi-Sector Execution ([Orion General Contracting, Inc.](https://49caliber-labs.github.io/orion-general-contracting/))**
+   - **Full-Spectrum Superintendency & GC Leadership (`1995–Present`):** `$10M–$20M` commercial and industrial capital builds (86,000 SF tilt-up cold storage, stainless brew-vessel rigging, retail & multi-family complexes), zero-downtime healthcare (`OSHPD`/`ICRA`), 260-unit hospitality building-envelope remediation, custom architectural builds, and DoD SkillBridge / National Park Service program management.
+   - **Credentials:** Procore Certified Superintendent, ACI Accredited Course Instructor & Evaluator, 3M Fall Protection Competent Person & Instructor, Journey-Level Carpenter (J.A.T.C.), OSHA 30/10, Lean Construction, CFTT Grade I, EPA/HUD RRP.
 
 ---
 
