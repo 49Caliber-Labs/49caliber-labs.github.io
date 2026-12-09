@@ -357,9 +357,9 @@
       <!-- Desktop Trident Navigation -->
       <nav class="hidden xl:flex items-center gap-1 text-xs font-semibold text-slate-300">
         <a href="#prong-software" class="px-3 py-2 rounded-lg hover:bg-[#0F172A] hover:text-[#00F0FF] transition">01 // Apps &amp; Software</a>
+        <a href="./authors-suite/" class="px-3 py-2 rounded-lg bg-amber-500/10 border border-amber-400/35 text-amber-300 hover:bg-amber-500/20 transition">Authors Suite ($25 / $10)</a>
         <a href="#prong-rf" class="px-3 py-2 rounded-lg hover:bg-[#0F172A] hover:text-[#00F0FF] transition">02 // Open-Source RF &amp; AI</a>
         <a href="#prong-orion" class="px-3 py-2 rounded-lg hover:bg-[#0F172A] hover:text-[#00F0FF] transition">03 // Orion Field Ops</a>
-        <a href="#trident-spine" class="px-3 py-2 rounded-lg hover:bg-[#0F172A] hover:text-[#38BDF8] transition">Turnkey Spine</a>
         <a href="#simulator" class="px-3 py-2 rounded-lg hover:bg-[#0F172A] hover:text-[#38BDF8] transition">DEM Simulator</a>
         <a href="#leadership" class="px-3 py-2 rounded-lg hover:bg-[#0F172A] hover:text-white transition">Founder</a>
         <a href="./download.html" class="px-3 py-2 rounded-lg hover:bg-[#0F172A] hover:text-[#38BDF8] transition">My Downloads</a>
@@ -390,6 +390,8 @@
       <a href="#simulator" onclick="closeMobileNav()" class="block px-3 py-2 rounded-lg hover:bg-[#0F172A] text-slate-300">Topographic Canyon DEM &amp; Fresnel Simulator</a>
       <a href="#leadership" onclick="closeMobileNav()" class="block px-3 py-2 rounded-lg hover:bg-[#0F172A] text-slate-300">Founder Story &amp; Corporate Registry</a>
       <div class="pt-2 border-t border-[#1E293B] flex flex-wrap gap-2">
+        <a href="./authors-suite/" class="px-3 py-1.5 rounded-lg bg-amber-500/15 border border-amber-400/40 text-amber-300 font-bold">Authors Suite ($25 / $10)</a>
+        <a href="./companion/" class="px-3 py-1.5 rounded-lg bg-[#0F172A] border border-[#00F0FF]/40 text-[#00F0FF]">Free Field Companion</a>
         <a href="./download.html" class="px-3 py-1.5 rounded-lg bg-[#0F172A] border border-[#1E293B] text-[#38BDF8]">My Downloads</a>
         <a href="./hydro-telemetry.html" class="px-3 py-1.5 rounded-lg bg-[#0F172A] border border-[#1E293B] text-slate-300">Hydro Telemetry</a>
         <a href="./rf-broadband.html" class="px-3 py-1.5 rounded-lg bg-[#0F172A] border border-[#1E293B] text-slate-300">RF &amp; Antennas</a>
@@ -969,8 +971,62 @@
         </div>
       </div>
 
-      <!-- Desktop Authoring Studios + Active Mobile/SDR Pipeline -->
-      <div id="desktop-studios-row" class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+      <!-- Flagship 49Caliber Authors Suite ($25 Complete Bundle / $10 Per App) + Free Unified Companion -->
+      <div class="reticle-card reticle-brackets p-6 sm:p-8 border-amber-400/40 space-y-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+          <div class="space-y-2 max-w-3xl">
+            <div class="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase text-amber-300">
+              <span>THE 49CALIBER AUTHORS SUITE</span>
+              <span>&bull;</span>
+              <span>4 DESKTOP STUDIOS + FREE UNIFIED MOBILE COMPANION</span>
+            </div>
+            <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-white">
+              $10 Per Studio &mdash; or $25 for the Complete 4-App Authors Suite
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Four specialized Windows (<code>.exe</code>) and macOS (<code>.app</code>) local-first studios&mdash;<strong>Biographies</strong>, <strong>Fiction</strong>, <strong>Technical &amp; Cookbooks</strong>, and <strong>Screenplays</strong>&mdash;paired with a single <strong>100% Free Multi-Talented Field Companion</strong> app for Android &amp; Web PWA.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=authors-suite" onclick="trackCheckout('authors-suite', '49Caliber Complete 4-App Authors Suite', 25)" class="btn-cyan-primary text-xs py-3 px-5">
+              <span>Buy Full 4-App Suite ($25)</span>
+            </a>
+            <a href="./authors-suite/" class="btn-rf-secondary text-xs py-3 px-4">
+              <span>Explore Authors Suite &rarr;</span>
+            </a>
+            <a href="./companion/" class="btn-rf-secondary text-xs py-3 px-4">
+              <span>Free Companion ($0) &rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Desktop Authoring Studios -->
+      <div id="desktop-studios-row" class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+        <!-- The Director: Screenplays -->
+        <div id="director-product-card" class="reticle-card p-6 sm:p-7 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2 text-xs font-mono">
+              <span class="px-2.5 py-1 rounded bg-amber-400/15 border border-amber-400/40 text-amber-300 font-bold">NEW CAPSTONE &bull; WIN + MACOS</span>
+              <span class="text-amber-300 font-bold">$10.00 One-Time</span>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold text-white">The Director: Screenplays</h3>
+            <div onclick="openLightbox('assets/img/director-screenplays-showcase.svg', 'The Director: Screenplays — Beginner-Guided Showrunner, Fountain/FDX/WGA Script Studio, 21:9 Freeze-Frames, Alt Endings & The Producer')" class="group relative rounded-xl overflow-hidden bg-[#020617] border border-[#1E293B] hover:border-amber-400 cursor-pointer transition">
+              <img src="assets/img/director-screenplays-showcase.svg" alt="The Director: Screenplays 3-Pane Desktop Studio" class="w-full h-auto object-cover" loading="lazy" />
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Beginner-friendly Greenlight Q&amp;A, investigative showrunner interviewer, native Fountain / Final Draft (<code>.fdx</code>) / WGA Courier 12pt typesetter, optional <code>21:9</code> Freeze-Frame visual blocking reconciliation, auto-generative Alternative Endings, and <strong>The Producer</strong> finishing editor.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-3 border-t border-[#1E293B]">
+            <a href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=the-director" data-stripe-link="the-director-10" onclick="trackCheckout('the-director', 'The Director: Screenplays Desktop License', 10)" class="btn-cyan-primary text-xs py-2.5 px-3">
+              <span>Buy Desktop ($10)</span>
+            </a>
+            <a href="./director/" class="btn-rf-secondary text-xs py-2.5 px-3">
+              <span>Inspect Studio &rarr;</span>
+            </a>
+          </div>
+        </div>
         <!-- The Interrogator: Biographies -->
         <div id="interrogator-product-card" class="reticle-card p-6 sm:p-7 flex flex-col justify-between space-y-5">
           <div class="space-y-3">
@@ -1056,17 +1112,12 @@
           </div>
           <span class="text-xs font-mono text-[#64748B]">Android &bull; Desktop &bull; Field RF</span>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
-          <div class="rounded-xl bg-[#020617] border border-[#1E293B] p-4 space-y-1.5">
-            <div class="font-mono text-[10px] text-[#00F0FF] uppercase font-bold">Unified Free Suite App</div>
-            <div class="font-bold text-white text-sm">49Caliber Field Companion</div>
-            <p class="text-[#64748B] leading-relaxed">Single free Android &amp; PWA voice-note, transcription, interviewing &amp; field photo utility serving all 49Caliber Desktop Studios.</p>
-          </div>
-          <div class="rounded-xl bg-[#020617] border border-[#1E293B] p-4 space-y-1.5">
-            <div class="font-mono text-[10px] text-[#00F0FF] uppercase font-bold">4th Desktop Studio</div>
-            <div class="font-bold text-white text-sm">Screenplay Authoring Studio</div>
-            <p class="text-[#64748B] leading-relaxed">Flagship Windows (<code>.exe</code>) &amp; macOS (<code>.app</code>) cinema &amp; series screenplay engine completing the 4-studio suite.</p>
-          </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+          <a href="./companion/" class="rounded-xl bg-[#020617] border border-[#00F0FF]/40 hover:border-[#00F0FF] p-4 space-y-1.5 block transition">
+            <div class="font-mono text-[10px] text-[#00F0FF] uppercase font-bold">100% Free Download &bull; Live Now</div>
+            <div class="font-bold text-white text-sm">49Caliber Field Companion ($0)</div>
+            <p class="text-slate-300 leading-relaxed">Single unified free Android APK, Google Play &amp; Web PWA utility pairing seamlessly with all 4 Desktop Authoring Studios.</p>
+          </a>
           <div class="rounded-xl bg-[#020617] border border-[#1E293B] p-4 space-y-1.5">
             <div class="font-mono text-[10px] text-[#38BDF8] uppercase font-bold">R&amp;D Proposal Engine</div>
             <div class="font-bold text-white text-sm">Grantor</div>
@@ -1920,9 +1971,12 @@
         <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-mono text-slate-300">
           <a href="#prong-software" class="hover:text-[#00F0FF]">Apps &amp; Software</a>
           <a href="#play-store-fleet" class="hover:text-[#00F0FF]">6/6 Google Play</a>
+          <a href="./authors-suite/" class="text-amber-300 font-semibold hover:text-amber-200">Authors Suite ($25)</a>
           <a href="./interrogator/" class="hover:text-[#00F0FF]">Interrogator</a>
           <a href="./provocateur/" class="hover:text-[#00F0FF] whitespace-pre">The Provocateur  Fiction</a>
           <a href="./engineer/" class="hover:text-[#00F0FF]">The Engineer: Technical</a>
+          <a href="./director/" class="hover:text-[#00F0FF]">The Director: Screenplays</a>
+          <a href="./companion/" class="text-[#00F0FF] hover:underline">Free Companion</a>
           <a href="./umpire-pool/" class="hover:text-[#00F0FF]">Umpire Pool</a>
           <a href="./hydro-telemetry.html" class="hover:text-[#38BDF8]">Hydro Telemetry</a>
           <a href="./rf-broadband.html" class="hover:text-[#38BDF8]">RF &amp; Antennas</a>
@@ -1974,6 +2028,7 @@
         'interrogator': 'interrogator-product-card',
         'provocateur': 'provocateur-product-card',
         'engineer': 'engineer-product-card',
+        'director': 'director-product-card',
         'umpire-pool': 'umpire-pool-product-card',
         'ace10': 'ace10-product-card',
         'meshmule': 'meshmule-product-card',
