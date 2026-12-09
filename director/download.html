@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W81F0VN40N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-W81F0VN40N');
+    gtag('config', 'G-6S9T9EQYT6');
+  </script>
+  <title>Order Confirmed &amp; Desktop Download — The Director: Screenplays | 49Caliber Labs</title>
+  <link rel="icon" type="image/svg+xml" href="../49caliber_logo_vector.svg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #090b10; color: #f3f5f8; }
+    .font-editorial { font-family: 'Playfair Display', Georgia, serif; }
+    .font-mono-code { font-family: 'JetBrains Mono', monospace; }
+  </style>
+</head>
+<body class="min-h-screen antialiased flex flex-col justify-between">
+  <div class="border-b border-emerald-500/30 bg-emerald-500/10 px-4 py-2 text-center">
+    <p class="font-mono-code text-xs font-semibold tracking-wide text-emerald-300">
+      ✓ 49CALIBER LABS VERIFIED DESKTOP DELIVERY • $10 LIFETIME LICENSE ACTIVATED • FREE UPDATES • ZERO ADS EVER
+    </p>
+  </div>
+
+  <main class="max-w-3xl mx-auto px-6 py-12 w-full">
+    <div id="state-loading" class="rounded-2xl border border-amber-500/30 bg-[#0f131b] p-8 text-center space-y-3">
+      <div class="font-mono-code text-xs font-bold uppercase text-amber-300">Verifying Stripe Checkout Session...</div>
+      <p class="text-xs text-slate-300">Minting your signed Windows (.exe) and macOS (.app) download links.</p>
+    </div>
+
+    <div id="gate-redirect" class="hidden rounded-2xl border border-rose-500/40 bg-[#141016] p-8 text-center space-y-4">
+      <div class="font-mono-code text-xs font-bold uppercase text-rose-400">Checkout Verification Required</div>
+      <h1 class="text-xl font-bold text-white">No Verified Checkout Session Detected</h1>
+      <p id="gate-error-detail" class="text-xs text-slate-300 max-w-md mx-auto leading-relaxed">
+        Please complete your $10 order (or $25 Complete Authors Suite bundle) via Stripe Checkout to unlock your downloads.
+      </p>
+      <div class="pt-2 flex justify-center gap-3">
+        <a href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=the-director" class="rounded-xl bg-amber-400 px-5 py-3 text-xs font-extrabold text-slate-950">Buy The Director ($10) →</a>
+        <a href="../authors-suite/" class="rounded-xl border border-slate-700 px-5 py-3 text-xs font-bold text-white">Authors Suite ($25)</a>
+      </div>
+    </div>
+
+    <div id="delivery-vault" class="hidden rounded-2xl border border-emerald-500/40 bg-[#0f131b] p-8 space-y-7 shadow-2xl">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-5">
+        <div>
+          <span class="rounded bg-emerald-500/15 border border-emerald-500/40 px-2.5 py-1 font-mono-code text-xs font-bold text-emerald-300">
+            STRIPE SERVER-VERIFIED • LIFETIME DESKTOP LICENSE (WINDOWS + MACOS)
+          </span>
+          <h1 class="font-editorial text-2xl sm:text-3xl font-bold text-white mt-2">
+            Thank You! The Director: Screenplays Is Ready to Download.
+          </h1>
+        </div>
+        <div class="text-right font-mono-code text-[11px] text-slate-400">
+          <div>Verified Session:</div>
+          <div id="session-id-display" class="text-amber-300 font-semibold">VERIFIED</div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="rounded-xl border-2 border-amber-400/70 bg-[#141a24] p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-1.5">
+            <span class="font-mono-code text-[11px] font-bold uppercase text-amber-300">Windows 10 / 11 (64-Bit PC)</span>
+            <h2 class="text-base font-bold text-white">Windows Desktop Edition (.exe)</h2>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Self-contained archive with native <code>The-Director-Screenplays.exe</code> + embedded runtime (<code>34.08 MB</code>). Zero extra installs needed.
+            </p>
+          </div>
+          <a id="win-download-btn" href="#" class="w-full inline-flex items-center justify-center rounded-xl bg-amber-400 px-4 py-3 text-xs font-extrabold text-slate-950 hover:bg-amber-300 transition">
+            ⬇ Download for Windows PC (.zip)
+          </a>
+        </div>
+
+        <div class="rounded-xl border border-cyan-500/40 bg-[#111827] p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-1.5">
+            <span class="font-mono-code text-[11px] font-bold uppercase text-cyan-400">macOS (Apple Silicon &amp; Intel)</span>
+            <h2 class="text-base font-bold text-white">macOS Desktop Edition (.app)</h2>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Signed archive containing <code>The Director - Screenplays.app</code> + 1-click macOS <code>.command</code> launcher (<code>0.75 MB</code>).
+            </p>
+          </div>
+          <a id="mac-download-btn" href="#" class="w-full inline-flex items-center justify-center rounded-xl bg-cyan-400 px-4 py-3 text-xs font-extrabold text-slate-950 hover:bg-cyan-300 transition">
+            ⬇ Download for macOS (.zip)
+          </a>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-cyan-500/30 bg-cyan-950/20 p-4 flex flex-wrap items-center justify-between gap-3 text-xs">
+        <div>
+          <div class="font-bold text-cyan-300">Don&rsquo;t Forget Your 100% Free Mobile Companion</div>
+          <div class="text-slate-300">Capture location scout photos, sluglines, and overheard dialogue on your phone.</div>
+        </div>
+        <a href="../companion/" class="rounded-lg bg-cyan-400 px-3.5 py-2 font-bold text-slate-950">Get Free Companion →</a>
+      </div>
+
+      <p id="expiry-note" class="font-mono-code text-[11px] text-slate-400"></p>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
+    <p>© 2026 49Caliber Labs, Inc. • Re-download anytime via <a href="../download.html" class="underline text-slate-300">49caliber.com/download.html</a>.</p>
+  </footer>
+
+  <script>
+    (function () {
+      const API_BASE = 'https://api-fsnjepkrlq-uc.a.run.app';
+      const params = new URLSearchParams(window.location.search);
+      const sessionId = (params.get('session_id') || '').trim();
+      if (!/^cs_(test|live)_[A-Za-z0-9_]{8,}$/.test(sessionId)) {
+        document.getElementById('state-loading').classList.add('hidden');
+        document.getElementById('gate-redirect').classList.remove('hidden');
+        return;
+      }
+      fetch(API_BASE + '/api/fulfill?session_id=' + encodeURIComponent(sessionId))
+        .then(function (r) { return r.json().then(function (d) { return { status: r.status, data: d }; }); })
+        .then(function (res) {
+          if (!res.data || !res.data.paid) {
+            document.getElementById('state-loading').classList.add('hidden');
+            if (res.data && res.data.error) document.getElementById('gate-error-detail').textContent = res.data.error;
+            document.getElementById('gate-redirect').classList.remove('hidden');
+            return;
+          }
+          document.getElementById('state-loading').classList.add('hidden');
+          document.getElementById('session-id-display').textContent = sessionId.slice(0, 18) + '...';
+          document.getElementById('win-download-btn').href = res.data.downloadUrl;
+          if (res.data.macDownloadUrl) document.getElementById('mac-download-btn').href = res.data.macDownloadUrl;
+          if (res.data.expiresAt) {
+            document.getElementById('expiry-note').textContent = 'Signed download links active until ' + new Date(res.data.expiresAt).toLocaleTimeString() + ' (refresh page anytime to mint fresh links).';
+          }
+          document.getElementById('delivery-vault').classList.remove('hidden');
+        })
+        .catch(function (err) {
+          document.getElementById('state-loading').classList.add('hidden');
+          document.getElementById('gate-error-detail').textContent = err.message || 'Verification error.';
+          document.getElementById('gate-redirect').classList.remove('hidden');
+        });
+    })();
+  </script>
+</body>
+</html>

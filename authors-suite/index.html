@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W81F0VN40N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('set', 'linker', {
+      'domains': ['49caliber.com', 'www.49caliber.com', 'caliber-labs.web.app', 'caliber-labs.firebaseapp.com', '49caliber-labs.github.io'],
+      'accept_incoming': true
+    });
+    gtag('config', 'G-W81F0VN40N');
+    gtag('config', 'G-6S9T9EQYT6');
+    window.trackCheckout = function(sku, itemName, priceUsd) {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'begin_checkout', {
+          currency: 'USD',
+          value: priceUsd,
+          items: [{ item_id: sku, item_name: itemName, price: priceUsd, quantity: 1 }]
+        });
+      }
+    };
+  </script>
+  <title>The 49Caliber Authors Suite — $10 Per Studio • $25 Complete 4-App Bundle | 49Caliber Labs</title>
+  <meta name="description" content="Four precision local-first desktop authoring studios for Windows (.exe) and macOS (.app): Biographies, Fiction, Technical Manuals & Cookbooks, and Screenplays. $10 per studio or $25 for the complete suite—plus the 100% Free multi-talented 49Caliber Field Companion mobile app." />
+  <link rel="icon" type="image/svg+xml" href="../49caliber_logo_vector.svg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #07090e;
+      color: #f4f6fb;
+      background-image:
+        radial-gradient(ellipse at 50% 0%, rgba(245, 184, 65, 0.13) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 30%, rgba(56, 189, 248, 0.08) 0%, transparent 50%);
+    }
+    .font-editorial { font-family: 'Playfair Display', Georgia, serif; }
+    .font-mono-code { font-family: 'JetBrains Mono', monospace; }
+    .gold-hairline {
+      border-color: rgba(245, 184, 65, 0.32);
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-amber-400 selection:text-slate-950">
+
+  <!-- Top Corporate Pledge Ribbon -->
+  <div class="border-b border-amber-400/25 bg-amber-500/10 px-4 py-2 text-center">
+    <p class="font-mono-code text-[11px] sm:text-xs font-semibold tracking-wider text-amber-200">
+      WHOLE-DOLLAR HONESTY: $10 PER DESKTOP STUDIO • $25 COMPLETE 4-STUDIO SUITE • FREE MOBILE FIELD COMPANION FOR EVERYONE • ZERO SUBSCRIPTIONS EVER
+    </p>
+  </div>
+
+  <!-- Elegant Editorial Header -->
+  <header class="border-b border-slate-800/80 bg-[#090d16]/90 backdrop-blur-md sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
+      <a href="../" class="flex items-center gap-3.5 group">
+        <img src="../49caliber_logo_vector.svg" alt="49Caliber Labs" class="w-11 h-11 rounded-xl border border-amber-400/50 object-cover" />
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-editorial font-bold text-lg sm:text-xl text-white tracking-wide">The 49Caliber Authors Suite</span>
+          </div>
+          <div class="font-mono-code text-[10px] uppercase tracking-widest text-slate-400">
+            Windows (.exe) + macOS (.app) • 100% Local-First Vault
+          </div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-xs font-semibold text-slate-300">
+        <a href="#four-studios" class="hover:text-amber-300 transition">The 4 Studios ($10)</a>
+        <a href="#suite-bundle" class="hover:text-amber-300 transition">Complete Suite ($25)</a>
+        <a href="#free-companion" class="text-cyan-300 hover:text-cyan-200 transition">Free Mobile Companion</a>
+        <a href="../" class="text-slate-400 hover:text-white transition">49Caliber Hub</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a
+          href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=authors-suite"
+          onclick="trackCheckout('authors-suite', '49Caliber Complete 4-App Authors Suite', 25)"
+          class="rounded-xl bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 px-4 sm:px-5 py-2.5 text-xs font-extrabold text-slate-950 shadow-lg shadow-amber-500/20 hover:brightness-105 transition"
+        >
+          Own Complete Suite — $25
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 py-16 space-y-24">
+
+    <!-- Editorial Hero -->
+    <section class="text-center max-w-4xl mx-auto space-y-7">
+      <div class="inline-flex items-center gap-2.5 rounded-full border border-amber-400/35 bg-amber-500/10 px-4 py-1.5 font-mono-code text-xs font-semibold text-amber-200">
+        <span>FOUR DISCIPLINES OF HUMAN AUTHORSHIP</span>
+        <span>•</span>
+        <span>ONE UNIFIED LOCAL VAULT</span>
+      </div>
+
+      <h1 class="font-editorial text-4xl sm:text-6xl font-bold text-white leading-[1.12] tracking-tight">
+        Every Great Work Demands Its Own Instrument.
+      </h1>
+
+      <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl mx-auto">
+        Generic word processors treat a lived memoir, a plotted thriller, an ANSI-grade shop manual, and a WGA screenplay like the same blank page. The <strong>49Caliber Authors Suite</strong> pairs four specialized 3-pane desktop studios— investigative, patient, and 100% local-first—with a single <strong>Free Mobile Field Companion</strong> that captures life away from your desk.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+        <a
+          href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=authors-suite"
+          onclick="trackCheckout('authors-suite', '49Caliber Complete 4-App Authors Suite', 25)"
+          class="rounded-2xl bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 px-7 py-4 text-sm font-extrabold text-slate-950 shadow-xl shadow-amber-500/25 hover:scale-[1.01] transition"
+        >
+          Buy All 4 Desktop Studios — $25 Flat (Save $15)
+        </a>
+        <a
+          href="#four-studios"
+          class="rounded-2xl border border-slate-700 bg-slate-900/80 px-6 py-4 text-sm font-bold text-white hover:border-amber-400/60 transition"
+        >
+          Or Pick Individual Studios — $10 Each
+        </a>
+        <a
+          href="#free-companion"
+          class="rounded-2xl border border-cyan-500/40 bg-cyan-500/10 px-6 py-4 text-sm font-bold text-cyan-300 hover:bg-cyan-500/20 transition"
+        >
+          Download Free Mobile Companion ($0)
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 text-left">
+        <div class="rounded-xl border border-slate-800/90 bg-[#0c111d] p-4">
+          <div class="font-mono-code text-xs font-bold text-amber-300">$10 / $25 Whole Dollars</div>
+          <p class="text-[11px] text-slate-400 mt-1">Zero $X.99 tricks, zero monthly subscriptions, zero ads ever.</p>
+        </div>
+        <div class="rounded-xl border border-slate-800/90 bg-[#0c111d] p-4">
+          <div class="font-mono-code text-xs font-bold text-emerald-300">Win (.exe) + macOS (.app)</div>
+          <p class="text-[11px] text-slate-400 mt-1">Every license unlocks both native desktop platforms forever.</p>
+        </div>
+        <div class="rounded-xl border border-slate-800/90 bg-[#0c111d] p-4">
+          <div class="font-mono-code text-xs font-bold text-cyan-300">Shared Suite Keychain</div>
+          <p class="text-[11px] text-slate-400 mt-1">Connect your free Gemini key once—all 4 studios detect it automatically.</p>
+        </div>
+        <div class="rounded-xl border border-slate-800/90 bg-[#0c111d] p-4">
+          <div class="font-mono-code text-xs font-bold text-fuchsia-300">100% Local-First Vault</div>
+          <p class="text-[11px] text-slate-400 mt-1">Your books and scripts live strictly in <code>Documents/49Caliber-Author-Vault</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship $25 Complete Suite Showcase -->
+    <section id="suite-bundle" class="rounded-3xl border-2 gold-hairline bg-gradient-to-br from-[#101626] via-[#0b101b] to-[#14110b] p-8 sm:p-12 shadow-2xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-4">
+          <span class="inline-block rounded-full bg-amber-400/15 border border-amber-400/40 px-3 py-1 font-mono-code text-xs font-bold text-amber-300">
+            COLLECTOR &amp; POLYMATH EDITION • SAVE $15 INSTANTLY
+          </span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-white">
+            The Complete 4-Studio Authors Suite — $25 Lifetime
+          </h2>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Unlock all four flagship desktop applications in a single verified checkout: <strong>The Interrogator: Biographies</strong>, <strong>The Provocateur: Fiction</strong>, <strong>The Engineer: Technical</strong>, and <strong>The Director: Screenplays</strong>. Includes immediate Windows <code>.exe</code> and macOS <code>.app</code> downloads for all four studios, lifetime updates, and seamless pairing with the free <strong>49Caliber Field Companion</strong>.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-slate-200 pt-1">
+            <div>✓ <strong>1. The Interrogator: Biographies</strong> ($10 value)</div>
+            <div>✓ <strong>2. The Provocateur: Fiction + Sci-Fi Lab</strong> ($10 value)</div>
+            <div>✓ <strong>3. The Engineer: Technical &amp; Cookbooks</strong> ($10 value)</div>
+            <div>✓ <strong>4. The Director: Screenplays &amp; Pilots</strong> ($10 value)</div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 rounded-2xl border border-amber-400/35 bg-[#090c14] p-6 text-center space-y-4">
+          <div class="font-mono-code text-xs uppercase text-slate-400 line-through">$40 Purchased Separately</div>
+          <div class="font-editorial text-5xl font-extrabold text-white">$25</div>
+          <div class="font-mono-code text-xs text-emerald-300 font-semibold">One-Time • All 4 Studios • Win + Mac</div>
+          <a
+            href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=authors-suite"
+            onclick="trackCheckout('authors-suite', '49Caliber Complete 4-App Authors Suite', 25)"
+            class="block w-full rounded-xl bg-amber-400 hover:bg-amber-300 py-3.5 text-xs font-extrabold text-slate-950 shadow-lg shadow-amber-500/20 transition"
+          >
+            Unlock All 4 Studios ($25) →
+          </a>
+          <p class="text-[11px] text-slate-400">Promo codes accepted on Stripe Checkout.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- The 4 Individual Studios ($10 Each) -->
+    <section id="four-studios" class="space-y-10">
+      <div class="text-center max-w-3xl mx-auto space-y-2">
+        <div class="font-mono-code text-xs font-bold uppercase tracking-widest text-amber-300">Individual Desktop Studios • $10 Flat Each</div>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-white">Four Purpose-Built 3-Pane Authoring Instruments</h2>
+        <p class="text-sm text-slate-400">Need just one discipline today? Every studio is available standalone for a flat $10 lifetime license.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+        <!-- 1. The Director: Screenplays (NEW CAPSTONE) -->
+        <article class="rounded-2xl border border-amber-400/45 bg-[#0d121d] p-6 sm:p-7 flex flex-col justify-between space-y-5 shadow-xl">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-xs font-mono-code">
+              <span class="px-2.5 py-1 rounded bg-amber-400/15 border border-amber-400/40 text-amber-300 font-bold">NEW CAPSTONE • CINEMA &amp; SERIES</span>
+              <span class="text-white font-bold text-sm">$10 Lifetime</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-bold text-white">The Director: Screenplays</h3>
+            <img src="../assets/img/director-screenplays-showcase.svg" alt="The Director: Screenplays Studio" class="w-full rounded-xl border border-slate-800" loading="lazy" />
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Built equally for brand-new screenwriters and seasoned showrunners. Opens with a 5-probe Greenlight Q&amp;A, translates prose thoughts into visual action &amp; subtext, formats native <strong>Fountain</strong>, <strong>Final Draft (<code>.fdx</code>)</strong>, and <strong>WGA Courier 12pt PDFs</strong>, shoots optional <strong>21:9 Freeze-Frames</strong> for visual blocking reconciliation, auto-generates <strong>Alternative Endings</strong>, and brings in <strong>The Producer</strong> at the finish line to polish story finality.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-3 pt-3 border-t border-slate-800">
+            <a
+              href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=the-director"
+              onclick="trackCheckout('the-director', 'The Director: Screenplays Desktop License', 10)"
+              class="rounded-xl bg-amber-400 hover:bg-amber-300 py-3 text-center text-xs font-extrabold text-slate-950 transition"
+            >
+              Buy Studio ($10)
+            </a>
+            <a href="../director/" class="rounded-xl border border-slate-700 hover:border-amber-400 py-3 text-center text-xs font-bold text-white transition">
+              Inspect Studio →
+            </a>
+          </div>
+        </article>
+
+        <!-- 2. The Interrogator: Biographies -->
+        <article class="rounded-2xl border border-slate-800 hover:border-cyan-400/50 bg-[#0d121d] p-6 sm:p-7 flex flex-col justify-between space-y-5 shadow-xl transition">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-xs font-mono-code">
+              <span class="px-2.5 py-1 rounded bg-cyan-400/10 border border-cyan-400/35 text-cyan-300 font-bold">NONFICTION • BIOGRAPHIES &amp; MEMOIRS</span>
+              <span class="text-white font-bold text-sm">$10 Lifetime</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-bold text-white">The Interrogator: Biographies</h3>
+            <img src="../assets/img/interrogator-biographies-showcase.svg" alt="The Interrogator: Biographies Studio" class="w-full rounded-xl border border-slate-800" loading="lazy" />
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Autonomous investigative biographer and memoir studio in the lineage of Studs Terkel and Tracy Kidder. Interviews subjects across 4 lenses, locks dates and witnesses into a verified Fact Bible, applies a 1-click legal Pseudonym Shield, and typesets print-ready 6&Prime;&times;9&Prime; KDP editions.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-3 pt-3 border-t border-slate-800">
+            <a
+              href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=interrogator-biographies"
+              onclick="trackCheckout('interrogator-biographies', 'The Interrogator: Biographies Desktop License', 10)"
+              class="rounded-xl bg-cyan-400 hover:bg-cyan-300 py-3 text-center text-xs font-extrabold text-slate-950 transition"
+            >
+              Buy Studio ($10)
+            </a>
+            <a href="../interrogator/" class="rounded-xl border border-slate-700 hover:border-cyan-400 py-3 text-center text-xs font-bold text-white transition">
+              Inspect Studio →
+            </a>
+          </div>
+        </article>
+
+        <!-- 3. The Provocateur: Fiction -->
+        <article class="rounded-2xl border border-slate-800 hover:border-sky-400/50 bg-[#0d121d] p-6 sm:p-7 flex flex-col justify-between space-y-5 shadow-xl transition">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-xs font-mono-code">
+              <span class="px-2.5 py-1 rounded bg-sky-400/10 border border-sky-400/35 text-sky-300 font-bold">NOVELS • WORLDBUILDING &amp; SCI-FI LAB</span>
+              <span class="text-white font-bold text-sm">$10 Lifetime</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-bold text-white">The Provocateur: Fiction</h3>
+            <img src="../assets/img/provocateur-fiction-showcase.svg" alt="The Provocateur: Fiction Studio" class="w-full rounded-xl border border-slate-800" loading="lazy" />
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Persistent Story Archivist, Canon Continuity Fact-Checker, Chekhov Clue Ledger, 21 literary &amp; genre voice presets, and integrated <strong>The Theorist: Sci-Fi</strong> world-axiom workbench—streamed safely behind a non-destructive Staged Diff Guard.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-3 pt-3 border-t border-slate-800">
+            <a
+              href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=provocateur-fiction"
+              onclick="trackCheckout('provocateur-fiction', 'The Provocateur: Fiction Desktop License', 10)"
+              class="rounded-xl bg-sky-400 hover:bg-sky-300 py-3 text-center text-xs font-extrabold text-slate-950 transition"
+            >
+              Buy Studio ($10)
+            </a>
+            <a href="../provocateur/" class="rounded-xl border border-slate-700 hover:border-sky-400 py-3 text-center text-xs font-bold text-white transition">
+              Inspect Studio →
+            </a>
+          </div>
+        </article>
+
+        <!-- 4. The Engineer: Technical -->
+        <article class="rounded-2xl border border-slate-800 hover:border-emerald-400/50 bg-[#0d121d] p-6 sm:p-7 flex flex-col justify-between space-y-5 shadow-xl transition">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-xs font-mono-code">
+              <span class="px-2.5 py-1 rounded bg-emerald-400/10 border border-emerald-400/35 text-emerald-300 font-bold">MANUALS • TRADE HOW-TOS &amp; COOKBOOKS</span>
+              <span class="text-white font-bold text-sm">$10 Lifetime</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-bold text-white">The Engineer: Technical</h3>
+            <img src="../assets/img/engineer-technical-showcase.svg" alt="The Engineer: Technical Studio" class="w-full rounded-xl border border-slate-800" loading="lazy" />
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Precision studio for SOPs, shop manuals, trade guides, and culinary cookbooks. Enforces <code>ANSI Z535.6</code>, <code>ASD-STE100</code>, and <code>USDA</code> standards, deterministic BOM/ingredient orphan linting, interactive <code>(1)(2)(3)</code> photo callout pins, batch scaling, and a 4-Trim Print Press.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-3 pt-3 border-t border-slate-800">
+            <a
+              href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=the-engineer"
+              onclick="trackCheckout('the-engineer', 'The Engineer: Technical Desktop License', 10)"
+              class="rounded-xl bg-emerald-400 hover:bg-emerald-300 py-3 text-center text-xs font-extrabold text-slate-950 transition"
+            >
+              Buy Studio ($10)
+            </a>
+            <a href="../engineer/" class="rounded-xl border border-slate-700 hover:border-emerald-400 py-3 text-center text-xs font-bold text-white transition">
+              Inspect Studio →
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Single Free Multi-Talented Mobile Companion -->
+    <section id="free-companion" class="rounded-3xl border border-cyan-500/40 bg-gradient-to-r from-[#091524] via-[#0c1627] to-[#0a121f] p-8 sm:p-12 space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <span class="inline-block rounded-full bg-cyan-400/15 border border-cyan-400/40 px-3.5 py-1 font-mono-code text-xs font-bold text-cyan-300">
+            SINGLE UNIFIED POCKET COMPANION • $0.00 FREE FOR ANYONE TO DOWNLOAD
+          </span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-white">
+            49Caliber Field Companion — Pairs With Every Studio, Free Forever.
+          </h2>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            One multi-talented mobile utility replaces separate companion apps. Switch effortlessly between <strong>Biography</strong>, <strong>Fiction</strong>, <strong>Tech / Recipe</strong>, and <strong>Screenplay</strong> modes on your phone—record live voice dictation and 2-person interviews, tap field or location scout photos to place numbered <code>(1)(2)(3)</code> callout pins, and export native <code>.json</code> dispatches straight into any of the four desktop studios.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a
+              href="https://api-fsnjepkrlq-uc.a.run.app/api/companion/apk"
+              class="rounded-xl bg-cyan-400 hover:bg-cyan-300 px-5 py-3.5 text-xs font-extrabold text-slate-950 transition"
+            >
+              ⬇ Free Android APK Download
+            </a>
+            <a
+              href="../companion/app/"
+              class="rounded-xl bg-emerald-400 hover:bg-emerald-300 px-5 py-3.5 text-xs font-extrabold text-slate-950 transition"
+            >
+              Launch Free iOS / Web PWA →
+            </a>
+            <a
+              href="../companion/"
+              class="rounded-xl border border-slate-700 hover:border-cyan-400 px-5 py-3.5 text-xs font-bold text-white transition"
+            >
+              Companion Details &amp; Google Play →
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 grid grid-cols-2 gap-3 text-xs">
+          <div class="rounded-xl bg-[#070b14] border border-slate-800 p-4 space-y-1">
+            <div class="font-mono-code text-[11px] font-bold text-amber-300">Screenplays</div>
+            <p class="text-slate-400">Location scout photos for Freeze-Frames, <code>INT./EXT.</code> sluglines &amp; overheard dialogue.</p>
+          </div>
+          <div class="rounded-xl bg-[#070b14] border border-slate-800 p-4 space-y-1">
+            <div class="font-mono-code text-[11px] font-bold text-cyan-300">Biographies</div>
+            <p class="text-slate-400">2-person <code>[HOST]/[SUBJECT]</code> oral-history interviews &amp; witness shield notes.</p>
+          </div>
+          <div class="rounded-xl bg-[#070b14] border border-slate-800 p-4 space-y-1">
+            <div class="font-mono-code text-[11px] font-bold text-sky-300">Fiction</div>
+            <p class="text-slate-400">Voice scene sparks, POV character twists, Chekhov clues &amp; world axioms.</p>
+          </div>
+          <div class="rounded-xl bg-[#070b14] border border-slate-800 p-4 space-y-1">
+            <div class="font-mono-code text-[11px] font-bold text-emerald-300">Technical</div>
+            <p class="text-slate-400">Workbench BOM parts, culinary yields, ANSI warnings &amp; <code>(1)(2)(3)</code> photo pins.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-800/80 bg-[#05070b] py-10 text-center text-xs text-slate-400 space-y-3">
+    <div class="flex flex-wrap justify-center gap-5 font-semibold text-slate-300">
+      <a href="../interrogator/" class="hover:text-amber-300">The Interrogator ($10)</a>
+      <a href="../provocateur/" class="hover:text-amber-300">The Provocateur ($10)</a>
+      <a href="../engineer/" class="hover:text-amber-300">The Engineer ($10)</a>
+      <a href="../director/" class="hover:text-amber-300">The Director ($10)</a>
+      <a href="../companion/" class="text-cyan-300 hover:underline">Free Field Companion ($0)</a>
+      <a href="../download.html" class="hover:text-white">My Downloads Vault</a>
+    </div>
+    <p>© 2026 49Caliber Labs, Inc. • Solano County, Vallejo, California • <a href="../privacy.html" class="underline">Privacy Policy</a></p>
+  </footer>
+
+</body>
+</html>
