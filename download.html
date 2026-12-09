@@ -272,7 +272,7 @@
                 Buy The Provocateur  Fiction &mdash; $10 &rarr;
               </a>
               <a
-                href="https://caliber-labs.web.app/api/checkout?sku=the-engineer"
+                href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=the-engineer"
                 class="inline-flex items-center justify-center rounded-xl border border-[#1E293B] bg-[#020617] hover:border-emerald-400 text-slate-200 text-xs font-bold py-2.5 px-3 text-center transition"
               >
                 Buy The Engineer: Technical &mdash; $10 &rarr;
@@ -292,11 +292,7 @@
 
   <script>
     (function () {
-      const API_BASE =
-        window.location.hostname === 'caliber-labs.web.app' ||
-        window.location.hostname === 'caliber-labs.firebaseapp.com'
-          ? ''
-          : 'https://caliber-labs.web.app';
+      const API_BASE = 'https://api-fsnjepkrlq-uc.a.run.app';
 
       const EMAIL_STORAGE_KEY = 'caliber_email_for_signin';
 
