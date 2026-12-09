@@ -124,9 +124,7 @@
 
   <script>
     (function () {
-      const API_BASE = window.location.hostname === 'caliber-labs.web.app' || window.location.hostname === 'caliber-labs.firebaseapp.com'
-        ? ''
-        : 'https://caliber-labs.web.app';
+      const API_BASE = 'https://api-fsnjepkrlq-uc.a.run.app';
       const params = new URLSearchParams(window.location.search);
       const sessionId = (params.get('session_id') || '').trim();
       const validPattern = /^cs_(test|live)_[A-Za-z0-9_]{8,}$/;
