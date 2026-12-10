@@ -15,6 +15,7 @@
 - [Branham Hills Legacy Edition NFL Pool ($10 Standard <=20 Players / $20 League <=50 Players)](https://49caliber.com/nfl-pool/): Zero-login NFL regular-season and playoff pool manager (`com.caliber49labs.nflpool` & `com.caliber49labs.nflpool.league` on Google Play) — invited contenders play free.
 
 ## Open-Source Developer, RF Telemetry & Utility Tools (MIT License — Free)
+- [Free Engineering & Publishing Micro-Tools](https://49caliber.com/tools/): Zero-login client-side 915 MHz LoRa RF Link Budget / Fresnel / VSWR calculator, KDP Paperback Spine Width & WGA Screenplay Runtime calculator, and Barometric Pressure Bite-Window estimator.
 - [915 MHz RF, VNA Antennas & Topographic Canyon DEM RF Simulator](https://49caliber.com/rf-broadband.html): Interactive canyon line-of-sight Fresnel RF propagation simulator, 50-ohm VNA antenna specs, $85 handheld LoRa tags, and $260 IP67 solar canyon-rim repeaters.
 - [Hydrology & Estuarine Telemetry Architecture](https://49caliber.com/hydro-telemetry.html): Mare Island Strait, Carquinez Basin, and 50-state USGS hydrology data architecture.
 - [ACE-10 Architect Council Specification](https://49caliber.com/ace10/): Open-source 4-Gate cognitive engineering specification and Zero-Stub Anti-Bluffing protocol (`com.caliber49labs.ace10` on Google Play & [GitHub](https://github.com/49Caliber-Labs)).
