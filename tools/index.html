@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W81F0VN40N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('set', 'linker', {
+      'domains': ['49caliber.com', 'www.49caliber.com', 'oriongeneral.com', 'www.oriongeneral.com', 'caliber-labs.web.app', 'caliber-labs.firebaseapp.com'],
+      'accept_incoming': true
+    });
+    gtag('config', 'G-W81F0VN40N');
+  </script>
+  <title>Free 915 MHz LoRa Link Budget, KDP Spine Width &amp; Barometric Bite Calculators | 49Caliber Labs</title>
+  <meta name="description" content="Free zero-login browser calculators by 49Caliber Labs: 915 MHz LoRa RF Link Budget, Fresnel Zone &amp; VSWR calculator, KDP Paperback Spine Width &amp; WGA Screenplay Runtime estimator, and Barometric Pressure Trend Bite-Window calculator.">
+  <link rel="canonical" href="https://49caliber.com/tools/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://49caliber.com/tools/">
+  <meta property="og:title" content="Free RF Link Budget, KDP Spine &amp; Barometric Calculators | 49Caliber Labs">
+  <meta property="og:description" content="100% client-side engineering and publishing micro-tools: 915 MHz LoRa FSPL/Fresnel/VSWR, KDP Spine &amp; WGA Runtime, and Barometric Pressure Bite Index.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://49caliber.com/tools/#webapp",
+        "name": "49Caliber Field & Bench Micro-Tools",
+        "url": "https://49caliber.com/tools/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any (Web Browser)",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "915 MHz LoRa Free-Space Path Loss (FSPL), SX1262 SF7-SF12 Link Margin, 1st Fresnel Zone Clearance, and VSWR Return Loss Calculator",
+          "Amazon KDP Paperback Spine Width, Full-Wrap Bleed Dimensions (6x9, 5.5x8.5, 8x10, 8.5x11), and WGA 12pt Courier Screenplay Runtime Calculator",
+          "3-Hour Barometric Pressure Delta (inHg & hPa) and Solunar Transit Fishing Activity Estimator"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "49Caliber Labs, Inc.",
+          "url": "https://49caliber.com/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How is 915 MHz LoRa Free-Space Path Loss and 1st Fresnel Zone calculated?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free-Space Path Loss in dB is 32.44 + 20*log10(distance_km) + 20*log10(frequency_MHz). Midpoint 1st Fresnel zone radius in meters is 17.32 * sqrt(distance_km / (4 * frequency_GHz)), with 60% unobstructed clearance recommended for reliable sub-GHz LoRa links."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you calculate KDP paperback spine width?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Multiply interior page count by paper caliper: 0.002252 inches per page for standard white paper or 0.0025 inches per page for cream paper. Full cover width equals (2 * trim width) + spine width + 0.25 inches total outer bleed."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../49caliber_logo_vector.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      background-color: #0F172A;
+      background-image:
+        linear-gradient(to right, rgba(30, 41, 59, 0.55) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30, 41, 59, 0.55) 1px, transparent 1px);
+      background-size: 40px 40px;
+      color: #F8FAFC;
+      font-family: 'Inter', sans-serif;
+    }
+    .font-display { font-family: 'Inter Tight', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .reticle-card {
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.96) 0%, rgba(2, 6, 23, 0.96) 100%);
+      border: 1px solid #1E293B;
+      border-radius: 1rem;
+    }
+    .calc-input {
+      width: 100%;
+      background: #020617;
+      border: 1px solid #334155;
+      border-radius: 0.6rem;
+      padding: 0.55rem 0.75rem;
+      color: #F8FAFC;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+    }
+    .calc-input:focus {
+      outline: none;
+      border-color: #00F0FF;
+      box-shadow: 0 0 0 2px rgba(0, 240, 255, 0.2);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#00F0FF] selection:text-[#020617] min-h-screen flex flex-col">
+  <!-- TOP TELEMETRY RIBBON -->
+  <div class="bg-[#020617] border-b border-[#1E293B] text-[11px] font-mono py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <span class="text-[#00F0FF] font-bold">49Caliber Labs, Inc. &bull; Free Workbench &amp; Field Calculators (Zero Login &bull; 100% Client-Side)</span>
+      <a href="https://oriongeneral.com/tools.html" class="text-[#38BDF8] hover:text-[#00F0FF] underline">Need Heavy Civil / Concrete / ICRA Calculators? Open OrionGC Field Tools &rarr;</a>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="border-b border-[#1E293B] bg-[#020617]/95 backdrop-blur sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      <a href="../index.html" class="flex items-center gap-3">
+        <img src="../49caliber_logo_vector.svg" alt="49Caliber Labs" class="w-10 h-10 rounded-xl border border-[#00F0FF]/50 object-cover" />
+        <div>
+          <div class="font-display font-black tracking-wide text-white text-sm sm:text-base">49CALIBER <span class="text-[#00F0FF]">BENCH &amp; FIELD TOOLS</span></div>
+          <div class="text-[10px] font-mono text-slate-400 uppercase">RF Propagation &bull; KDP Print &amp; WGA Timing &bull; Barometric Hydrology</div>
+        </div>
+      </a>
+      <nav class="flex flex-wrap items-center gap-3 sm:gap-5 text-xs font-semibold text-slate-300">
+        <a href="#rf-calculator" class="hover:text-[#00F0FF]">915 MHz LoRa &amp; VSWR</a>
+        <a href="#print-calculator" class="hover:text-amber-300">KDP Spine &amp; Screenplay</a>
+        <a href="#baro-calculator" class="hover:text-[#38BDF8]">Barometric Bite Index</a>
+        <a href="../authors-suite/" class="px-3 py-1.5 rounded-lg bg-amber-500/15 border border-amber-400/40 text-amber-300 font-bold">Authors Suite ($25)</a>
+        <a href="../index.html" class="px-3 py-1.5 rounded-lg bg-[#00F0FF] text-[#020617] font-extrabold">&larr; Main Hub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-10 space-y-12">
+    <section class="space-y-3">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#020617] border border-[#00F0FF]/40 text-xs font-mono text-[#00F0FF]">
+        ZERO COOKIES &bull; ZERO ADS &bull; EXACT ENGINEERING EQUATIONS
+      </div>
+      <h1 class="font-display text-3xl sm:text-5xl font-black text-white tracking-tight">
+        Free RF, Publishing &amp; Hydrology Micro-Tools
+      </h1>
+      <p class="text-sm sm:text-base text-slate-300 max-w-3xl leading-relaxed">
+        Built straight off the exact equations running inside our commercial fleet and open-source RF bench. Every calculation executes locally in your browser with instant copyable specs.
+      </p>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TOOL 1: 915 MHz LoRa RF LINK BUDGET, FRESNEL & VSWR CALCULATOR        -->
+    <!-- ===================================================================== -->
+    <section id="rf-calculator" class="reticle-card p-6 sm:p-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#1E293B] pb-4">
+        <div>
+          <div class="text-xs font-mono uppercase tracking-wider text-[#00F0FF] font-bold">01 // Sub-GHz ISM Radio &amp; Antenna Bench</div>
+          <h2 class="font-display text-2xl font-extrabold text-white mt-1">915 MHz LoRa Link Budget, 1st Fresnel Zone &amp; VSWR Calculator</h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="../rf-broadband.html" class="px-3 py-1.5 rounded-lg border border-[#38BDF8]/50 text-[#38BDF8] hover:border-[#00F0FF] text-xs font-mono">Open Canyon DEM Simulator &rarr;</a>
+          <button type="button" onclick="copySpec('rf-summary-out')" class="px-3 py-1.5 rounded-lg bg-[#00F0FF]/15 border border-[#00F0FF]/50 text-[#00F0FF] hover:bg-[#00F0FF]/25 text-xs font-mono font-bold">Copy Link Spec</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="rf-freq" class="block text-xs font-mono text-slate-300 mb-1">Center Frequency (MHz)</label>
+            <input id="rf-freq" type="number" step="0.1" value="915.0" oninput="calcRf()" class="calc-input">
+          </div>
+          <div>
+            <label for="rf-dist" class="block text-xs font-mono text-slate-300 mb-1">Line-of-Sight Distance (miles)</label>
+            <input id="rf-dist" type="number" step="0.1" value="6.5" oninput="calcRf()" class="calc-input">
+          </div>
+          <div>
+            <label for="rf-tx" class="block text-xs font-mono text-slate-300 mb-1">TX Output Power (dBm, SX1262 max 22)</label>
+            <input id="rf-tx" type="number" step="0.5" value="22" oninput="calcRf()" class="calc-input">
+          </div>
+          <div>
+            <label for="rf-sf" class="block text-xs font-mono text-slate-300 mb-1">LoRa Spreading Factor (BW 125 kHz)</label>
+            <select id="rf-sf" onchange="calcRf()" class="calc-input">
+              <option value="-123">SF7 (-123 dBm RX Sensitivity)</option>
+              <option value="-126">SF8 (-126 dBm RX Sensitivity)</option>
+              <option value="-129">SF9 (-129 dBm RX Sensitivity)</option>
+              <option value="-132" selected>SF10 (-132 dBm RX Sensitivity)</option>
+              <option value="-134.5">SF11 (-134.5 dBm RX Sensitivity)</option>
+              <option value="-137">SF12 (-137 dBm RX Sensitivity)</option>
+            </select>
+          </div>
+          <div>
+            <label for="rf-gt" class="block text-xs font-mono text-slate-300 mb-1">TX Antenna Gain (dBi)</label>
+            <input id="rf-gt" type="number" step="0.5" value="3.0" oninput="calcRf()" class="calc-input">
+          </div>
+          <div>
+            <label for="rf-gr" class="block text-xs font-mono text-slate-300 mb-1">RX Repeater Antenna Gain (dBi)</label>
+            <input id="rf-gr" type="number" step="0.5" value="5.8" oninput="calcRf()" class="calc-input">
+          </div>
+          <div>
+            <label for="rf-loss" class="block text-xs font-mono text-slate-300 mb-1">Coax + Connector + Foliage Loss (dB)</label>
+            <input id="rf-loss" type="number" step="0.5" value="4.0" oninput="calcRf()" class="calc-input">
+          </div>
+          <div>
+            <label for="rf-vswr" class="block text-xs font-mono text-slate-300 mb-1">Measured Antenna VSWR (:1)</label>
+            <input id="rf-vswr" type="number" step="0.05" min="1.01" value="1.25" oninput="calcRf()" class="calc-input">
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-[#020617] border border-[#1E293B] rounded-xl p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono text-slate-400">LINK MARGIN VERDICT</span>
+            <span id="rf-verdict" class="px-2.5 py-1 rounded text-xs font-mono font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">SOLID FIELD MARGIN</span>
+          </div>
+          <div class="grid grid-cols-2 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Free-Space Loss</div>
+              <div id="rf-fspl" class="text-lg font-bold text-white mt-0.5">-- dB</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Est. RX RSSI</div>
+              <div id="rf-rssi" class="text-lg font-bold text-[#00F0FF] mt-0.5">-- dBm</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Fade Margin</div>
+              <div id="rf-margin" class="text-lg font-bold text-emerald-400 mt-0.5">-- dB</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">1st Fresnel (Mid)</div>
+              <div id="rf-fresnel" class="text-lg font-bold text-[#38BDF8] mt-0.5">-- ft</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Return Loss</div>
+              <div id="rf-rl" class="text-base font-bold text-white mt-0.5">-- dB</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Reflected Power</div>
+              <div id="rf-refl" class="text-base font-bold text-white mt-0.5">-- %</div>
+            </div>
+          </div>
+          <pre id="rf-summary-out" class="text-[11px] font-mono text-slate-300 bg-[#0F172A] p-3 rounded-lg border border-[#1E293B] whitespace-pre-wrap"></pre>
+          <div class="text-xs text-slate-400">
+            Running 24&ndash;38 byte CRC-16 LoRa telemetry frames? Explore MIT open-source <a href="https://github.com/49Caliber-Labs/MeshMule-core" target="_blank" rel="noopener noreferrer" class="text-[#00F0FF] underline">MeshMule-Core v1.1.0</a> and <a href="../bitewindow/" class="text-[#38BDF8] underline">BiteWindow Vector7</a>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TOOL 2: KDP SPINE WIDTH, FULL-WRAP COVER & WGA SCREENPLAY RUNTIME     -->
+    <!-- ===================================================================== -->
+    <section id="print-calculator" class="reticle-card p-6 sm:p-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#1E293B] pb-4">
+        <div>
+          <div class="text-xs font-mono uppercase tracking-wider text-amber-300 font-bold">02 // Print Typesetting &amp; Cinema Timing</div>
+          <h2 class="font-display text-2xl font-extrabold text-white mt-1">KDP Paperback Spine Width, Full-Wrap Cover &amp; WGA Runtime Calculator</h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="../authors-suite/" class="px-3 py-1.5 rounded-lg bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-mono font-bold">49Caliber Authors Suite ($25) &rarr;</a>
+          <button type="button" onclick="copySpec('print-summary-out')" class="px-3 py-1.5 rounded-lg bg-[#00F0FF]/15 border border-[#00F0FF]/50 text-[#00F0FF] text-xs font-mono font-bold">Copy Print Spec</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="pr-trim" class="block text-xs font-mono text-slate-300 mb-1">Book / Manual Trim Size</label>
+            <select id="pr-trim" onchange="calcPrint()" class="calc-input">
+              <option value="6x9" selected>6.0&quot; &times; 9.0&quot; (Standard Trade Biography / Novel)</option>
+              <option value="5.5x8.5">5.5&quot; &times; 8.5&quot; (Field Guide / Digest)</option>
+              <option value="8x10">8.0&quot; &times; 10.0&quot; (Cookbook / Illustrated Guide)</option>
+              <option value="8.5x11">8.5&quot; &times; 11.0&quot; (Shop Manual / SOP Binder)</option>
+            </select>
+          </div>
+          <div>
+            <label for="pr-paper" class="block text-xs font-mono text-slate-300 mb-1">KDP Interior Paper Stock</label>
+            <select id="pr-paper" onchange="calcPrint()" class="calc-input">
+              <option value="0.002252" selected>White B&amp;W (0.002252&quot; / page)</option>
+              <option value="0.0025">Cream B&amp;W (0.002500&quot; / page)</option>
+              <option value="0.002347">Premium Color (0.002347&quot; / page)</option>
+            </select>
+          </div>
+          <div>
+            <label for="pr-pages" class="block text-xs font-mono text-slate-300 mb-1">Interior Page Count (24&ndash;828)</label>
+            <input id="pr-pages" type="number" min="24" max="828" step="2" value="280" oninput="calcPrint()" class="calc-input">
+          </div>
+          <div>
+            <label for="pr-words" class="block text-xs font-mono text-slate-300 mb-1">Manuscript Word Count (for Audio Est.)</label>
+            <input id="pr-words" type="number" min="1000" step="500" value="72000" oninput="calcPrint()" class="calc-input">
+          </div>
+          <div class="sm:col-span-2">
+            <label for="pr-script-pages" class="block text-xs font-mono text-slate-300 mb-1">WGA 12pt Courier Screenplay Pages (Feature: 90&ndash;120, Pilot: 30&ndash;60)</label>
+            <input id="pr-script-pages" type="number" min="1" max="240" value="108" oninput="calcPrint()" class="calc-input">
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-[#020617] border border-[#1E293B] rounded-xl p-5 space-y-4">
+          <div class="grid grid-cols-2 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Exact Spine Width</div>
+              <div id="pr-spine" class="text-lg font-bold text-amber-300 mt-0.5">-- in</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Full Cover (w/ Bleed)</div>
+              <div id="pr-cover" class="text-base font-bold text-white mt-0.5">--</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Spine Text Allowed?</div>
+              <div id="pr-spinetext" class="text-base font-bold text-emerald-400 mt-0.5">--</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">WGA Screen Runtime</div>
+              <div id="pr-runtime" class="text-base font-bold text-[#00F0FF] mt-0.5">--</div>
+            </div>
+          </div>
+          <pre id="print-summary-out" class="text-[11px] font-mono text-slate-300 bg-[#0F172A] p-3 rounded-lg border border-[#1E293B] whitespace-pre-wrap"></pre>
+          <div class="text-xs text-slate-400">
+            Typeset print-ready PDFs locally without subscriptions in <a href="../interrogator/" class="text-[#00F0FF] underline">The Interrogator</a>, <a href="../provocateur/" class="text-[#00F0FF] underline">The Provocateur</a>, <a href="../engineer/" class="text-[#00F0FF] underline">The Engineer</a>, and <a href="../director/" class="text-[#00F0FF] underline">The Director</a>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- TOOL 3: BAROMETRIC TREND & SOLUNAR BITE-WINDOW ESTIMATOR              -->
+    <!-- ===================================================================== -->
+    <section id="baro-calculator" class="reticle-card p-6 sm:p-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#1E293B] pb-4">
+        <div>
+          <div class="text-xs font-mono uppercase tracking-wider text-[#38BDF8] font-bold">03 // Fisheries &amp; Estuarine Hydrology</div>
+          <h2 class="font-display text-2xl font-extrabold text-white mt-1">3-Hour Barometric Pressure Trend &amp; Solunar Bite Estimator</h2>
+        </div>
+        <a href="../bitewindow/" class="px-3 py-1.5 rounded-lg bg-[#00F0FF] text-[#020617] text-xs font-mono font-extrabold">Launch BiteWindow Vector7 &rarr;</a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="bw-p0" class="block text-xs font-mono text-slate-300 mb-1">Barometer 3 Hours Ago (inHg)</label>
+            <input id="bw-p0" type="number" step="0.01" value="30.06" oninput="calcBaro()" class="calc-input">
+          </div>
+          <div>
+            <label for="bw-p1" class="block text-xs font-mono text-slate-300 mb-1">Current Barometer (inHg)</label>
+            <input id="bw-p1" type="number" step="0.01" value="29.91" oninput="calcBaro()" class="calc-input">
+          </div>
+          <div>
+            <label for="bw-moon" class="block text-xs font-mono text-slate-300 mb-1">Lunar Phase</label>
+            <select id="bw-moon" onchange="calcBaro()" class="calc-input">
+              <option value="22" selected>New Moon (&plusmn;2 Days Peak)</option>
+              <option value="22">Full Moon (&plusmn;2 Days Peak)</option>
+              <option value="14">First / Last Quarter</option>
+              <option value="9">Waxing / Waning Gibbous or Crescent</option>
+            </select>
+          </div>
+          <div>
+            <label for="bw-transit" class="block text-xs font-mono text-slate-300 mb-1">Solunar Transit Window</label>
+            <select id="bw-transit" onchange="calcBaro()" class="calc-input">
+              <option value="28" selected>Major Period (Lunar Overhead / Underfoot)</option>
+              <option value="18">Minor Period (Moonrise / Moonset)</option>
+              <option value="6">Off-Transit Interval</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-[#020617] border border-[#1E293B] rounded-xl p-5 space-y-3">
+          <div class="grid grid-cols-2 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">3-Hr Pressure Delta</div>
+              <div id="bw-delta" class="text-lg font-bold text-[#00F0FF] mt-0.5">--</div>
+            </div>
+            <div class="p-3 rounded-lg bg-[#0F172A] border border-[#1E293B]">
+              <div class="text-slate-400">Bite Activity Score</div>
+              <div id="bw-score" class="text-lg font-bold text-emerald-400 mt-0.5">-- / 100</div>
+            </div>
+          </div>
+          <div id="bw-regime" class="text-xs font-mono text-slate-200 bg-[#0F172A] p-3.5 rounded-lg border border-[#1E293B] leading-relaxed"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-[#1E293B] bg-[#020617] py-8 text-center text-xs font-mono text-slate-400 space-y-2">
+    <div>&copy; 2026 49Caliber Labs, Inc. (CA C-Corp #B20260491034) &bull; PO Box 44, Vallejo, CA 94590 &bull; <a href="../index.html" class="text-[#00F0FF] underline">49caliber.com</a></div>
+    <div>Sister Civil &amp; Field Infrastructure Portal: <a href="https://oriongeneral.com/tools.html" class="text-[#38BDF8] underline">OrionGC Concrete, ICRA &amp; Trench Calculators</a></div>
+  </footer>
+
+  <script>
+    function copySpec(id) {
+      var el = document.getElementById(id);
+      if (!el || !navigator.clipboard) return;
+      navigator.clipboard.writeText(el.textContent || '');
+    }
+
+    function calcRf() {
+      var fMhz = Math.max(10, parseFloat(document.getElementById('rf-freq').value) || 915);
+      var distMi = Math.max(0.05, parseFloat(document.getElementById('rf-dist').value) || 1);
+      var txDbm = parseFloat(document.getElementById('rf-tx').value) || 22;
+      var rxSens = parseFloat(document.getElementById('rf-sf').value) || -132;
+      var gt = parseFloat(document.getElementById('rf-gt').value) || 0;
+      var gr = parseFloat(document.getElementById('rf-gr').value) || 0;
+      var sysLoss = Math.max(0, parseFloat(document.getElementById('rf-loss').value) || 0);
+      var vswr = Math.max(1.001, parseFloat(document.getElementById('rf-vswr').value) || 1.25);
+
+      var distKm = distMi * 1.609344;
+      var fGhz = fMhz / 1000;
+      var fspl = 32.44 + 20 * Math.log10(distKm) + 20 * Math.log10(fMhz);
+
+      var gamma = (vswr - 1) / (vswr + 1);
+      var reflPct = gamma * gamma * 100;
+      var returnLossDb = -20 * Math.log10(gamma);
+      var mismatchLossDb = -10 * Math.log10(1 - gamma * gamma);
+
+      var rssi = txDbm + gt + gr - fspl - sysLoss - mismatchLossDb;
+      var margin = rssi - rxSens;
+      var fresnelM = 17.32 * Math.sqrt(distKm / (4 * fGhz));
+      var fresnelFt = fresnelM * 3.28084;
+      var clear60Ft = fresnelFt * 0.6;
+
+      document.getElementById('rf-fspl').textContent = fspl.toFixed(1) + ' dB';
+      document.getElementById('rf-rssi').textContent = rssi.toFixed(1) + ' dBm';
+      document.getElementById('rf-margin').textContent = (margin >= 0 ? '+' : '') + margin.toFixed(1) + ' dB';
+      document.getElementById('rf-fresnel').textContent = fresnelFt.toFixed(1) + ' ft';
+      document.getElementById('rf-rl').textContent = returnLossDb.toFixed(1) + ' dB';
+      document.getElementById('rf-refl').textContent = reflPct.toFixed(2) + ' %';
+
+      var verdictEl = document.getElementById('rf-verdict');
+      if (margin >= 15) {
+        verdictEl.textContent = 'SOLID FIELD MARGIN (>= 15 dB)';
+        verdictEl.className = 'px-2.5 py-1 rounded text-xs font-mono font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40';
+      } else if (margin >= 5) {
+        verdictEl.textContent = 'MARGINAL / ELEVATE MAST (5-15 dB)';
+        verdictEl.className = 'px-2.5 py-1 rounded text-xs font-mono font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40';
+      } else {
+        verdictEl.textContent = 'LINK DROP RISK — ADD SOLAR REPEATER';
+        verdictEl.className = 'px-2.5 py-1 rounded text-xs font-mono font-bold bg-rose-500/20 text-rose-300 border border-rose-500/40';
+      }
+
+      document.getElementById('rf-summary-out').textContent =
+        'Freq: ' + fMhz.toFixed(1) + ' MHz | Span: ' + distMi.toFixed(2) + ' mi (' + distKm.toFixed(2) + ' km)\n' +
+        'FSPL: ' + fspl.toFixed(1) + ' dB | Est RSSI: ' + rssi.toFixed(1) + ' dBm | Margin: ' + margin.toFixed(1) + ' dB\n' +
+        'Midpoint 60% Obstruction-Free Clearance: ' + clear60Ft.toFixed(1) + ' ft (' + (fresnelM * 0.6).toFixed(1) + ' m)\n' +
+        'VSWR ' + vswr.toFixed(2) + ':1 -> Mismatch Loss ' + mismatchLossDb.toFixed(2) + ' dB (' + (100 - reflPct).toFixed(2) + '% radiated)';
+    }
+
+    function calcPrint() {
+      var trimRaw = document.getElementById('pr-trim').value.split('x');
+      var trimW = parseFloat(trimRaw[0]) || 6;
+      var trimH = parseFloat(trimRaw[1]) || 9;
+      var caliper = parseFloat(document.getElementById('pr-paper').value) || 0.002252;
+      var pages = Math.max(24, Math.min(828, parseInt(document.getElementById('pr-pages').value, 10) || 280));
+      var words = Math.max(0, parseInt(document.getElementById('pr-words').value, 10) || 0);
+      var scriptPages = Math.max(1, parseInt(document.getElementById('pr-script-pages').value, 10) || 108);
+
+      var spineIn = pages * caliper;
+      var spineMm = spineIn * 25.4;
+      var fullW = trimW * 2 + spineIn + 0.25;
+      var fullH = trimH + 0.25;
+      var spineTextOk = pages >= 79;
+      var audioHrs = words / 9300;
+      var estScenes = Math.round(scriptPages / 1.8);
+
+      document.getElementById('pr-spine').textContent = spineIn.toFixed(3) + '" (' + spineMm.toFixed(1) + ' mm)';
+      document.getElementById('pr-cover').textContent = fullW.toFixed(3) + '" × ' + fullH.toFixed(3) + '"';
+      document.getElementById('pr-spinetext').textContent = spineTextOk ? 'YES (>= 79 pp)' : 'NO (< 79 pp)';
+      document.getElementById('pr-spinetext').className = 'text-base font-bold mt-0.5 ' + (spineTextOk ? 'text-emerald-400' : 'text-amber-300');
+      document.getElementById('pr-runtime').textContent = '~' + scriptPages + ' min (' + estScenes + ' scenes)';
+
+      document.getElementById('print-summary-out').textContent =
+        'Trim: ' + trimW + '" × ' + trimH + '" | Pages: ' + pages + ' | Spine: ' + spineIn.toFixed(4) + '"\n' +
+        'Full Wrap PDF Size (w/ 0.125" outer bleed): ' + fullW.toFixed(3) + '" W × ' + fullH.toFixed(3) + '" H\n' +
+        'Finished Audiobook Runtime (~155 wpm): ' + audioHrs.toFixed(1) + ' hrs | WGA 12pt Courier: ~' + scriptPages + ' min';
+    }
+
+    function calcBaro() {
+      var p0 = parseFloat(document.getElementById('bw-p0').value) || 30.00;
+      var p1 = parseFloat(document.getElementById('bw-p1').value) || 30.00;
+      var moonPts = parseInt(document.getElementById('bw-moon').value, 10) || 14;
+      var transitPts = parseInt(document.getElementById('bw-transit').value, 10) || 18;
+
+      var deltaInHg = p1 - p0;
+      var deltaHpa = deltaInHg * 33.8639;
+      var baroPts = 28;
+      var regime = '';
+
+      if (deltaInHg <= -0.09) {
+        baroPts = 48;
+        regime = 'PRE-FRONTAL BAROMETRIC DROP (' + deltaHpa.toFixed(1) + ' hPa / 3h): Peak feeding trigger. Predatory species push shallow and feed aggressively ahead of incoming low-pressure front.';
+      } else if (deltaInHg < -0.03) {
+        baroPts = 42;
+        regime = 'MODERATE FALLING BAROMETER (' + deltaHpa.toFixed(1) + ' hPa / 3h): Strong active window. Target current seams, windward banks, and baitfish staging shelves.';
+      } else if (Math.abs(deltaInHg) <= 0.03) {
+        baroPts = 32;
+        regime = 'STABLE BAROMETER (' + deltaHpa.toFixed(1) + ' hPa / 3h): Predictable solunar-driven feeding cycles. Lean heavily on Major/Minor lunar transit windows and tidal exchange.';
+      } else if (deltaInHg > 0.08) {
+        baroPts = 14;
+        regime = 'RAPID POST-FRONTAL SPIKE (+' + deltaHpa.toFixed(1) + ' hPa / 3h): High-sky lockjaw conditions. Downsize fluorocarbon leaders, slow retrieve cadence, and probe tight to deep structure.';
+      } else {
+        baroPts = 22;
+        regime = 'GRADUAL RISING BAROMETER (+' + deltaHpa.toFixed(1) + ' hPa / 3h): Stabilizing trend. Focus on shaded cover and afternoon warming edges.';
+      }
+
+      var total = Math.min(99, Math.max(12, baroPts + moonPts + transitPts));
+      document.getElementById('bw-delta').textContent = (deltaInHg >= 0 ? '+' : '') + deltaInHg.toFixed(2) + ' inHg';
+      document.getElementById('bw-score').textContent = total + ' / 100';
+      document.getElementById('bw-regime').textContent = regime;
+    }
+
+    calcRf();
+    calcPrint();
+    calcBaro();
+  </script>
+</body>
+</html>
