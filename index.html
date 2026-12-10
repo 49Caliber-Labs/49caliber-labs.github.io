@@ -380,7 +380,7 @@
         <span class="text-[#64748B]">|</span>
         <span>Vallejo, CA 94590 (HUBZone)</span>
         <span class="hidden sm:inline text-[#64748B]">|</span>
-        <span class="hidden sm:inline text-[#38BDF8] font-semibold">6/6 Live on Google Play &bull; NVIDIA Inception Member</span>
+        <span class="hidden sm:inline text-[#38BDF8] font-semibold"><span data-fleet="pill">11 Live Apps (7 Commercial &bull; 4 Open-Source)</span> &bull; NVIDIA Inception Member</span>
       </div>
       <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-[#64748B]">
         <span class="text-slate-300">OrionGC &bull; CA Corp #6187889 &bull; CSLB #1004573</span>
@@ -425,7 +425,7 @@
       <div class="flex items-center gap-2.5">
         <a href="#play-store-fleet" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-[#38BDF8]/50 bg-[#0F172A] text-[#38BDF8] hover:border-[#00F0FF] hover:text-[#00F0FF] text-xs font-mono font-bold transition">
           <i data-lucide="smartphone" class="w-3.5 h-3.5"></i>
-          6/6 Google Play
+          <span data-fleet="nav">11 Live Apps</span>
         </a>
         <a href="#collaboration" class="btn-cyan-primary text-xs py-2 px-4">
           <i data-lucide="send" class="w-3.5 h-3.5"></i>
@@ -503,7 +503,7 @@
             </span>
             <span class="telemetry-badge">
               <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-[#00F0FF]"></i>
-              6/6 Live on Google Play | Developer #6535267808510616058
+              <span data-fleet="pill">11 Live Apps (7 Commercial &bull; 4 Open-Source)</span> | Developer #6535267808510616058
             </span>
             <span class="telemetry-badge">
               <i data-lucide="cpu" class="w-3.5 h-3.5 text-emerald-400"></i>
@@ -2045,7 +2045,7 @@
 
         <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-mono text-slate-300">
           <a href="#prong-software" class="hover:text-[#00F0FF]">Apps &amp; Software</a>
-          <a href="#play-store-fleet" class="hover:text-[#00F0FF]">6/6 Google Play</a>
+          <a href="#play-store-fleet" class="hover:text-[#00F0FF]"><span data-fleet="nav">11 Live Apps</span></a>
           <a href="./authors-suite/" class="text-amber-300 font-semibold hover:text-amber-200">Authors Suite ($25)</a>
           <a href="./interrogator/" class="hover:text-[#00F0FF]">Interrogator</a>
           <a href="./provocateur/" class="hover:text-[#00F0FF] whitespace-pre">The Provocateur  Fiction</a>
@@ -3174,5 +3174,6 @@ PRONG 03 — ORIONGC PHYSICAL SITE EXECUTION & FIELD INFRASTRUCTURE
 
     window.addEventListener('resize', resizeSimCanvas);
   </script>
+  <script src="./assets/js/fleet-live.js" data-manifest="./assets/data/fleet-manifest.json" defer></script>
 </body>
 </html>
