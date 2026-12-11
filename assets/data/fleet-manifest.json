@@ -1,0 +1,98 @@
+{
+  "updatedAt": "2026-12-10T23:47:27.714Z",
+  "counts": {
+    "commercial": 7,
+    "openSource": 4,
+    "total": 11
+  },
+  "apps": [
+    {
+      "id": "bitewindow-vector7",
+      "name": "BiteWindow Vector7",
+      "type": "commercial",
+      "platform": "Android & Web PWA",
+      "price": "$10 One-Time",
+      "url": "https://49caliber.com/bitewindow/"
+    },
+    {
+      "id": "nfl-pool-standard",
+      "name": "Branham Hills NFL Pool (Standard)",
+      "type": "commercial",
+      "platform": "Android & Web",
+      "price": "$10 One-Time",
+      "url": "https://49caliber.com/nfl-pool/"
+    },
+    {
+      "id": "nfl-pool-league",
+      "name": "NFL Pool League (50)",
+      "type": "commercial",
+      "platform": "Android & Web",
+      "price": "$20 One-Time",
+      "url": "https://49caliber.com/nfl-pool/"
+    },
+    {
+      "id": "the-interrogator",
+      "name": "The Interrogator: Biographies",
+      "type": "commercial",
+      "platform": "Windows .exe & macOS .app",
+      "price": "$10 One-Time ($25 Suite)",
+      "url": "https://49caliber.com/interrogator/"
+    },
+    {
+      "id": "the-provocateur",
+      "name": "The Provocateur: Fiction",
+      "type": "commercial",
+      "platform": "Windows .exe & macOS .app",
+      "price": "$10 One-Time ($25 Suite)",
+      "url": "https://49caliber.com/provocateur/"
+    },
+    {
+      "id": "the-engineer",
+      "name": "The Engineer: Technical",
+      "type": "commercial",
+      "platform": "Windows .exe & macOS .app",
+      "price": "$10 One-Time ($25 Suite)",
+      "url": "https://49caliber.com/engineer/"
+    },
+    {
+      "id": "the-director",
+      "name": "The Director: Screenplays",
+      "type": "commercial",
+      "platform": "Windows .exe & macOS .app",
+      "price": "$10 One-Time ($25 Suite)",
+      "url": "https://49caliber.com/director/"
+    },
+    {
+      "id": "meshmule-core",
+      "name": "MeshMule-Core: 915MHz DTN",
+      "type": "open_source",
+      "platform": "Android & TypeScript (MIT)",
+      "price": "Free Open-Source",
+      "url": "https://github.com/49Caliber-Labs/MeshMule-core"
+    },
+    {
+      "id": "ace10-architect-council",
+      "name": "ACE-10 Architect Council",
+      "type": "open_source",
+      "platform": "Android & Spec (MIT)",
+      "price": "Free Open-Source",
+      "url": "https://49caliber.com/ace10/"
+    },
+    {
+      "id": "umpire-pool",
+      "name": "Umpire Pool Gear Edition",
+      "type": "open_source",
+      "platform": "Android & Web (MIT)",
+      "price": "Free Open-Source",
+      "url": "https://49caliber.com/umpire-pool/"
+    },
+    {
+      "id": "spectrumwave-or-companion",
+      "name": "SpectrumWave SDR / Field Companion",
+      "type": "open_source",
+      "platform": "Open-Source RF & Companion",
+      "price": "Free",
+      "url": "https://49caliber.com/companion/"
+    }
+  ]
+}

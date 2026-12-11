@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>@joelthreetjr — iPhone Story Highlights Pickup</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 16px 60px;
+      background: #020617;
+      color: #F8FAFC;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .wrap { max-width: 520px; margin: 0 auto; }
+    .top {
+      background: #0F172A;
+      border: 1px solid #1E293B;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+    .kicker {
+      color: #00F0FF;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 6px 0 8px; font-size: 21px; line-height: 1.25; }
+    .steps {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #CBD5E1;
+    }
+    .card {
+      background: #0B1120;
+      border: 1px solid #1E293B;
+      border-radius: 18px;
+      padding: 14px;
+      margin-bottom: 18px;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .badge {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      color: #FBBF24;
+    }
+    .label-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #020617;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+    .copy-btn {
+      background: #00F0FF;
+      color: #020617;
+      border: none;
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    img.story-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      border: 1px solid #1E293B;
+      -webkit-touch-callout: default;
+    }
+    .hint {
+      text-align: center;
+      font-size: 12px;
+      color: #94A3B8;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div class="kicker">@joelthreetjr • iPhone 16 Pickup</div>
+      <h1>5 Story Highlights (Already in Upload Order)</h1>
+      <ol class="steps">
+        <li><strong>Press &amp; hold</strong> each image below &rarr; tap <strong>Save to Photos</strong>.</li>
+        <li>In Instagram app: tap <strong>+</strong> &rarr; switch bottom bar to <strong>Story</strong> &rarr; post <strong>#1</strong> first down to <strong>#5</strong> last.</li>
+        <li>Tap your profile ring to view each Story &rarr; tap <strong>Highlight (♥)</strong> at bottom &rarr; <strong>+ New</strong> &rarr; name it.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <span class="badge">UPLOAD #1 (Lands Far-Right)</span>
+        <span class="label-box">Label: <span id="lbl-1">Orion GC</span> <button class="copy-btn" onclick="copyLbl('lbl-1', this)">Copy</button></span>
+      </div>
+      <img class="story-img" src="/joel/highlights-media/highlight_05_orion_gc_1080x1920.png" alt="Orion GC Story Highlight">
+      <div class="hint">Press &amp; hold image &rarr; Save to Photos</div>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <span class="badge">UPLOAD #2</span>
+        <span class="label-box">Label: <span id="lbl-2">915MHz RF</span> <button class="copy-btn" onclick="copyLbl('lbl-2', this)">Copy</button></span>
+      </div>
+      <img class="story-img" src="/joel/highlights-media/highlight_04_915mhz_rf_1080x1920.png" alt="915MHz RF Story Highlight">
+      <div class="hint">Press &amp; hold image &rarr; Save to Photos</div>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <span class="badge">UPLOAD #3</span>
+        <span class="label-box">Label: <span id="lbl-3">Authors</span> <button class="copy-btn" onclick="copyLbl('lbl-3', this)">Copy</button></span>
+      </div>
+      <img class="story-img" src="/joel/highlights-media/highlight_03_authors_suite_1080x1920.png" alt="Authors Suite Story Highlight">
+      <div class="hint">Press &amp; hold image &rarr; Save to Photos</div>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <span class="badge">UPLOAD #4</span>
+        <span class="label-box">Label: <span id="lbl-4">11 Apps</span> <button class="copy-btn" onclick="copyLbl('lbl-4', this)">Copy</button></span>
+      </div>
+      <img class="story-img" src="/joel/highlights-media/highlight_02_live_apps_1080x1920.png" alt="11 Live Apps Story Highlight">
+      <div class="hint">Press &amp; hold image &rarr; Save to Photos</div>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <span class="badge">UPLOAD #5 (Lands Far-Left #1)</span>
+        <span class="label-box">Label: <span id="lbl-5">The Book</span> <button class="copy-btn" onclick="copyLbl('lbl-5', this)">Copy</button></span>
+      </div>
+      <img class="story-img" src="/joel/highlights-media/highlight_01_the_book_1080x1920.png" alt="Startup to Stardom Story Highlight">
+      <div class="hint">Press &amp; hold image &rarr; Save to Photos</div>
+    </div>
+  </div>
+
+  <script>
+    function copyLbl(id, btn) {
+      const txt = document.getElementById(id).textContent;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt);
+        const old = btn.textContent;
+        btn.textContent = 'Copied';
+        setTimeout(() => { btn.textContent = old; }, 1200);
+      }
+    }
+  </script>
+</body>
+</html>
