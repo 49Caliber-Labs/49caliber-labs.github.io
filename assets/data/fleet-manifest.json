@@ -2,8 +2,8 @@
   "updatedAt": "2026-12-12T18:35:00.000Z",
   "counts": {
     "commercial": 7,
-    "openSource": 5,
-    "total": 12
+    "openSource": 4,
+    "total": 11
   },
   "apps": [
     {
@@ -93,11 +93,13 @@
       "platform": "Open-Source RF & Companion",
       "price": "Free",
       "url": "https://49caliber.com/companion/"
-    },
+    }
+  ],
+  "projects": [
     {
       "id": "azurereupper",
       "name": "AzureReUpper: 60-Day FinOps Agent",
-      "type": "open_source",
+      "type": "open_source_tool",
       "platform": "Node.js 20, Bicep & Azure AI (MIT)",
       "price": "Free Open-Source",
       "url": "https://github.com/49Caliber-Labs/AzureReUpper"
