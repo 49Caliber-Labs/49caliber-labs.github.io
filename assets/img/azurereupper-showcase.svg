@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)" opacity="0.65"/>
+
+  <!-- Top Telemetry Header -->
+  <rect x="28" y="24" width="744" height="54" rx="10" fill="#020617" stroke="#00F0FF" stroke-opacity="0.45"/>
+  <circle cx="52" cy="51" r="6" fill="#00F0FF"/>
+  <text x="68" y="47" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700">AZUREREUPPER v1.0.0 // 60-DAY AUTONOMOUS FINOPS CONTROL PLANE</text>
+  <text x="68" y="65" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="11">7 ISOLATED RESOURCE GROUPS • DUAL-GATE $1.00/DAY CIRCUIT BREAKER • 00:05 UTC DAWN RE-ARM</text>
+  <rect x="640" y="36" width="116" height="28" rx="6" fill="#064E3B" stroke="#10B981"/>
+  <text x="698" y="54" text-anchor="middle" fill="#34D399" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700">CAP &lt; $450</text>
+
+  <!-- KPI Strip -->
+  <g font-family="'JetBrains Mono', monospace">
+    <rect x="28" y="94" width="174" height="72" rx="8" fill="#020617" stroke="#1E293B"/>
+    <text x="42" y="116" fill="#64748B" font-size="10">CAMPAIGN WINDOW</text>
+    <text x="42" y="146" fill="#00F0FF" font-size="22" font-weight="700">60 DAYS</text>
+
+    <rect x="218" y="94" width="174" height="72" rx="8" fill="#020617" stroke="#1E293B"/>
+    <text x="232" y="116" fill="#64748B" font-size="10">WORKFLOW HARD STOP</text>
+    <text x="232" y="146" fill="#38BDF8" font-size="22" font-weight="700">$1.00 / DAY</text>
+
+    <rect x="408" y="94" width="174" height="72" rx="8" fill="#020617" stroke="#1E293B"/>
+    <text x="422" y="116" fill="#64748B" font-size="10">REAL-TIME SOFT GATE</text>
+    <text x="422" y="146" fill="#F59E0B" font-size="22" font-weight="700">$0.85 / DAY</text>
+
+    <rect x="598" y="94" width="174" height="72" rx="8" fill="#020617" stroke="#1E293B"/>
+    <text x="612" y="116" fill="#64748B" font-size="10">ISOLATED WORKER RGS</text>
+    <text x="612" y="146" fill="#10B981" font-size="22" font-weight="700">7 ACTIVE</text>
+  </g>
+
+  <!-- 7 Workflow Ledger Rows -->
+  <rect x="28" y="182" width="744" height="292" rx="10" fill="#020617" stroke="#1E293B"/>
+  <g font-family="'JetBrains Mono', monospace" font-size="11">
+    <text x="46" y="208" fill="#64748B" font-weight="700">WORKFLOW</text>
+    <text x="290" y="208" fill="#64748B" font-weight="700">AZURE SERVICE METER</text>
+    <text x="530" y="208" fill="#64748B" font-weight="700">DAILY METER</text>
+    <text x="665" y="208" fill="#64748B" font-weight="700">STATE</text>
+    <line x1="40" y1="218" x2="758" y2="218" stroke="#1E293B"/>
+
+    <!-- Row 1 -->
+    <text x="46" y="242" fill="#F8FAFC">WF01 Blob Tier Organizer</text>
+    <text x="290" y="242" fill="#94A3B8">Microsoft.Storage (Cool/Archive)</text>
+    <rect x="530" y="233" width="104" height="8" rx="4" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="530" y="233" width="24" height="8" rx="4" fill="#00F0FF"/>
+    <text x="665" y="242" fill="#34D399">ACTIVE</text>
+
+    <!-- Row 2 -->
+    <text x="46" y="276" fill="#F8FAFC">WF02 AI Document Tagger</text>
+    <text x="290" y="276" fill="#94A3B8">AI Foundry (gpt-4o-mini)</text>
+    <rect x="530" y="267" width="104" height="8" rx="4" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="530" y="267" width="104" height="8" rx="4" fill="#F59E0B"/>
+    <text x="665" y="276" fill="#FBBF24">CAP TRIPPED</text>
+
+    <!-- Row 3 -->
+    <text x="46" y="310" fill="#F8FAFC">WF03 Content Dedup Auditor</text>
+    <text x="290" y="310" fill="#94A3B8">Storage SHA-256 + Tables</text>
+    <rect x="530" y="301" width="104" height="8" rx="4" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="530" y="301" width="32" height="8" rx="4" fill="#00F0FF"/>
+    <text x="665" y="310" fill="#34D399">ACTIVE</text>
+
+    <!-- Row 4 -->
+    <text x="46" y="344" fill="#F8FAFC">WF04 Orphan Resource Janitor</text>
+    <text x="290" y="344" fill="#94A3B8">Microsoft.ResourceGraph</text>
+    <rect x="530" y="335" width="104" height="8" rx="4" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="530" y="335" width="18" height="8" rx="4" fill="#38BDF8"/>
+    <text x="665" y="344" fill="#34D399">ACTIVE</text>
+
+    <!-- Row 5 -->
+    <text x="46" y="378" fill="#F8FAFC">WF05 Log Telemetry Archiver</text>
+    <text x="290" y="378" fill="#94A3B8">Monitor NDJSON.GZ Archive</text>
+    <rect x="530" y="369" width="104" height="8" rx="4" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="530" y="369" width="28" height="8" rx="4" fill="#00F0FF"/>
+    <text x="665" y="378" fill="#34D399">ACTIVE</text>
+
+    <!-- Row 6 -->
+    <text x="46" y="412" fill="#F8FAFC">WF06 AI Anomaly Advisor</text>
+    <text x="290" y="412" fill="#94A3B8">Microsoft.Advisor + AI Foundry</text>
+    <rect x="530" y="403" width="104" height="8" rx="4" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="530" y="403" width="44" height="8" rx="4" fill="#38BDF8"/>
+    <text x="665" y="412" fill="#34D399">ACTIVE</text>
+
+    <!-- Row 7 -->
+    <text x="46" y="446" fill="#F8FAFC">WF07 Security Posture Auditor</text>
+    <text x="290" y="446" fill="#94A3B8">Defender / TLS / RBAC Audit</text>
+    <rect x="530" y="437" width="104" height="8" rx="4" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="530" y="437" width="20" height="8" rx="4" fill="#00F0FF"/>
+    <text x="665" y="446" fill="#34D399">ACTIVE</text>
+  </g>
+</svg>
