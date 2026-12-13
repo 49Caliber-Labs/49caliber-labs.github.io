@@ -1,107 +1,83 @@
 {
-  "updatedAt": "2026-12-12T18:35:00.000Z",
-  "counts": {
-    "commercial": 7,
-    "openSource": 4,
-    "total": 11
-  },
-  "apps": [
+  "updatedAt": "2026-12-13T01:40:00.000Z",
+  "commercial": [
     {
       "id": "bitewindow-vector7",
       "name": "BiteWindow Vector7",
-      "type": "commercial",
+      "category": "commercial",
       "platform": "Android & Web PWA",
-      "price": "$10 One-Time",
       "url": "https://49caliber.com/bitewindow/"
     },
     {
       "id": "nfl-pool-standard",
       "name": "Branham Hills NFL Pool (Standard)",
-      "type": "commercial",
+      "category": "commercial",
       "platform": "Android & Web",
-      "price": "$10 One-Time",
       "url": "https://49caliber.com/nfl-pool/"
     },
     {
       "id": "nfl-pool-league",
-      "name": "NFL Pool League (50)",
-      "type": "commercial",
+      "name": "NFL Pool League",
+      "category": "commercial",
       "platform": "Android & Web",
-      "price": "$20 One-Time",
       "url": "https://49caliber.com/nfl-pool/"
     },
     {
       "id": "the-interrogator",
       "name": "The Interrogator: Biographies",
-      "type": "commercial",
+      "category": "commercial",
       "platform": "Windows .exe & macOS .app",
-      "price": "$10 One-Time ($25 Suite)",
       "url": "https://49caliber.com/interrogator/"
     },
     {
       "id": "the-provocateur",
       "name": "The Provocateur: Fiction",
-      "type": "commercial",
+      "category": "commercial",
       "platform": "Windows .exe & macOS .app",
-      "price": "$10 One-Time ($25 Suite)",
       "url": "https://49caliber.com/provocateur/"
     },
     {
       "id": "the-engineer",
       "name": "The Engineer: Technical",
-      "type": "commercial",
+      "category": "commercial",
       "platform": "Windows .exe & macOS .app",
-      "price": "$10 One-Time ($25 Suite)",
       "url": "https://49caliber.com/engineer/"
     },
     {
       "id": "the-director",
       "name": "The Director: Screenplays",
-      "type": "commercial",
+      "category": "commercial",
       "platform": "Windows .exe & macOS .app",
-      "price": "$10 One-Time ($25 Suite)",
       "url": "https://49caliber.com/director/"
-    },
+    }
+  ],
+  "openSource": [
     {
       "id": "meshmule-core",
       "name": "MeshMule-Core: 915MHz DTN",
-      "type": "open_source",
+      "category": "open_source",
       "platform": "Android & TypeScript (MIT)",
-      "price": "Free Open-Source",
       "url": "https://github.com/49Caliber-Labs/MeshMule-core"
     },
     {
       "id": "ace10-architect-council",
       "name": "ACE-10 Architect Council",
-      "type": "open_source",
+      "category": "open_source",
       "platform": "Android & Spec (MIT)",
-      "price": "Free Open-Source",
       "url": "https://49caliber.com/ace10/"
     },
     {
       "id": "umpire-pool",
       "name": "Umpire Pool Gear Edition",
-      "type": "open_source",
+      "category": "open_source",
       "platform": "Android & Web (MIT)",
-      "price": "Free Open-Source",
       "url": "https://49caliber.com/umpire-pool/"
     },
     {
-      "id": "spectrumwave-or-companion",
-      "name": "SpectrumWave SDR / Field Companion",
-      "type": "open_source",
-      "platform": "Open-Source RF & Companion",
-      "price": "Free",
-      "url": "https://49caliber.com/companion/"
-    }
-  ],
-  "projects": [
-    {
       "id": "azurereupper",
-      "name": "AzureReUpper: 60-Day FinOps Agent",
-      "type": "open_source_tool",
-      "platform": "Node.js 20, Bicep & Azure AI (MIT)",
-      "price": "Free Open-Source",
+      "name": "AzureReUpper: 60-Day FinOps Orchestrator",
+      "category": "open_source",
+      "platform": "Node.js 22, Bicep & Azure AI (MIT)",
       "url": "https://github.com/49Caliber-Labs/AzureReUpper"
     }
   ]

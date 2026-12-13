@@ -51,7 +51,7 @@
         </div>
       </a>
       <a href="./index.html#prong-software" class="text-xs font-mono font-semibold text-[#00F0FF] hover:underline">
-        &larr; Back to Software Fleet
+        &larr; Back to Software Catalog
       </a>
     </div>
   </header>
@@ -79,7 +79,7 @@
           <div class="w-5 h-5 rounded-full border-2 border-[#00F0FF] border-t-transparent animate-spin"></div>
           <span id="loading-message" class="text-sm font-medium">Confirming payment directly with Stripe...</span>
         </div>
-        <p class="text-xs text-[#64748B]">Generating your signed download link and lifetime web unlock token.</p>
+        <p class="text-xs text-[#64748B]">Generating your signed download link and verified web unlock token.</p>
       </div>
 
       <!-- Paid Fulfillment / Authenticated Orders State -->
@@ -229,7 +229,7 @@
         <!-- Direct Purchase & Google Play Fleet Bar -->
         <div class="rounded-2xl border border-[#1E293B] bg-[#0F172A] p-5 space-y-3">
           <div class="text-xs font-mono font-bold uppercase tracking-wider text-[#00F0FF]">
-            Direct Web/APK Checkout &amp; Live Google Play Store Fleet
+            Direct Web/APK Checkout (One-Time Purchase, No Recurring Subscriptions)
           </div>
           <p class="text-xs text-slate-300">
             Supports Cards, Apple Pay, US Bank Account (ACH), Link &amp; Cash App&mdash;or install directly from Google Play Production.
@@ -257,17 +257,17 @@
           <div class="pt-3 border-t border-[#1E293B] space-y-2">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="text-[11px] font-mono font-bold uppercase text-amber-300">
-                49Caliber Authors Suite ($25 Complete 4-App Bundle &bull; $10 Per Studio)
+                49Caliber Authors Suite ($25 Complete Bundle &bull; $10 Per Studio)
               </div>
               <a href="./companion/" class="text-[11px] font-mono font-bold text-[#00F0FF] hover:underline">
-                Free Mobile Field Companion ($0) &rarr;
+                Mobile Field Companion &rarr;
               </a>
             </div>
             <a
               href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=authors-suite"
               class="w-full inline-flex items-center justify-center rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-extrabold py-3 px-4 text-center transition"
             >
-              Buy Complete 4-Studio Authors Suite &mdash; $25 Flat (Save $15) &rarr;
+              Buy Complete Authors Suite &mdash; $25 &rarr;
             </a>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
               <a
@@ -434,7 +434,7 @@
           : 'Payment Verified:';
         paidBannerSubtitle.textContent = orders.length > 1
           ? 'All your signed Android APKs and unlocked Web App links are ready below.'
-          : 'Your lifetime ' + (orders[0].productName || '49Caliber Labs') + ' release is ready below.';
+          : 'Your verified ' + (orders[0].productName || '49Caliber Labs') + ' release is ready below.';
 
         ordersListEl.innerHTML = orders
           .map(function (order) {
@@ -563,7 +563,7 @@
                   currency: currCode,
                   items: [{
                     item_id: data.sku || data.product || '49caliber-software',
-                    item_name: data.productName || '49Caliber Labs Lifetime License',
+                    item_name: data.productName || '49Caliber Labs Software License',
                     price: valNum,
                     quantity: 1,
                   }],
