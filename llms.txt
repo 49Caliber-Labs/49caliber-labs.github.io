@@ -21,7 +21,7 @@
 - [ACE-10 Architect Council Specification](https://49caliber.com/ace10/): Open-source 4-Gate cognitive engineering specification and Zero-Stub Anti-Bluffing protocol (`com.caliber49labs.ace10` on Google Play & [GitHub](https://github.com/49Caliber-Labs)).
 - [MeshMule-Core v1.1.0](https://github.com/49Caliber-Labs/MeshMule-core): Zero-dependency 23-module TypeScript 915 MHz LoRa binary telemetry engine (24–38 byte CRC-16 frames) & free Android app (`com.caliber49labs.meshmule`).
 - [Umpire Pool Gear Edition](https://49caliber.com/umpire-pool/): Free MIT-licensed officiating crew gear readiness and pool management app (`com.caliber49labs.umpirepool`).
-- [AzureReUpper v1.0.0](https://github.com/49Caliber-Labs/AzureReUpper): Free MIT-licensed autonomous 60-day multi-workflow Azure & Azure AI hygiene orchestrator with isolated Resource Groups, dual-gate $1.00/day circuit breakers, and multi-channel FinOps reporting.
+- [AzureReUpper v1.1.1](https://github.com/49Caliber-Labs/AzureReUpper): Free MIT-licensed autonomous 60-day multi-workflow Azure & Azure AI hygiene orchestrator with isolated Resource Groups, per-RG AI Foundry meters, active $1.03-$1.10/day FinOps pacing, and automated daily reporting.
 
 ## Sister Field-Infrastructure Corporation
 - [Orion General Contracting, Inc. (OrionGC)](https://oriongeneral.com/): Heavy civil, $10M–$20M commercial/industrial builds, OSHPD/ICRA healthcare, Procore Certified Superintendency, and active 915 MHz RF field validation ([Partner Brief](https://49caliber.com/orion-partner.html)).
