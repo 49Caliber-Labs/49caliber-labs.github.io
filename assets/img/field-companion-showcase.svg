@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b16"/>
+      <stop offset="55%" stop-color="#0b1528"/>
+      <stop offset="100%" stop-color="#07101f"/>
+    </linearGradient>
+    <linearGradient id="phoneShell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#17243b"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="cyanBtn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="emeraldBtn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+
+  <!-- Subtle Blueprint Grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="160" x2="1600" y2="160"/>
+    <line x1="0" y1="360" x2="1600" y2="360"/>
+    <line x1="0" y1="560" x2="1600" y2="560"/>
+    <line x1="0" y1="760" x2="1600" y2="760"/>
+    <line x1="260" y1="0" x2="260" y2="1000"/>
+    <line x1="580" y1="0" x2="580" y2="1000"/>
+    <line x1="1020" y1="0" x2="1020" y2="1000"/>
+    <line x1="1340" y1="0" x2="1340" y2="1000"/>
+  </g>
+
+  <!-- Top Header Strip -->
+  <rect x="64" y="48" width="1472" height="92" rx="18" fill="#0d172a" stroke="#1e3a5f" stroke-width="2"/>
+  <rect x="92" y="72" width="44" height="44" rx="11" fill="#061224" stroke="#22d3ee" stroke-width="2"/>
+  <circle cx="114" cy="94" r="13" fill="none" stroke="#22d3ee" stroke-width="2.2"/>
+  <line x1="114" y1="76" x2="114" y2="112" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="96" y1="94" x2="132" y2="94" stroke="#f59e0b" stroke-width="2"/>
+
+  <text x="154" y="90" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="25" font-weight="800">49CALIBER FIELD COMPANION — AUTHORS MOBILE APP</text>
+  <text x="154" y="116" fill="#7dd3fc" font-family="Consolas, monospace" font-size="15" font-weight="600">ANDROID APK + GOOGLE PLAY + iOS / WEB PWA  •  LOCAL ON-DEVICE VAULT  •  PAIRS WITH ALL 4 DESKTOP STUDIOS</text>
+
+  <rect x="1286" y="71" width="222" height="46" rx="23" fill="#06281e" stroke="#10b981" stroke-width="2"/>
+  <text x="1397" y="100" text-anchor="middle" fill="#34d399" font-family="Consolas, monospace" font-size="16" font-weight="800">FREE COMPANION</text>
+
+  <!-- Left Column: Mode 1 & Mode 2 Cards -->
+  <g transform="translate(64, 182)">
+    <rect width="420" height="356" rx="22" fill="#0e182c" stroke="#f59e0b" stroke-width="2" stroke-opacity="0.6"/>
+    <rect x="24" y="24" width="210" height="32" rx="8" fill="#2b1f09" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="129" y="45" text-anchor="middle" fill="#fcd34d" font-family="Consolas, monospace" font-size="13" font-weight="700">1. BIOGRAPHY MODE</text>
+    <text x="24" y="88" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="23" font-weight="800">2-Person Voice Interviews</text>
+    <text x="24" y="116" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">Syncs straight into The Interrogator</text>
+
+    <rect x="24" y="138" width="372" height="84" rx="12" fill="#080f1d" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="42" y="166" fill="#fcd34d" font-family="Consolas, monospace" font-size="13" font-weight="700">[HOST 00:04:12]</text>
+    <text x="42" y="190" fill="#e2e8f0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">"Walk me through that first morning on Alcatraz..."</text>
+    <text x="42" y="210" fill="#38bdf8" font-family="Consolas, monospace" font-size="13" font-weight="700">[SUBJECT] • Fact Date &amp; Witness Tagged</text>
+
+    <rect x="24" y="238" width="372" height="92" rx="12" fill="#080f1d" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="42" y="266" fill="#34d399" font-family="Consolas, monospace" font-size="13" font-weight="700">✓ Witness Pseudonym Shield Ready</text>
+    <text x="42" y="292" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">✓ Chronology Dates &amp; Locations Extracted</text>
+    <text x="42" y="316" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">✓ Offline Audio + Transcript Vault</text>
+  </g>
+
+  <g transform="translate(64, 566)">
+    <rect width="420" height="366" rx="22" fill="#0e182c" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.6"/>
+    <rect x="24" y="24" width="196" height="32" rx="8" fill="#082438" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="122" y="45" text-anchor="middle" fill="#7dd3fc" font-family="Consolas, monospace" font-size="13" font-weight="700">2. FICTION &amp; SCI-FI</text>
+    <text x="24" y="88" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="23" font-weight="800">Scene Sparks &amp; Clue Ledger</text>
+    <text x="24" y="116" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">Syncs straight into The Provocateur</text>
+
+    <rect x="24" y="138" width="372" height="96" rx="12" fill="#080f1d" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="42" y="166" fill="#7dd3fc" font-family="Consolas, monospace" font-size="13" font-weight="700">CHEKHOV CLUE #07 • PLANTED CH. 3</text>
+    <text x="42" y="192" fill="#e2e8f0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">Brass transit key left in harbor locker;</text>
+    <text x="42" y="214" fill="#e2e8f0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">POV locked to Elena (3rd Limited Past).</text>
+
+    <rect x="24" y="250" width="372" height="90" rx="12" fill="#080f1d" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="42" y="278" fill="#34d399" font-family="Consolas, monospace" font-size="13" font-weight="700">✓ Late-Night Voice Scene Dictation</text>
+    <text x="42" y="304" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">✓ Theorist Sci-Fi World Axiom Notes</text>
+    <text x="42" y="328" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">✓ Character Cadence &amp; Lore Cards</text>
+  </g>
+
+  <!-- Center Mobile Handset Mockup -->
+  <g transform="translate(540, 174)">
+    <rect width="520" height="764" rx="46" fill="url(#phoneShell)" stroke="#38bdf8" stroke-width="3"/>
+    <rect x="18" y="18" width="484" height="728" rx="34" fill="#060b14"/>
+    <rect x="190" y="34" width="140" height="22" rx="11" fill="#0f172a"/>
+
+    <!-- Mobile App Screen Header -->
+    <text x="46" y="96" fill="#22d3ee" font-family="Consolas, monospace" font-size="14" font-weight="700">FIELD VAULT • OFFLINE READY</text>
+    <text x="46" y="128" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="800">Active Capture Session</text>
+
+    <!-- 4 Mode Selector Pills -->
+    <rect x="42" y="150" width="104" height="36" rx="10" fill="#1e293b"/>
+    <text x="94" y="173" text-anchor="middle" fill="#fcd34d" font-family="Consolas, monospace" font-size="12" font-weight="700">BIO</text>
+
+    <rect x="156" y="150" width="104" height="36" rx="10" fill="#1e293b"/>
+    <text x="208" y="173" text-anchor="middle" fill="#7dd3fc" font-family="Consolas, monospace" font-size="12" font-weight="700">FICTION</text>
+
+    <rect x="270" y="150" width="104" height="36" rx="10" fill="#063426" stroke="#10b981" stroke-width="2"/>
+    <text x="322" y="173" text-anchor="middle" fill="#34d399" font-family="Consolas, monospace" font-size="12" font-weight="800">TECH PIN</text>
+
+    <rect x="384" y="150" width="94" height="36" rx="10" fill="#1e293b"/>
+    <text x="431" y="173" text-anchor="middle" fill="#f59e0b" font-family="Consolas, monospace" font-size="12" font-weight="700">SCRIPT</text>
+
+    <!-- Interactive Photo Callout Canvas inside Phone -->
+    <rect x="42" y="206" width="436" height="250" rx="18" fill="#0d182b" stroke="#334155" stroke-width="2"/>
+    <!-- Stylized mechanical assembly diagram -->
+    <rect x="92" y="250" width="336" height="160" rx="14" fill="#11223d" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/>
+    <circle cx="176" cy="316" r="34" fill="#081224" stroke="#22d3ee" stroke-width="2.5"/>
+    <rect x="248" y="282" width="136" height="68" rx="10" fill="#081224" stroke="#94a3b8" stroke-width="2"/>
+
+    <!-- Numbered Callout Pins (1)(2)(3) -->
+    <circle cx="176" cy="282" r="18" fill="#f59e0b" stroke="#ffffff" stroke-width="2.5"/>
+    <text x="176" y="288" text-anchor="middle" fill="#060b14" font-family="Consolas, monospace" font-size="15" font-weight="900">1</text>
+
+    <circle cx="316" cy="282" r="18" fill="#22d3ee" stroke="#ffffff" stroke-width="2.5"/>
+    <text x="316" y="288" text-anchor="middle" fill="#060b14" font-family="Consolas, monospace" font-size="15" font-weight="900">2</text>
+
+    <circle cx="364" cy="364" r="18" fill="#10b981" stroke="#ffffff" stroke-width="2.5"/>
+    <text x="364" y="370" text-anchor="middle" fill="#060b14" font-family="Consolas, monospace" font-size="15" font-weight="900">3</text>
+
+    <text x="62" y="438" fill="#94a3b8" font-family="Consolas, monospace" font-size="12">Tap photo to bind (1)(2)(3) pins to step &amp; BOM list</text>
+
+    <!-- Live Voice Waveform Bar -->
+    <rect x="42" y="476" width="436" height="92" rx="16" fill="#0d1729" stroke="#1e3a5f" stroke-width="1.8"/>
+    <circle cx="82" cy="522" r="18" fill="#ef4444"/>
+    <circle cx="82" cy="522" r="7" fill="#ffffff"/>
+    <g fill="#22d3ee">
+      <rect x="122" y="508" width="6" height="28" rx="3"/>
+      <rect x="136" y="496" width="6" height="52" rx="3"/>
+      <rect x="150" y="504" width="6" height="36" rx="3"/>
+      <rect x="164" y="490" width="6" height="64" rx="3"/>
+      <rect x="178" y="502" width="6" height="40" rx="3"/>
+      <rect x="192" y="510" width="6" height="24" rx="3"/>
+      <rect x="206" y="494" width="6" height="56" rx="3"/>
+      <rect x="220" y="506" width="6" height="32" rx="3"/>
+    </g>
+    <text x="248" y="517" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" font-weight="700">Live Voice Dictation</text>
+    <text x="248" y="539" fill="#7dd3fc" font-family="Consolas, monospace" font-size="13">02:48 • Auto-Tagged Note</text>
+
+    <!-- Export Dispatch Button -->
+    <rect x="42" y="590" width="436" height="62" rx="16" fill="url(#cyanBtn)"/>
+    <text x="260" y="628" text-anchor="middle" fill="#06101e" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="900">Export .JSON Dispatch to Desktop Vault →</text>
+
+    <rect x="42" y="668" width="436" height="50" rx="12" fill="#0c1526" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="260" y="699" text-anchor="middle" fill="#34d399" font-family="Consolas, monospace" font-size="13" font-weight="700">ZERO LOGIN • ZERO ADS • WORKS 100% IN AIRPLANE MODE</text>
+  </g>
+
+  <!-- Right Column: Mode 3 & Mode 4 Cards -->
+  <g transform="translate(1116, 182)">
+    <rect width="420" height="356" rx="22" fill="#0e182c" stroke="#10b981" stroke-width="2" stroke-opacity="0.6"/>
+    <rect x="24" y="24" width="224" height="32" rx="8" fill="#06291f" stroke="#10b981" stroke-width="1.5"/>
+    <text x="136" y="45" text-anchor="middle" fill="#34d399" font-family="Consolas, monospace" font-size="13" font-weight="700">3. TECH &amp; COOKBOOK</text>
+    <text x="24" y="88" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="23" font-weight="800">(1)(2)(3) Photo Callout Pins</text>
+    <text x="24" y="116" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">Syncs straight into The Engineer</text>
+
+    <rect x="24" y="138" width="372" height="84" rx="12" fill="#080f1d" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="42" y="166" fill="#34d399" font-family="Consolas, monospace" font-size="13" font-weight="700">PIN #1 → Torque Flange (45 ft-lbs)</text>
+    <text x="42" y="190" fill="#e2e8f0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">ANSI Z535 WARNING logged before Step 4;</text>
+    <text x="42" y="210" fill="#7dd3fc" font-family="Consolas, monospace" font-size="13" font-weight="700">BOM &amp; Recipe Batch Quantities Verified</text>
+
+    <rect x="24" y="238" width="372" height="92" rx="12" fill="#080f1d" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="42" y="266" fill="#34d399" font-family="Consolas, monospace" font-size="13" font-weight="700">✓ Shop Bench &amp; Kitchen Counter Capture</text>
+    <text x="42" y="292" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">✓ Tools, Parts &amp; Mise-en-Place Lists</text>
+    <text x="42" y="316" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">✓ Safety Hazard &amp; Temp Check Tagging</text>
+  </g>
+
+  <g transform="translate(1116, 566)">
+    <rect width="420" height="366" rx="22" fill="#0e182c" stroke="#c084fc" stroke-width="2" stroke-opacity="0.6"/>
+    <rect x="24" y="24" width="224" height="32" rx="8" fill="#231236" stroke="#c084fc" stroke-width="1.5"/>
+    <text x="136" y="45" text-anchor="middle" fill="#e9d5ff" font-family="Consolas, monospace" font-size="13" font-weight="700">4. SCREENPLAY SCOUT</text>
+    <text x="24" y="88" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="23" font-weight="800">Location &amp; Dialogue Capture</text>
+    <text x="24" y="116" fill="#94a3b8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15">Syncs straight into The Director</text>
+
+    <rect x="24" y="138" width="372" height="96" rx="12" fill="#080f1d" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="42" y="166" fill="#fcd34d" font-family="Consolas, monospace" font-size="13" font-weight="700">EXT. MARE ISLAND DRYDOCK - DAWN</text>
+    <text x="42" y="192" fill="#e2e8f0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">Scout photo attached for 21:9 Freeze-Frame</text>
+    <text x="42" y="214" fill="#e2e8f0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">blocking &amp; overheard dialogue beat.</text>
+
+    <rect x="24" y="250" width="372" height="90" rx="12" fill="#080f1d" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="42" y="278" fill="#34d399" font-family="Consolas, monospace" font-size="13" font-weight="700">✓ INT./EXT. Slugline &amp; Beat Logger</text>
+    <text x="42" y="304" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">✓ Cast Portrait &amp; Set Reference Photos</text>
+    <text x="42" y="328" fill="#cbd5e1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14">✓ Fountain-Ready Scene Dispatch</text>
+  </g>
+</svg>
