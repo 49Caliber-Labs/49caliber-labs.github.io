@@ -48,9 +48,6 @@
   <meta name="twitter:description" content="Purpose built desktop and mobile apps and technical software solutions for work and play. Reliably built, affordably priced, with free lifetime support.">
   <meta name="twitter:image" content="https://49caliber.com/assets/img/og-49caliber-storefront.png">
 
-  <script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/11.0.2/firebase-auth-compat.js"></script>
-
   <link rel="icon" type="image/svg+xml" href="./49caliber_logo_vector.svg">
   <link rel="apple-touch-icon" href="./assets/49caliber_logo_crosshairs_v1.png">
 
@@ -861,6 +858,7 @@
       overflow: hidden;
       border: 1px solid var(--border);
       background: #050811;
+      aspect-ratio: 16 / 10;
       cursor: pointer;
     }
     .preview-frame img {
@@ -1868,7 +1866,7 @@
               <h3 style="font-size: 18px; margin: 0 0 8px;">Direct Contact</h3>
               <p class="card-desc">
                 <strong>Email:</strong> <a href="mailto:jthreet@49caliber.com" style="color: var(--sky); text-decoration: underline;">jthreet@49caliber.com</a><br>
-                <strong>Phone:</strong> (541) 848-7050
+                <strong>Phone:</strong> <a href="tel:+15418487050" style="color: var(--sky); text-decoration: underline;">(541) 848-7050</a>
               </p>
             </div>
             <div class="card-actions">
@@ -2059,21 +2057,47 @@
       ];
 
       let dlAuth = null;
-      if (window.firebase && typeof window.firebase.initializeApp === 'function') {
-        try {
-          if (!window.firebase.apps || window.firebase.apps.length === 0) {
-            window.firebase.initializeApp({
-              apiKey: 'AIzaSyB8uGQwb345pBoe291DDZgYm2aC93zqQIE',
-              authDomain: 'caliber-labs.firebaseapp.com',
-              projectId: 'caliber-labs',
-              storageBucket: 'caliber-labs.firebasestorage.app',
-              messagingSenderId: '318192608015',
-              appId: '1:318192608015:web:eddfb2a7a36a4b7e19147a'
-            });
-          }
-          dlAuth = window.firebase.auth();
-        } catch (_e) {}
+      let fbLoadPromise = null;
+
+      function loadScriptOnce(src) {
+        return new Promise(function(resolve, reject) {
+          const s = document.createElement('script');
+          s.src = src;
+          s.async = true;
+          s.onload = function() { resolve(); };
+          s.onerror = function() { reject(new Error('Failed to load ' + src)); };
+          document.head.appendChild(s);
+        });
       }
+
+      async function ensureFirebaseAuth() {
+        if (dlAuth) return dlAuth;
+        if (!fbLoadPromise) {
+          fbLoadPromise = (async function() {
+            if (!window.firebase || typeof window.firebase.initializeApp !== 'function') {
+              await loadScriptOnce('https://www.gstatic.com/firebasejs/11.0.2/firebase-app-compat.js');
+              await loadScriptOnce('https://www.gstatic.com/firebasejs/11.0.2/firebase-auth-compat.js');
+            }
+            if (!window.firebase.apps || window.firebase.apps.length === 0) {
+              window.firebase.initializeApp({
+                apiKey: 'AIzaSyB8uGQwb345pBoe291DDZgYm2aC93zqQIE',
+                authDomain: 'caliber-labs.firebaseapp.com',
+                projectId: 'caliber-labs',
+                storageBucket: 'caliber-labs.firebasestorage.app',
+                messagingSenderId: '318192608015',
+                appId: '1:318192608015:web:eddfb2a7a36a4b7e19147a'
+              });
+            }
+            dlAuth = window.firebase.auth();
+            return dlAuth;
+          })().catch(function() {
+            fbLoadPromise = null;
+            return null;
+          });
+        }
+        return fbLoadPromise;
+      }
+      window.__warmDownloadsAuth = ensureFirebaseAuth;
 
       function esc(val) {
         return String(val == null ? '' : val)
@@ -2138,14 +2162,15 @@
           setDlStatus('Enter the email address used on your receipt first.', true);
           return;
         }
-        if (!dlAuth) {
+        const auth = await ensureFirebaseAuth();
+        if (!auth) {
           window.location.href = './download.html';
           return;
         }
         setDlStatus('Sending 1-click download link to ' + esc(email) + '...', false);
         try {
           window.localStorage.setItem(EMAIL_STORAGE_KEY, email);
-          await dlAuth.sendSignInLinkToEmail(email, {
+          await auth.sendSignInLinkToEmail(email, {
             url: 'https://49caliber.com/download.html',
             handleCodeInApp: true
           });
@@ -2156,14 +2181,15 @@
       };
 
       window.signInGoogleForDownloads = async function() {
-        if (!dlAuth || !window.firebase.auth.GoogleAuthProvider) {
+        const auth = await ensureFirebaseAuth();
+        if (!auth || !window.firebase.auth.GoogleAuthProvider) {
           window.location.href = './download.html';
           return;
         }
         setDlStatus('Verifying your Google account purchases...', false);
         try {
           const provider = new window.firebase.auth.GoogleAuthProvider();
-          const result = await dlAuth.signInWithPopup(provider);
+          const result = await auth.signInWithPopup(provider);
           if (!result.user) return;
           const idToken = await result.user.getIdToken(true);
           const res = await fetch(DL_API_BASE + '/api/my-downloads', {
@@ -2247,6 +2273,9 @@
       if (!modal) return;
       modal.classList.add('open');
       document.body.style.overflow = 'hidden';
+      if (typeof window.__warmDownloadsAuth === 'function') {
+        void window.__warmDownloadsAuth();
+      }
       if (focusSection === 'free') {
         const freeEl = document.getElementById('dl-free-section');
         if (freeEl) setTimeout(function() { freeEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
