@@ -20,7 +20,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="NFL Pool" />
     <meta name="theme-color" content="#1b3a2b" />
-    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="manifest" href="/nfl-pool/manifest.webmanifest" />
     <title>NFL Office &amp; Playoff Pool Manager App (No Login for Players, No Subscription) — Branham Hills NFL Pool | 49Caliber Labs</title>
     <meta name="description" content="Run a 20-player ($10) or 50-player ($20) NFL regular-season and playoff pick'em pool with zero player logins, live leaderboard matrix, automated weekly dispatches, and a one-time commissioner license with no recurring subscriptions—invited players join free." />
     <link rel="canonical" href="https://49caliber.com/nfl-pool/" />
@@ -50,7 +50,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600;700;800&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
     <script src="https://accounts.google.com/gsi/client" async defer></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B5_fwpln.css">
+    <link rel="stylesheet" crossorigin href="/nfl-pool/assets/index-B5_fwpln.css">
   </head>
   <body>
     <div id="root"></div>
@@ -80,7 +80,7 @@
         </div>
 
         <div style="margin-bottom:1.25rem;">
-          <a href="../download.html" style="display:block;text-align:center;background:#091510;border:1px solid #2d5440;color:#fde68a;text-decoration:none;padding:0.8rem 1rem;border-radius:12px;font-weight:700;font-size:0.85rem;">
+          <a href="/download.html" style="display:block;text-align:center;background:#091510;border:1px solid #2d5440;color:#fde68a;text-decoration:none;padding:0.8rem 1rem;border-radius:12px;font-weight:700;font-size:0.85rem;">
             Already Purchased? Unlock Commissioner License via Email / Stripe Receipt &rarr;
           </a>
         </div>
@@ -98,7 +98,7 @@
         </form>
 
         <div style="margin-top:1rem;text-align:center;font-size:0.76rem;color:#94a3b8;">
-          <a href="../index.html#nfl-pool-card" style="color:#cbd5e1;text-decoration:underline;">&larr; Back to 49Caliber Labs Store</a>
+          <a href="/index.html#nfl-pool-card" style="color:#cbd5e1;text-decoration:underline;">&larr; Back to 49Caliber Labs Store</a>
         </div>
       </div>
     </div>
@@ -117,11 +117,11 @@
           var script = document.createElement('script');
           script.type = 'module';
           script.crossOrigin = 'anonymous';
-          script.src = './assets/index-D1d0Mcv1.js';
+          script.src = '/nfl-pool/assets/index-D1d0Mcv1.js';
           document.body.appendChild(script);
           if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
             window.addEventListener('load', function () {
-              navigator.serviceWorker.register('./sw.js').catch(function () {});
+              navigator.serviceWorker.register('/nfl-pool/sw.js').catch(function () {});
             });
           }
         }
