@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -24,13 +24,21 @@
       }
     };
   </script>
-  <title>Book, Cookbook &amp; Screenplay Publishing Software (Win/macOS) — 49Caliber Authors Suite</title>
-  <meta name="description" content="Local-first desktop book, cookbook, manual, and screenplay publishing software for Windows (.exe) and macOS (.app). $10 per studio or $25 for the complete Authors Suite — one-time purchase, no recurring subscriptions, print-ready KDP exports, paired with our Mobile Field Companion." />
+  <title>The 49Caliber Authors Suite — Desktop Publishing &amp; Screenplay Studios (Win/macOS)</title>
+  <meta name="description" content="Local-first desktop publishing software for Windows (.exe) and macOS (.app). Four purpose-built studios for screenplays, biographies, fiction, and technical manuals/cookbooks. $10 each or $25 complete suite — one-time purchase, zero subscriptions." />
   <link rel="canonical" href="https://49caliber.com/authors-suite/" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="49Caliber Labs" />
   <meta property="og:url" content="https://49caliber.com/authors-suite/" />
-  <meta property="og:title" content="Book, Cookbook &amp; Screenplay Publishing Software (Win/macOS) — 49Caliber Authors Suite" />
-  <meta property="og:description" content="Local-first desktop studios for Windows &amp; macOS: Screenplays, Technical Manuals &amp; Cookbooks, Biographies, and Fiction. $10 each or $25 suite — one-time purchase, no recurring subscriptions." />
+  <meta property="og:title" content="The 49Caliber Authors Suite — Four Instruments of Human Authorship" />
+  <meta property="og:description" content="Local-first desktop studios for Windows and macOS: Screenplays, Biographies &amp; Memoirs, Fiction &amp; Worldbuilding, and Technical Manuals &amp; Cookbooks. One-time license, zero subscriptions." />
+  <meta property="og:image" content="https://49caliber.com/assets/img/og-authors-suite.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The 49Caliber Authors Suite — Desktop Publishing &amp; Screenplay Studios" />
+  <meta name="twitter:description" content="Four local-first desktop studios for Windows (.exe) and macOS (.app). $10 per studio or $25 complete suite, one-time purchase." />
+  <meta name="twitter:image" content="https://49caliber.com/assets/img/og-authors-suite.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -42,6 +50,7 @@
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "Desktop Publishing & Authoring Software",
         "url": "https://49caliber.com/authors-suite/",
+        "image": "https://49caliber.com/assets/img/og-authors-suite.png",
         "description": "Local-first desktop publishing suite for Windows (.exe) and macOS (.app): The Director (Screenplays), The Engineer (Technical Manuals & Cookbooks), The Interrogator (Biographies & Memoirs), and The Provocateur (Fiction & Worldbuilding).",
         "publisher": { "@type": "Organization", "name": "49Caliber Labs, Inc.", "url": "https://49caliber.com/" },
         "offers": {
@@ -77,338 +86,539 @@
   }
   </script>
   <link rel="icon" type="image/svg+xml" href="../49caliber_logo_vector.svg" />
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
-  <style>
-    body {
-      font-family: 'Inter', sans-serif;
-      background-color: #07090e;
-      color: #f4f6fb;
-      background-image:
-        radial-gradient(ellipse at 50% 0%, rgba(245, 184, 65, 0.13) 0%, transparent 55%),
-        radial-gradient(ellipse at 85% 30%, rgba(56, 189, 248, 0.08) 0%, transparent 50%);
-    }
-    .font-editorial { font-family: 'Playfair Display', Georgia, serif; }
-    .font-mono-code { font-family: 'JetBrains Mono', monospace; }
-    .gold-hairline {
-      border-color: rgba(245, 184, 65, 0.32);
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/editorial-suite.css" />
 </head>
-<body class="min-h-screen antialiased selection:bg-amber-400 selection:text-slate-950">
+<body class="bg-parchment text-ink font-sans min-h-screen">
 
-  <!-- Top Platform & Licensing Ribbon -->
-  <div class="border-b border-amber-400/25 bg-amber-500/10 px-4 py-2 text-center">
-    <p class="font-mono-code text-[11px] sm:text-xs font-semibold tracking-wider text-amber-200">
-      WINDOWS (.EXE) &amp; MACOS (.APP) • ONE-TIME PURCHASE • NO RECURRING SUBSCRIPTIONS
+  <!-- Gilded Spine Ribbon -->
+  <div class="bg-obsidian px-4 py-2 text-center border-b-2 border-gold-mid">
+    <p class="font-mono text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-bright">
+      Windows (.exe) &amp; macOS (.app) &nbsp;&bull;&nbsp; One-Time License &nbsp;&bull;&nbsp; Zero Subscriptions
     </p>
   </div>
 
-  <!-- Elegant Editorial Header -->
-  <header class="border-b border-slate-800/80 bg-[#090d16]/90 backdrop-blur-md sticky top-0 z-40">
-    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
-      <a href="../" class="flex items-center gap-3.5 group">
-        <img src="../49caliber_logo_vector.svg" alt="49Caliber Labs" class="w-11 h-11 rounded-xl border border-amber-400/50 object-cover" />
-        <div>
-          <div class="flex items-center gap-2">
-            <span class="font-editorial font-bold text-lg sm:text-xl text-white tracking-wide">The 49Caliber Authors Suite</span>
+  <!-- Chunky Frosted Parchment Masthead -->
+  <header class="sticky top-0 z-40 border-b-2 border-gold-mid/70 bg-vellum/90 backdrop-blur-md shadow-[0_6px_18px_-8px_rgba(32,20,5,0.28)]">
+    <div class="mx-auto flex h-16 max-w-foundry items-center justify-between gap-2 px-4 sm:h-20 sm:gap-4 sm:px-8">
+      <a href="../" class="flex min-w-0 items-center gap-2.5 sm:gap-3.5 group" aria-label="49Caliber Labs Home">
+        <img src="../49caliber_logo_vector.svg" alt="49Caliber Labs crest" class="h-9 w-9 shrink-0 rounded-md border-2 border-gold-mid bg-obsidian object-cover p-1 shadow-[0_3px_0_#6C4D18] sm:h-10 sm:w-10" />
+        <div class="min-w-0">
+          <div class="ink-3d-med whitespace-nowrap font-editorial text-[16px] font-extrabold tracking-tight sm:text-xl">
+            The Authors Suite
           </div>
-          <div class="font-mono-code text-[10px] uppercase tracking-widest text-slate-400">
-            Windows (.exe) + macOS (.app) • 100% Local-First Vault
+          <div class="hidden font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-ink-muted sm:block">
+            49Caliber Labs &middot; Local-First Foundry
           </div>
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-xs font-semibold text-slate-300">
-        <a href="#four-studios" class="hover:text-amber-300 transition">Individual Studios</a>
-        <a href="#suite-bundle" class="hover:text-amber-300 transition">Complete Suite</a>
-        <a href="../companion/" class="text-cyan-300 hover:text-cyan-200 transition">Mobile Companion</a>
-        <a href="../" class="text-slate-400 hover:text-white transition">49Caliber Home</a>
+      <nav aria-label="Primary" class="hidden items-center gap-7 whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-ink-soft lg:flex">
+        <a href="#workbench" class="transition-colors hover:text-gold-ink">Workbench</a>
+        <a href="#catalog" class="transition-colors hover:text-gold-ink">Catalog</a>
+        <a href="#suite-edition" class="transition-colors hover:text-gold-ink">Complete Suite</a>
+        <a href="../companion/" class="transition-colors hover:text-gold-ink">Field Companion</a>
       </nav>
 
-      <div class="flex items-center gap-2.5">
+      <div class="flex shrink-0 items-center gap-3">
+        <a href="../download.html" class="hidden whitespace-nowrap font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-muted transition-colors hover:text-ink xl:inline-block">
+          My Downloads
+        </a>
         <a
           href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=authors-suite"
           onclick="trackCheckout('authors-suite', '49Caliber Complete Authors Suite', 25)"
-          class="rounded-xl bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 px-4 sm:px-5 py-2.5 text-xs font-extrabold text-slate-950 shadow-lg shadow-amber-500/20 hover:brightness-105 transition"
+          class="btn-gold whitespace-nowrap !px-3 !py-2 !text-[10px] !tracking-[0.12em] sm:!px-5 sm:!py-2.5 sm:!text-[11px] sm:!tracking-[0.14em]"
         >
-          Get Complete Suite
+          Suite &mdash; $25
         </a>
       </div>
     </div>
   </header>
 
-  <main class="max-w-7xl mx-auto px-6 py-16 space-y-24">
+  <main>
 
-    <!-- Editorial Hero -->
-    <section class="text-center max-w-4xl mx-auto space-y-7">
-      <div class="inline-flex items-center gap-2.5 rounded-full border border-amber-400/35 bg-amber-500/10 px-4 py-1.5 font-mono-code text-xs font-semibold text-amber-200">
-        <span>FOUR DISCIPLINES OF HUMAN AUTHORSHIP</span>
-        <span>•</span>
-        <span>ONE UNIFIED LOCAL VAULT</span>
-      </div>
+    <!-- Authentic Handmade Parchment Hero -->
+    <section class="parchment-hero border-b-2 border-gold-mid/60">
+      <div class="mx-auto max-w-foundry px-5 pb-20 pt-14 sm:px-8 sm:pb-24 sm:pt-20">
+        <div class="grid grid-cols-1 items-end gap-12 lg:grid-cols-12">
+          <div class="space-y-8 lg:col-span-8">
+            <div class="flex flex-wrap items-center gap-3 font-mono text-[11px] font-bold uppercase tracking-[0.22em] text-gold-ink">
+              <span class="inline-block h-[3px] w-10 rounded-full bg-gradient-to-r from-gold-deep via-gold to-gold-bright shadow-[0_2px_4px_rgba(32,20,5,0.28)]" aria-hidden="true"></span>
+              <span>Vol. I &mdash; Four Instruments of Human Authorship</span>
+            </div>
 
-      <h1 class="font-editorial text-4xl sm:text-6xl font-bold text-white leading-[1.12] tracking-tight">
-        Every Great Work Demands Its Own Instrument.
-      </h1>
+            <h1 class="isolate font-editorial text-4xl font-extrabold leading-[1.06] tracking-editorial sm:text-6xl lg:text-[4.45rem]">
+              <span class="ink-3d">Every great work demands its own</span>
+              <span class="gold-3d italic" data-text="instrument.">instrument.</span>
+            </h1>
 
-      <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl mx-auto">
-        Generic word processors treat a lived memoir, a plotted thriller, an ANSI shop manual, and a WGA screenplay like the same blank page. I built the <strong>49Caliber Authors Suite</strong> as four local-first 3-pane desktop studios&mdash;sharing one <code>suite-keychain.json</code> Gemini API key&mdash;paired with our free <strong>49Caliber Field Companion</strong> mobile app. Instead of hiring a ghostwriter, I&rsquo;m writing my own book, <em>Startup to Stardom</em>, inside these exact tools as the company grows.
-      </p>
+            <p class="max-w-2xl text-base leading-[1.72] text-ink-soft sm:text-lg">
+              Generic word processors treat a lived memoir, a plotted thriller, an ANSI shop manual, and a WGA screenplay like the same blank rectangle. The <strong class="font-bold text-ink">49Caliber Authors Suite</strong> gives each discipline its own local-first desktop studio&mdash;sharing one <code class="font-mono text-[0.88em] font-semibold text-gold-ink">suite-keychain.json</code> key and pairing directly with the free <strong class="font-bold text-ink">Field Companion</strong> mobile app.
+            </p>
 
-      <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
-        <a
-          href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=authors-suite"
-          onclick="trackCheckout('authors-suite', '49Caliber Complete Authors Suite', 25)"
-          class="rounded-2xl bg-gradient-to-r from-amber-300 via-amber-400 to-amber-500 px-7 py-4 text-sm font-extrabold text-slate-950 shadow-xl shadow-amber-500/25 hover:scale-[1.01] transition"
-        >
-          Get Complete 4-Studio Suite
-        </a>
-        <a
-          href="#four-studios"
-          class="rounded-2xl border border-slate-700 bg-slate-900/80 px-6 py-4 text-sm font-bold text-white hover:border-amber-400/60 transition"
-        >
-          Browse Individual Studios
-        </a>
-        <a
-          href="../companion/"
-          class="rounded-2xl border border-cyan-500/40 bg-cyan-500/10 px-6 py-4 text-sm font-bold text-cyan-300 hover:bg-cyan-500/20 transition"
-        >
-          Mobile Field Companion
-        </a>
-      </div>
+            <div class="flex flex-col gap-4 pt-2 sm:flex-row sm:flex-wrap sm:items-center">
+              <a
+                href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=authors-suite"
+                onclick="trackCheckout('authors-suite', '49Caliber Complete Authors Suite', 25)"
+                class="btn-gold"
+              >
+                Acquire Complete Suite &mdash; $25
+              </a>
+              <a href="#catalog" class="btn-outline-gold">
+                Browse Individual Studios ($10)
+              </a>
+            </div>
+          </div>
 
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 text-left">
-        <div class="rounded-xl border border-slate-800/90 bg-[#0c111d] p-4">
-          <div class="font-mono-code text-xs font-bold text-amber-300">One-Time Purchase</div>
-          <p class="text-[11px] text-slate-400 mt-1">Buy once and own outright — zero recurring subscriptions.</p>
+          <aside class="vellum-card border-l-[5px] border-l-gold-mid p-6 sm:p-7 lg:col-span-4">
+            <div class="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-gold-ink">Field Proof</div>
+            <blockquote class="ink-3d-med mt-3 font-editorial text-lg font-semibold italic leading-relaxed">
+              &ldquo;Built in-house while writing <em>Startup to Stardom</em>&mdash;because a serious book shouldn&rsquo;t live inside a browser tab or a monthly ransom.&rdquo;
+            </blockquote>
+            <div class="gold-rule my-4" aria-hidden="true"></div>
+            <div class="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-muted">
+              Joel Threet &middot; 49Caliber Labs, California
+            </div>
+          </aside>
         </div>
-        <div class="rounded-xl border border-slate-800/90 bg-[#0c111d] p-4">
-          <div class="font-mono-code text-xs font-bold text-emerald-300">Win (.exe) + macOS (.app)</div>
-          <p class="text-[11px] text-slate-400 mt-1">Each license includes both Windows and macOS desktop builds.</p>
-        </div>
-        <div class="rounded-xl border border-slate-800/90 bg-[#0c111d] p-4">
-          <div class="font-mono-code text-xs font-bold text-cyan-300">Shared Suite Keychain</div>
-          <p class="text-[11px] text-slate-400 mt-1">Connect your Gemini API key once—every studio detects it automatically.</p>
-        </div>
-        <div class="rounded-xl border border-slate-800/90 bg-[#0c111d] p-4">
-          <div class="font-mono-code text-xs font-bold text-fuchsia-300">100% Local-First Vault</div>
-          <p class="text-[11px] text-slate-400 mt-1">Your books and scripts live strictly in <code>Documents/49Caliber-Author-Vault</code>.</p>
+
+        <!-- Chunky 4-Plaque Specification Ledger -->
+        <div class="mt-16 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="spec-plaque p-5">
+            <div class="isolate flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.18em]">
+              <span class="gold-3d-sm text-base" data-text="01">01</span>
+              <span class="text-gold-ink">&middot; Ownership</span>
+            </div>
+            <div class="ink-3d-med mt-2 font-editorial text-xl font-bold">One-Time Purchase</div>
+            <p class="mt-1.5 text-xs leading-relaxed text-ink-muted">Pay $10 per studio or $25 for the complete suite. Zero subscriptions, zero seat fees.</p>
+          </div>
+          <div class="spec-plaque p-5">
+            <div class="isolate flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.18em]">
+              <span class="gold-3d-sm text-base" data-text="02">02</span>
+              <span class="text-gold-ink">&middot; Platforms</span>
+            </div>
+            <div class="ink-3d-med mt-2 font-editorial text-xl font-bold">Windows &amp; macOS</div>
+            <p class="mt-1.5 text-xs leading-relaxed text-ink-muted">Every license unlocks native desktop builds for both <code class="font-mono font-semibold text-ink">.exe</code> and <code class="font-mono font-semibold text-ink">.app</code>.</p>
+          </div>
+          <div class="spec-plaque p-5">
+            <div class="isolate flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.18em]">
+              <span class="gold-3d-sm text-base" data-text="03">03</span>
+              <span class="text-gold-ink">&middot; Credentials</span>
+            </div>
+            <div class="ink-3d-med mt-2 font-editorial text-xl font-bold">Shared Keychain</div>
+            <p class="mt-1.5 text-xs leading-relaxed text-ink-muted">Enter your Gemini API key once in any studio; all four read <code class="font-mono font-semibold text-ink">suite-keychain.json</code>.</p>
+          </div>
+          <div class="spec-plaque p-5">
+            <div class="isolate flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.18em]">
+              <span class="gold-3d-sm text-base" data-text="04">04</span>
+              <span class="text-gold-ink">&middot; Storage</span>
+            </div>
+            <div class="ink-3d-med mt-2 font-editorial text-xl font-bold">100% Local Vault</div>
+            <p class="mt-1.5 text-xs leading-relaxed text-ink-muted">Drafts stay on your drive in <code class="font-mono font-semibold text-ink">49Caliber-Author-Vault</code>. App updates never touch your work.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Flagship $25 Complete Suite Showcase -->
-    <section id="suite-bundle" class="rounded-3xl border-2 gold-hairline bg-gradient-to-br from-[#101626] via-[#0b101b] to-[#14110b] p-8 sm:p-12 shadow-2xl">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <div class="lg:col-span-8 space-y-4">
-          <span class="inline-block rounded-full bg-amber-400/15 border border-amber-400/40 px-3 py-1 font-mono-code text-xs font-bold text-amber-300">
-            COMPLETE SUITE EDITION • WINDOWS &amp; MACOS
-          </span>
-          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-white">
-            The Complete Authors Suite
-          </h2>
-          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
-            Unlock every desktop application in a single verified checkout: <strong>The Interrogator: Biographies</strong>, <strong>The Provocateur: Fiction</strong>, <strong>The Engineer: Technical</strong>, and <strong>The Director: Screenplays</strong>. Includes immediate Windows <code>.exe</code> and macOS <code>.app</code> downloads, shared <code>suite-keychain.json</code> key discovery, and direct <code>.json</code> dispatch import from the <strong>49Caliber Field Companion</strong>. One-time purchase, no recurring subscriptions.
+    <!-- Interactive Discipline Workbench -->
+    <section id="workbench" class="parchment-band border-b-2 border-gold-mid/60 py-20 sm:py-24">
+      <div class="mx-auto max-w-foundry px-5 sm:px-8">
+        <div class="flex flex-col justify-between gap-6 pb-8 md:flex-row md:items-end">
+          <div class="space-y-2.5">
+            <div class="font-mono text-[11px] font-bold uppercase tracking-[0.22em] text-gold-ink">
+              Interactive Specimen Explorer
+            </div>
+            <h2 class="isolate font-editorial text-3xl font-extrabold tracking-editorial sm:text-5xl">
+              <span class="ink-3d">Inspect the</span>
+              <span class="gold-3d" data-text="3-Pane Studios">3-Pane Studios</span>
+            </h2>
+          </div>
+          <p class="max-w-md text-sm leading-relaxed text-ink-muted">
+            Select a discipline below to inspect its dedicated workspace layout, output standards, and production tooling.
           </p>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-slate-200 pt-1">
-            <div>✓ <strong>1. The Interrogator: Biographies</strong></div>
-            <div>✓ <strong>2. The Provocateur: Fiction + Sci-Fi Lab</strong></div>
-            <div>✓ <strong>3. The Engineer: Technical &amp; Cookbooks</strong></div>
-            <div>✓ <strong>4. The Director: Screenplays &amp; Pilots</strong></div>
-          </div>
         </div>
 
-        <div class="lg:col-span-4 rounded-2xl border border-amber-400/35 bg-[#090c14] p-6 text-center space-y-4">
-          <div class="font-mono-code text-xs uppercase text-slate-400">Complete 4-Studio Bundle</div>
-          <div class="font-editorial text-2xl font-extrabold text-white">All 4 Desktop Studios</div>
-          <div class="font-mono-code text-xs text-emerald-300 font-semibold">One-Time Purchase • No Recurring Subscriptions</div>
-          <a
-            href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=authors-suite"
-            onclick="trackCheckout('authors-suite', '49Caliber Complete Authors Suite', 25)"
-            class="block w-full rounded-xl bg-amber-400 hover:bg-amber-300 py-3.5 text-xs font-extrabold text-slate-950 shadow-lg shadow-amber-500/20 transition"
-          >
-            Buy Complete Suite — $25 →
-          </a>
-          <p class="text-[11px] text-slate-400">Promo codes accepted on Stripe Checkout.</p>
+        <!-- Chunky Mechanical Tab Keys -->
+        <div role="tablist" aria-label="Authors Suite desktop studios" class="grid grid-cols-2 gap-3 lg:grid-cols-4">
+          <button type="button" role="tab" id="tab-director" aria-selected="true" aria-controls="panel-director" data-studio="director" class="studio-tab">
+            <span class="studio-tab-index font-mono text-[10px] font-bold uppercase tracking-[0.2em]">01 &middot; Cinema</span>
+            <span class="studio-tab-title ink-3d-med font-editorial text-lg font-bold">The Director</span>
+          </button>
+          <button type="button" role="tab" id="tab-interrogator" aria-selected="false" aria-controls="panel-interrogator" data-studio="interrogator" class="studio-tab">
+            <span class="studio-tab-index font-mono text-[10px] font-bold uppercase tracking-[0.2em]">02 &middot; Nonfiction</span>
+            <span class="studio-tab-title ink-3d-med font-editorial text-lg font-bold">The Interrogator</span>
+          </button>
+          <button type="button" role="tab" id="tab-provocateur" aria-selected="false" aria-controls="panel-provocateur" data-studio="provocateur" class="studio-tab">
+            <span class="studio-tab-index font-mono text-[10px] font-bold uppercase tracking-[0.2em]">03 &middot; Fiction</span>
+            <span class="studio-tab-title ink-3d-med font-editorial text-lg font-bold">The Provocateur</span>
+          </button>
+          <button type="button" role="tab" id="tab-engineer" aria-selected="false" aria-controls="panel-engineer" data-studio="engineer" class="studio-tab">
+            <span class="studio-tab-index font-mono text-[10px] font-bold uppercase tracking-[0.2em]">04 &middot; Technical</span>
+            <span class="studio-tab-title ink-3d-med font-editorial text-lg font-bold">The Engineer</span>
+          </button>
+        </div>
+
+        <!-- Panels -->
+        <div class="pt-8">
+          <!-- Panel 1: Director -->
+          <div id="panel-director" role="tabpanel" aria-labelledby="tab-director" class="studio-panel grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+            <div class="lg:col-span-7">
+              <div class="specimen-plate overflow-hidden p-2">
+                <img src="../assets/img/director-screenplays-showcase.svg" alt="The Director: Screenplays 3-pane desktop studio interface" class="block w-full rounded" width="960" height="540" />
+              </div>
+            </div>
+            <div class="vellum-card space-y-6 p-6 sm:p-8 lg:col-span-5">
+              <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-gold-ink">Capstone Studio &middot; Win + macOS</div>
+              <h3 class="ink-3d font-editorial text-3xl font-extrabold">The Director: Screenplays</h3>
+              <p class="text-sm leading-[1.75] text-ink-soft">
+                Opens with a 5-probe Greenlight Q&amp;A, converts prose thoughts into visual action and subtext, renders optional 21:9 Freeze-Frames for blocking checks, drafts Alternative Endings, and brings in <strong class="font-bold text-ink">The Producer</strong> for final story polish.
+              </p>
+              <dl class="grid grid-cols-2 gap-x-6 gap-y-4 border-y-2 border-gold-mid/40 py-4 font-mono text-xs">
+                <div>
+                  <dt class="text-[10px] font-bold uppercase tracking-[0.16em] text-gold-ink">Exports</dt>
+                  <dd class="mt-1 font-semibold text-ink">Fountain, .FDX, WGA PDF</dd>
+                </div>
+                <div>
+                  <dt class="text-[10px] font-bold uppercase tracking-[0.16em] text-gold-ink">Special Lab</dt>
+                  <dd class="mt-1 font-semibold text-ink">3-Cut Alt Endings</dd>
+                </div>
+              </dl>
+              <div class="flex flex-wrap gap-3">
+                <a href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=the-director" onclick="trackCheckout('the-director', 'The Director: Screenplays Desktop License', 10)" class="btn-gold">Buy Studio &mdash; $10</a>
+                <a href="../director/" class="btn-outline-gold">Inspect Studio</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 2: Interrogator -->
+          <div id="panel-interrogator" role="tabpanel" aria-labelledby="tab-interrogator" hidden class="studio-panel grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+            <div class="lg:col-span-7">
+              <div class="specimen-plate overflow-hidden p-2">
+                <img src="../assets/img/interrogator-biographies-showcase.svg" alt="The Interrogator: Biographies 3-pane desktop studio interface" class="block w-full rounded" width="800" height="500" />
+              </div>
+            </div>
+            <div class="vellum-card space-y-6 p-6 sm:p-8 lg:col-span-5">
+              <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-gold-ink">Biographies &amp; Memoirs &middot; Win + macOS</div>
+              <h3 class="ink-3d font-editorial text-3xl font-extrabold">The Interrogator: Biographies</h3>
+              <p class="text-sm leading-[1.75] text-ink-soft">
+                Built in the oral-history lineage of Studs Terkel and Tracy Kidder. Interviews subjects across four editorial lenses, locks dates and witnesses into a verified Fact Bible, applies a 1-click legal Pseudonym Shield, and typesets print-ready KDP editions.
+              </p>
+              <dl class="grid grid-cols-2 gap-x-6 gap-y-4 border-y-2 border-gold-mid/40 py-4 font-mono text-xs">
+                <div>
+                  <dt class="text-[10px] font-bold uppercase tracking-[0.16em] text-gold-ink">Print Trim</dt>
+                  <dd class="mt-1 font-semibold text-ink">6&Prime; &times; 9&Prime; KDP Ready</dd>
+                </div>
+                <div>
+                  <dt class="text-[10px] font-bold uppercase tracking-[0.16em] text-gold-ink">Safeguard</dt>
+                  <dd class="mt-1 font-semibold text-ink">1-Click Pseudonym Shield</dd>
+                </div>
+              </dl>
+              <div class="flex flex-wrap gap-3">
+                <a href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=interrogator-biographies" onclick="trackCheckout('interrogator-biographies', 'The Interrogator: Biographies Desktop License', 10)" class="btn-gold">Buy Studio &mdash; $10</a>
+                <a href="../interrogator/" class="btn-outline-gold">Inspect Studio</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3: Provocateur -->
+          <div id="panel-provocateur" role="tabpanel" aria-labelledby="tab-provocateur" hidden class="studio-panel grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+            <div class="lg:col-span-7">
+              <div class="specimen-plate overflow-hidden p-2">
+                <img src="../assets/img/provocateur-fiction-showcase.svg" alt="The Provocateur: Fiction 3-pane desktop studio interface" class="block w-full rounded" width="800" height="500" />
+              </div>
+            </div>
+            <div class="vellum-card space-y-6 p-6 sm:p-8 lg:col-span-5">
+              <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-gold-ink">Novels &amp; Worldbuilding &middot; Win + macOS</div>
+              <h3 class="ink-3d font-editorial text-3xl font-extrabold">The Provocateur: Fiction</h3>
+              <p class="text-sm leading-[1.75] text-ink-soft">
+                Persistent Story Archivist, Canon Continuity Fact-Checker, Chekhov Clue Ledger, 21 literary and genre voice presets, and the integrated <strong class="font-bold text-ink">The Theorist: Sci-Fi</strong> axiom workbench&mdash;protected behind a non-destructive Staged Diff Guard.
+              </p>
+              <dl class="grid grid-cols-2 gap-x-6 gap-y-4 border-y-2 border-gold-mid/40 py-4 font-mono text-xs">
+                <div>
+                  <dt class="text-[10px] font-bold uppercase tracking-[0.16em] text-gold-ink">Voice Engine</dt>
+                  <dd class="mt-1 font-semibold text-ink">21 Literary Presets</dd>
+                </div>
+                <div>
+                  <dt class="text-[10px] font-bold uppercase tracking-[0.16em] text-gold-ink">Edit Safety</dt>
+                  <dd class="mt-1 font-semibold text-ink">Staged Diff Guard</dd>
+                </div>
+              </dl>
+              <div class="flex flex-wrap gap-3">
+                <a href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=provocateur-fiction" onclick="trackCheckout('provocateur-fiction', 'The Provocateur: Fiction Desktop License', 10)" class="btn-gold">Buy Studio &mdash; $10</a>
+                <a href="../provocateur/" class="btn-outline-gold">Inspect Studio</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 4: Engineer -->
+          <div id="panel-engineer" role="tabpanel" aria-labelledby="tab-engineer" hidden class="studio-panel grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+            <div class="lg:col-span-7">
+              <div class="specimen-plate overflow-hidden p-2">
+                <img src="../assets/img/engineer-technical-showcase.svg" alt="The Engineer: Technical 3-pane desktop studio interface" class="block w-full rounded" width="800" height="500" />
+              </div>
+            </div>
+            <div class="vellum-card space-y-6 p-6 sm:p-8 lg:col-span-5">
+              <div class="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-gold-ink">Manuals, SOPs &amp; Cookbooks &middot; Win + macOS</div>
+              <h3 class="ink-3d font-editorial text-3xl font-extrabold">The Engineer: Technical</h3>
+              <p class="text-sm leading-[1.75] text-ink-soft">
+                Checks orphaned BOM parts and trailing <code class="font-mono font-semibold text-ink">ANSI Z535.6</code>, <code class="font-mono font-semibold text-ink">ASD-STE100</code>, and <code class="font-mono font-semibold text-ink">USDA</code> hazards. Binds interactive <code class="font-mono font-semibold text-ink">(1)(2)(3)</code> photo callout pins, scales recipe batches, and prints laminated bench cards across four book trims.
+              </p>
+              <dl class="grid grid-cols-2 gap-x-6 gap-y-4 border-y-2 border-gold-mid/40 py-4 font-mono text-xs">
+                <div>
+                  <dt class="text-[10px] font-bold uppercase tracking-[0.16em] text-gold-ink">Print Trims</dt>
+                  <dd class="mt-1 font-semibold text-ink">8.5&times;11, 8&times;10, 6&times;9, 5.5&times;8.5</dd>
+                </div>
+                <div>
+                  <dt class="text-[10px] font-bold uppercase tracking-[0.16em] text-gold-ink">Compliance</dt>
+                  <dd class="mt-1 font-semibold text-ink">ANSI Z535.6 / STE100</dd>
+                </div>
+              </dl>
+              <div class="flex flex-wrap gap-3">
+                <a href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=the-engineer" onclick="trackCheckout('the-engineer', 'The Engineer: Technical Desktop License', 10)" class="btn-gold">Buy Studio &mdash; $10</a>
+                <a href="../engineer/" class="btn-outline-gold">Inspect Studio</a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Individual Studios -->
-    <section id="four-studios" class="space-y-10">
-      <div class="text-center max-w-3xl mx-auto space-y-2">
-        <div class="font-mono-code text-xs font-bold uppercase tracking-widest text-amber-300">Individual Desktop Studios</div>
-        <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-white">Purpose-Built 3-Pane Authoring Instruments</h2>
-        <p class="text-sm text-slate-400">Need a single discipline? Each studio is available individually as a flat one-time purchase with no recurring subscriptions.</p>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-
-        <!-- 1. The Director: Screenplays (NEW CAPSTONE) -->
-        <article class="rounded-2xl border border-amber-400/45 bg-[#0d121d] p-6 sm:p-7 flex flex-col justify-between space-y-5 shadow-xl">
-          <div class="space-y-4">
-            <div class="flex items-center justify-between text-xs font-mono-code">
-              <span class="px-2.5 py-1 rounded bg-amber-400/15 border border-amber-400/40 text-amber-300 font-bold">NEW CAPSTONE • CINEMA &amp; SERIES</span>
-              <span class="text-slate-300 font-semibold text-xs">Win + macOS</span>
+    <!-- Sunlit Vellum Design Philosophy Band -->
+    <section class="parchment-light border-b-2 border-gold-mid/60 py-20 sm:py-28">
+      <div class="mx-auto max-w-foundry px-5 sm:px-8">
+        <div class="grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
+          <div class="space-y-5 lg:col-span-5">
+            <div class="font-mono text-[11px] font-bold uppercase tracking-[0.22em] text-gold-ink">
+              Design Philosophy
             </div>
-            <h3 class="font-editorial text-2xl font-bold text-white">The Director: Screenplays</h3>
-            <img src="../assets/img/director-screenplays-showcase.svg" alt="The Director: Screenplays Studio" class="w-full rounded-xl border border-slate-800" loading="lazy" />
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Built equally for brand-new screenwriters and seasoned showrunners. Opens with a 5-probe Greenlight Q&amp;A, translates prose thoughts into visual action &amp; subtext, formats native <strong>Fountain</strong>, <strong>Final Draft (<code>.fdx</code>)</strong>, and <strong>WGA Courier 12pt PDFs</strong>, shoots optional <strong>21:9 Freeze-Frames</strong> for visual blocking reconciliation, auto-generates <strong>Alternative Endings</strong>, and brings in <strong>The Producer</strong> at the finish line to polish story finality.
+            <h2 class="isolate font-editorial text-3xl font-extrabold leading-[1.12] tracking-editorial sm:text-5xl">
+              <span class="ink-3d">Built like a</span>
+              <span class="gold-3d italic" data-text="trade shop,">trade shop,</span>
+              <span class="ink-3d">not a rented SaaS tab.</span>
+            </h2>
+            <p class="text-sm leading-[1.75] text-ink-muted sm:text-base">
+              Most writing apps trap your manuscript in a proprietary cloud database, charge every month for basic export, and treat every author like a copywriter. These four studios put the press, the ledger, and the vault back on your own machine.
             </p>
           </div>
-          <div class="grid grid-cols-2 gap-3 pt-3 border-t border-slate-800">
-            <a
-              href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=the-director"
-              onclick="trackCheckout('the-director', 'The Director: Screenplays Desktop License', 10)"
-              class="rounded-xl bg-amber-400 hover:bg-amber-300 py-3 text-center text-xs font-extrabold text-slate-950 transition"
-            >
-              Buy Studio — $10
-            </a>
-            <a href="../director/" class="rounded-xl border border-slate-700 hover:border-amber-400 py-3 text-center text-xs font-bold text-white transition">
-              Inspect Studio →
-            </a>
-          </div>
-        </article>
 
-        <!-- 2. The Interrogator: Biographies -->
-        <article class="rounded-2xl border border-slate-800 hover:border-cyan-400/50 bg-[#0d121d] p-6 sm:p-7 flex flex-col justify-between space-y-5 shadow-xl transition">
-          <div class="space-y-4">
-            <div class="flex items-center justify-between text-xs font-mono-code">
-              <span class="px-2.5 py-1 rounded bg-cyan-400/10 border border-cyan-400/35 text-cyan-300 font-bold">NONFICTION • BIOGRAPHIES &amp; MEMOIRS</span>
-              <span class="text-slate-300 font-semibold text-xs">Win + macOS</span>
+          <div class="grid grid-cols-1 gap-5 lg:col-span-7">
+            <div class="vellum-card grid grid-cols-1 gap-3 p-6 sm:grid-cols-12 sm:items-start">
+              <div class="isolate font-editorial text-3xl font-extrabold sm:col-span-2">
+                <span class="gold-3d-sm" data-text="01">01</span>
+              </div>
+              <div class="sm:col-span-10">
+                <h3 class="ink-3d-med font-editorial text-2xl font-bold">Local Vault Ownership</h3>
+                <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+                  Every chapter, interview transcript, BOM ledger, and screenplay lives strictly inside <code class="font-mono text-xs font-semibold text-ink">Documents/49Caliber-Author-Vault</code>. Upgrade the desktop app anytime without touching a single word of your drafts.
+                </p>
+              </div>
             </div>
-            <h3 class="font-editorial text-2xl font-bold text-white">The Interrogator: Biographies</h3>
-            <img src="../assets/img/interrogator-biographies-showcase.svg" alt="The Interrogator: Biographies Studio" class="w-full rounded-xl border border-slate-800" loading="lazy" />
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Autonomous investigative biographer and memoir studio in the lineage of Studs Terkel and Tracy Kidder. Interviews subjects across 4 lenses, locks dates and witnesses into a verified Fact Bible, applies a 1-click legal Pseudonym Shield, and typesets print-ready 6&Prime;&times;9&Prime; KDP editions.
-            </p>
-          </div>
-          <div class="grid grid-cols-2 gap-3 pt-3 border-t border-slate-800">
-            <a
-              href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=interrogator-biographies"
-              onclick="trackCheckout('interrogator-biographies', 'The Interrogator: Biographies Desktop License', 10)"
-              class="rounded-xl bg-cyan-400 hover:bg-cyan-300 py-3 text-center text-xs font-extrabold text-slate-950 transition"
-            >
-              Buy Studio — $10
-            </a>
-            <a href="../interrogator/" class="rounded-xl border border-slate-700 hover:border-cyan-400 py-3 text-center text-xs font-bold text-white transition">
-              Inspect Studio →
-            </a>
-          </div>
-        </article>
 
-        <!-- 3. The Provocateur: Fiction -->
-        <article class="rounded-2xl border border-slate-800 hover:border-sky-400/50 bg-[#0d121d] p-6 sm:p-7 flex flex-col justify-between space-y-5 shadow-xl transition">
-          <div class="space-y-4">
-            <div class="flex items-center justify-between text-xs font-mono-code">
-              <span class="px-2.5 py-1 rounded bg-sky-400/10 border border-sky-400/35 text-sky-300 font-bold">NOVELS • WORLDBUILDING &amp; SCI-FI LAB</span>
-              <span class="text-slate-300 font-semibold text-xs">Win + macOS</span>
+            <div class="vellum-card grid grid-cols-1 gap-3 p-6 sm:grid-cols-12 sm:items-start">
+              <div class="isolate font-editorial text-3xl font-extrabold sm:col-span-2">
+                <span class="gold-3d-sm" data-text="02">02</span>
+              </div>
+              <div class="sm:col-span-10">
+                <h3 class="ink-3d-med font-editorial text-2xl font-bold">One Key Across Four Studios</h3>
+                <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+                  Connect your personal Google Gemini API key once. The shared <code class="font-mono text-xs font-semibold text-ink">suite-keychain.json</code> lets every studio discover it automatically&mdash;zero double entry, zero markup on your API usage.
+                </p>
+              </div>
             </div>
-            <h3 class="font-editorial text-2xl font-bold text-white">The Provocateur: Fiction</h3>
-            <img src="../assets/img/provocateur-fiction-showcase.svg" alt="The Provocateur: Fiction Studio" class="w-full rounded-xl border border-slate-800" loading="lazy" />
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Persistent Story Archivist, Canon Continuity Fact-Checker, Chekhov Clue Ledger, 21 literary &amp; genre voice presets, and integrated <strong>The Theorist: Sci-Fi</strong> world-axiom workbench—streamed safely behind a non-destructive Staged Diff Guard.
-            </p>
-          </div>
-          <div class="grid grid-cols-2 gap-3 pt-3 border-t border-slate-800">
-            <a
-              href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=provocateur-fiction"
-              onclick="trackCheckout('provocateur-fiction', 'The Provocateur: Fiction Desktop License', 10)"
-              class="rounded-xl bg-sky-400 hover:bg-sky-300 py-3 text-center text-xs font-extrabold text-slate-950 transition"
-            >
-              Buy Studio — $10
-            </a>
-            <a href="../provocateur/" class="rounded-xl border border-slate-700 hover:border-sky-400 py-3 text-center text-xs font-bold text-white transition">
-              Inspect Studio →
-            </a>
-          </div>
-        </article>
 
-        <!-- 4. The Engineer: Technical -->
-        <article class="rounded-2xl border border-slate-800 hover:border-emerald-400/50 bg-[#0d121d] p-6 sm:p-7 flex flex-col justify-between space-y-5 shadow-xl transition">
-          <div class="space-y-4">
-            <div class="flex items-center justify-between text-xs font-mono-code">
-              <span class="px-2.5 py-1 rounded bg-emerald-400/10 border border-emerald-400/35 text-emerald-300 font-bold">MANUALS • TRADE HOW-TOS &amp; COOKBOOKS</span>
-              <span class="text-slate-300 font-semibold text-xs">Win + macOS</span>
+            <div class="vellum-card grid grid-cols-1 gap-3 p-6 sm:grid-cols-12 sm:items-start">
+              <div class="isolate font-editorial text-3xl font-extrabold sm:col-span-2">
+                <span class="gold-3d-sm" data-text="03">03</span>
+              </div>
+              <div class="sm:col-span-10">
+                <h3 class="ink-3d-med font-editorial text-2xl font-bold">Print-Ready Output Standards</h3>
+                <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+                  From WGA Courier 12pt PDFs and Final Draft <code class="font-mono text-xs font-semibold text-ink">.fdx</code> exports to KDP-sized book trims and laminated bench cards, every instrument outputs real publishing formats instead of markdown dumps.
+                </p>
+              </div>
             </div>
-            <h3 class="font-editorial text-2xl font-bold text-white">The Engineer: Technical</h3>
-            <img src="../assets/img/engineer-technical-showcase.svg" alt="The Engineer: Technical Studio" class="w-full rounded-xl border border-slate-800" loading="lazy" />
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Desktop shop manual, trade SOP, and cookbook studio (v1.0.0, Windows 64-bit &amp; macOS Universal). Checks orphaned BOM parts and trailing <code>ANSI Z535.6</code>, <code>ASD-STE100</code>, and <code>USDA</code> hazards, binds interactive <code>(1)(2)(3)</code> photo callout pins, scales batches, and prints across 4 book trims (<code>8.5&Prime;&times;11&Prime;</code>, <code>8&Prime;&times;10&Prime;</code>, <code>6&Prime;&times;9&Prime;</code>, <code>5.5&Prime;&times;8.5&Prime;</code>) plus laminated bench cards.
-            </p>
           </div>
-          <div class="grid grid-cols-2 gap-3 pt-3 border-t border-slate-800">
-            <a
-              href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=the-engineer"
-              onclick="trackCheckout('the-engineer', 'The Engineer: Technical Desktop License', 10)"
-              class="rounded-xl bg-emerald-400 hover:bg-emerald-300 py-3 text-center text-xs font-extrabold text-slate-950 transition"
-            >
-              Buy Studio — $10
-            </a>
-            <a href="../engineer/" class="rounded-xl border border-slate-700 hover:border-emerald-400 py-3 text-center text-xs font-bold text-white transition">
-              Inspect Studio →
-            </a>
-          </div>
-        </article>
-
+        </div>
       </div>
     </section>
 
-    <!-- Single Free Multi-Talented Mobile Companion -->
-    <section id="free-companion" class="rounded-3xl border border-cyan-500/40 bg-gradient-to-r from-[#091524] via-[#0c1627] to-[#0a121f] p-8 sm:p-12 space-y-6">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <div class="lg:col-span-7 space-y-4">
-          <span class="inline-block rounded-full bg-cyan-400/15 border border-cyan-400/40 px-3.5 py-1 font-mono-code text-xs font-bold text-cyan-300">
-            UNIFIED MOBILE COMPANION • ANDROID APK &amp; WEB PWA
-          </span>
-          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-white">
-            49Caliber Field Companion — Pairs With Every Desktop Studio.
-          </h2>
-          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
-            One multi-talented mobile utility replaces separate companion apps. Switch effortlessly between <strong>Biography</strong>, <strong>Fiction</strong>, <strong>Tech / Recipe</strong>, and <strong>Screenplay</strong> modes on your phone—record live voice dictation and 2-person interviews, tap field or location scout photos to place numbered <code>(1)(2)(3)</code> callout pins, and export native <code>.json</code> dispatches straight into any desktop studio.
+    <!-- Complete 4-Studio Index / Catalog -->
+    <section id="catalog" class="parchment-band border-b-2 border-gold-mid/60 py-20 sm:py-24">
+      <div class="mx-auto max-w-foundry px-5 sm:px-8">
+        <div class="flex flex-col justify-between gap-4 border-b-2 border-gold-mid/55 pb-7 md:flex-row md:items-end">
+          <div class="space-y-2">
+            <div class="font-mono text-[11px] font-bold uppercase tracking-[0.22em] text-gold-ink">Complete Catalog</div>
+            <h2 class="isolate font-editorial text-3xl font-extrabold tracking-editorial sm:text-5xl">
+              <span class="ink-3d">Individual</span>
+              <span class="gold-3d" data-text="Desktop Licenses">Desktop Licenses</span>
+            </h2>
+          </div>
+          <p class="font-mono text-xs font-bold uppercase tracking-[0.14em] text-ink-muted">
+            $10 Each &middot; Win (.exe) + macOS (.app)
           </p>
-          <div class="flex flex-wrap gap-3 pt-2">
-            <a
-              href="https://api-fsnjepkrlq-uc.a.run.app/api/companion/apk"
-              class="rounded-xl bg-cyan-400 hover:bg-cyan-300 px-5 py-3.5 text-xs font-extrabold text-slate-950 transition"
-            >
-              ⬇ Free Android APK Download
-            </a>
-            <a
-              href="../companion/app/"
-              class="rounded-xl bg-emerald-400 hover:bg-emerald-300 px-5 py-3.5 text-xs font-extrabold text-slate-950 transition"
-            >
-              Launch Free iOS / Web PWA →
-            </a>
-            <a
-              href="../companion/"
-              class="rounded-xl border border-slate-700 hover:border-cyan-400 px-5 py-3.5 text-xs font-bold text-white transition"
-            >
-              Companion Details &amp; Google Play →
-            </a>
-          </div>
         </div>
 
-        <div class="lg:col-span-5 grid grid-cols-2 gap-3 text-xs">
-          <div class="rounded-xl bg-[#070b14] border border-slate-800 p-4 space-y-1">
-            <div class="font-mono-code text-[11px] font-bold text-amber-300">Screenplays</div>
-            <p class="text-slate-400">Location scout photos for Freeze-Frames, <code>INT./EXT.</code> sluglines &amp; overheard dialogue.</p>
+        <div class="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2">
+          <!-- Card 1 -->
+          <article class="vellum-card flex flex-col justify-between p-6 sm:p-8 transition-transform duration-200 hover:-translate-y-1">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between font-mono text-[10px] font-bold uppercase tracking-[0.18em]">
+                <span class="text-gold-ink">01 &middot; Cinema &amp; Series</span>
+                <span class="text-ink-muted">Win + macOS</span>
+              </div>
+              <h3 class="ink-3d-med font-editorial text-2xl font-extrabold">The Director: Screenplays</h3>
+              <p class="text-sm leading-relaxed text-ink-muted">
+                5-probe Greenlight Q&amp;A, visual action translation, native Fountain / Final Draft (<code class="font-mono font-semibold text-ink">.fdx</code>) / WGA PDF export, 21:9 Freeze-Frames, Alternative Endings lab, and The Producer polish pass.
+              </p>
+            </div>
+            <div class="mt-7 grid grid-cols-2 gap-3 border-t-2 border-gold-mid/35 pt-5">
+              <a href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=the-director" onclick="trackCheckout('the-director', 'The Director: Screenplays Desktop License', 10)" class="btn-gold !px-4 !py-3">Buy &mdash; $10</a>
+              <a href="../director/" class="btn-outline-gold !px-4 !py-3">Details</a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="vellum-card flex flex-col justify-between p-6 sm:p-8 transition-transform duration-200 hover:-translate-y-1">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between font-mono text-[10px] font-bold uppercase tracking-[0.18em]">
+                <span class="text-gold-ink">02 &middot; Biographies &amp; Memoirs</span>
+                <span class="text-ink-muted">Win + macOS</span>
+              </div>
+              <h3 class="ink-3d-med font-editorial text-2xl font-extrabold">The Interrogator: Biographies</h3>
+              <p class="text-sm leading-relaxed text-ink-muted">
+                Investigative interviewing across 4 lenses, verified Fact Bible locking dates and witnesses, 1-click legal Pseudonym Shield, and print-ready 6&Prime;&times;9&Prime; KDP edition export.
+              </p>
+            </div>
+            <div class="mt-7 grid grid-cols-2 gap-3 border-t-2 border-gold-mid/35 pt-5">
+              <a href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=interrogator-biographies" onclick="trackCheckout('interrogator-biographies', 'The Interrogator: Biographies Desktop License', 10)" class="btn-gold !px-4 !py-3">Buy &mdash; $10</a>
+              <a href="../interrogator/" class="btn-outline-gold !px-4 !py-3">Details</a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="vellum-card flex flex-col justify-between p-6 sm:p-8 transition-transform duration-200 hover:-translate-y-1">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between font-mono text-[10px] font-bold uppercase tracking-[0.18em]">
+                <span class="text-gold-ink">03 &middot; Novels &amp; Worldbuilding</span>
+                <span class="text-ink-muted">Win + macOS</span>
+              </div>
+              <h3 class="ink-3d-med font-editorial text-2xl font-extrabold">The Provocateur: Fiction</h3>
+              <p class="text-sm leading-relaxed text-ink-muted">
+                Persistent Story Archivist, Canon Continuity checker, Chekhov Clue Ledger, 21 literary voice presets, and The Theorist: Sci-Fi axiom workbench behind a non-destructive Staged Diff Guard.
+              </p>
+            </div>
+            <div class="mt-7 grid grid-cols-2 gap-3 border-t-2 border-gold-mid/35 pt-5">
+              <a href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=provocateur-fiction" onclick="trackCheckout('provocateur-fiction', 'The Provocateur: Fiction Desktop License', 10)" class="btn-gold !px-4 !py-3">Buy &mdash; $10</a>
+              <a href="../provocateur/" class="btn-outline-gold !px-4 !py-3">Details</a>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="vellum-card flex flex-col justify-between p-6 sm:p-8 transition-transform duration-200 hover:-translate-y-1">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between font-mono text-[10px] font-bold uppercase tracking-[0.18em]">
+                <span class="text-gold-ink">04 &middot; Manuals &amp; Cookbooks</span>
+                <span class="text-ink-muted">Win + macOS</span>
+              </div>
+              <h3 class="ink-3d-med font-editorial text-2xl font-extrabold">The Engineer: Technical</h3>
+              <p class="text-sm leading-relaxed text-ink-muted">
+                Orphaned BOM checker, trailing ANSI Z535.6 / ASD-STE100 / USDA hazard audit, interactive <code class="font-mono font-semibold text-ink">(1)(2)(3)</code> photo callout pins, batch scaling, and 4 print trims plus laminated bench cards.
+              </p>
+            </div>
+            <div class="mt-7 grid grid-cols-2 gap-3 border-t-2 border-gold-mid/35 pt-5">
+              <a href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=the-engineer" onclick="trackCheckout('the-engineer', 'The Engineer: Technical Desktop License', 10)" class="btn-gold !px-4 !py-3">Buy &mdash; $10</a>
+              <a href="../engineer/" class="btn-outline-gold !px-4 !py-3">Details</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heavy Brass-Bound Collector's Trunk ($25 Complete Suite) -->
+    <section id="suite-edition" class="parchment-light border-b-2 border-gold-mid/60 py-20 sm:py-24">
+      <div class="mx-auto max-w-foundry px-5 sm:px-8">
+        <div class="double-frame folio-dark p-8 sm:p-12 lg:p-16">
+          <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+            <div class="space-y-6 lg:col-span-8">
+              <div class="font-mono text-[11px] font-bold uppercase tracking-[0.22em] text-gold-bright">
+                Complete Edition &middot; Save $15 Over Individual Licenses
+              </div>
+              <h2 class="isolate font-editorial text-3xl font-extrabold leading-[1.12] text-vellum sm:text-5xl">
+                The Complete
+                <span class="gold-3d-dark italic" data-text="Authors Suite">Authors Suite</span>
+              </h2>
+              <p class="max-w-2xl text-sm leading-[1.75] text-parchment-mid sm:text-base">
+                Unlock all four desktop studios in a single Stripe-verified checkout. Includes Windows <code class="font-mono text-gold-bright">.exe</code> and macOS <code class="font-mono text-gold-bright">.app</code> installers, shared keychain setup, future updates from your download vault, and native <code class="font-mono text-gold-bright">.json</code> dispatch pairing with the free Field Companion.
+              </p>
+              <ul class="grid grid-cols-1 gap-2.5 pt-2 font-mono text-xs text-vellum sm:grid-cols-2">
+                <li class="flex items-center gap-2.5"><span class="text-gold-bright">&mdash;</span> The Director: Screenplays</li>
+                <li class="flex items-center gap-2.5"><span class="text-gold-bright">&mdash;</span> The Interrogator: Biographies</li>
+                <li class="flex items-center gap-2.5"><span class="text-gold-bright">&mdash;</span> The Provocateur: Fiction + Sci-Fi Lab</li>
+                <li class="flex items-center gap-2.5"><span class="text-gold-bright">&mdash;</span> The Engineer: Technical &amp; Cookbooks</li>
+              </ul>
+            </div>
+
+            <div class="folio-price-box p-7 text-center lg:col-span-4">
+              <div class="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-parchment-mid">All 4 Desktop Studios</div>
+              <div class="isolate mt-3 font-editorial text-6xl font-extrabold">
+                <span class="gold-3d-dark" data-text="$25">$25</span>
+              </div>
+              <div class="mt-2 font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-gold-bright">
+                One-Time Purchase
+              </div>
+              <a
+                href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=authors-suite"
+                onclick="trackCheckout('authors-suite', '49Caliber Complete Authors Suite', 25)"
+                class="btn-gold mt-6 w-full"
+              >
+                Buy Complete Suite
+              </a>
+              <p class="mt-3 text-[11px] text-parchment-mid">
+                Promo codes accepted on Stripe Checkout. Instant access via <a href="../download.html" class="underline hover:text-gold-bright">My Downloads</a>.
+              </p>
+            </div>
           </div>
-          <div class="rounded-xl bg-[#070b14] border border-slate-800 p-4 space-y-1">
-            <div class="font-mono-code text-[11px] font-bold text-cyan-300">Biographies</div>
-            <p class="text-slate-400">2-person <code>[HOST]/[SUBJECT]</code> oral-history interviews &amp; witness shield notes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Field Companion Pairing Band -->
+    <section id="free-companion" class="parchment-hero py-20 sm:py-24">
+      <div class="mx-auto max-w-foundry px-5 sm:px-8">
+        <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
+          <div class="space-y-6 lg:col-span-7">
+            <div class="font-mono text-[11px] font-bold uppercase tracking-[0.22em] text-gold-ink">
+              Included Free Mobile Utility &middot; Android &amp; iOS / Web PWA
+            </div>
+            <h2 class="isolate font-editorial text-3xl font-extrabold leading-[1.12] sm:text-5xl">
+              <span class="ink-3d">49Caliber</span>
+              <span class="gold-3d italic" data-text="Field Companion">Field Companion</span>
+            </h2>
+            <p class="max-w-2xl text-sm leading-[1.75] text-ink-soft sm:text-base">
+              Good material rarely shows up politely at your desk. Switch between <strong class="font-bold text-ink">Tech / Recipe</strong>, <strong class="font-bold text-ink">Biography</strong>, <strong class="font-bold text-ink">Fiction</strong>, and <strong class="font-bold text-ink">Screenplay</strong> modes on your phone&mdash;dictate voice notes, record 2-person interviews, pin <code class="font-mono font-semibold text-gold-ink">(1)(2)(3)</code> callouts on field photos, and export clean <code class="font-mono font-semibold text-gold-ink">.json</code> dispatches directly into any desktop studio.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="https://api-fsnjepkrlq-uc.a.run.app/api/companion/apk" class="btn-gold">
+                Free Android APK
+              </a>
+              <a href="../companion/app/" class="btn-outline-gold">
+                Launch iOS / Web PWA
+              </a>
+              <a href="../companion/" class="inline-flex items-center px-2 py-3 font-mono text-xs font-bold uppercase tracking-[0.14em] text-gold-ink underline underline-offset-4 hover:text-ink">
+                Companion Details
+              </a>
+            </div>
           </div>
-          <div class="rounded-xl bg-[#070b14] border border-slate-800 p-4 space-y-1">
-            <div class="font-mono-code text-[11px] font-bold text-sky-300">Fiction</div>
-            <p class="text-slate-400">Voice scene sparks, POV character twists, Chekhov clues &amp; world axioms.</p>
-          </div>
-          <div class="rounded-xl bg-[#070b14] border border-slate-800 p-4 space-y-1">
-            <div class="font-mono-code text-[11px] font-bold text-emerald-300">Technical</div>
-            <p class="text-slate-400">Workbench BOM parts, culinary yields, ANSI warnings &amp; <code>(1)(2)(3)</code> photo pins.</p>
+
+          <div class="flex justify-center lg:col-span-5 lg:justify-end">
+            <figure class="device-frame max-w-[290px] overflow-hidden rounded-[26px] p-2">
+              <img src="../assets/img/companion/companion-app-live.png" alt="Live capture of the 49Caliber Field Companion mobile app showing Tech/Recipe mode and voice dictation" class="block w-full rounded-[18px]" width="780" height="1688" />
+              <figcaption class="px-2 py-2.5 text-center font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-gold-bright">
+                Actual Mobile PWA Interface
+              </figcaption>
+            </figure>
           </div>
         </div>
       </div>
@@ -416,17 +626,66 @@
 
   </main>
 
-  <footer class="border-t border-slate-800/80 bg-[#05070b] py-10 text-center text-xs text-slate-400 space-y-3">
-    <div class="flex flex-wrap justify-center gap-5 font-semibold text-slate-300">
-      <a href="../interrogator/" class="hover:text-amber-300">The Interrogator</a>
-      <a href="../provocateur/" class="hover:text-amber-300">The Provocateur</a>
-      <a href="../engineer/" class="hover:text-amber-300">The Engineer</a>
-      <a href="../director/" class="hover:text-amber-300">The Director</a>
-      <a href="../companion/" class="text-cyan-300 hover:underline">Field Companion</a>
-      <a href="../download.html" class="hover:text-white">Downloads</a>
+  <!-- Gilded Espresso Colophon Footer -->
+  <footer class="border-t-2 border-gold-mid bg-obsidian py-12 text-parchment">
+    <div class="mx-auto max-w-foundry px-5 sm:px-8">
+      <div class="flex flex-col items-start justify-between gap-6 border-b border-gold-mid/30 pb-8 md:flex-row md:items-center">
+        <div>
+          <div class="isolate font-editorial text-2xl font-extrabold">
+            <span class="gold-3d-dark" data-text="The 49Caliber Authors Suite">The 49Caliber Authors Suite</span>
+          </div>
+          <div class="mt-1 font-mono text-[10px] uppercase tracking-[0.18em] text-parchment-mid">Local-First Desktop Publishing &middot; California</div>
+        </div>
+        <nav aria-label="Footer" class="flex flex-wrap gap-x-6 gap-y-2 text-xs font-semibold uppercase tracking-[0.12em] text-parchment-mid">
+          <a href="../director/" class="hover:text-gold-bright">Director</a>
+          <a href="../interrogator/" class="hover:text-gold-bright">Interrogator</a>
+          <a href="../provocateur/" class="hover:text-gold-bright">Provocateur</a>
+          <a href="../engineer/" class="hover:text-gold-bright">Engineer</a>
+          <a href="../companion/" class="text-gold-bright hover:underline">Field Companion</a>
+          <a href="../download.html" class="hover:text-vellum">My Downloads</a>
+        </nav>
+      </div>
+      <div class="mt-6 flex flex-col justify-between gap-2 font-mono text-[11px] text-parchment-mid sm:flex-row">
+        <p>&copy; 2026 49Caliber Labs, Inc. All rights reserved.</p>
+        <p><a href="../privacy.html" class="underline underline-offset-4 hover:text-gold-bright">Privacy Policy</a></p>
+      </div>
     </div>
-    <p>© 2026 49Caliber Labs, Inc. • California • <a href="../privacy.html" class="underline">Privacy Policy</a></p>
   </footer>
 
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"][data-studio]'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
+      if (!tabs.length) return;
+
+      function activate(key, focusTab) {
+        tabs.forEach(function (tab) {
+          var selected = tab.getAttribute('data-studio') === key;
+          tab.setAttribute('aria-selected', selected ? 'true' : 'false');
+          tab.setAttribute('tabindex', selected ? '0' : '-1');
+          if (selected && focusTab) tab.focus();
+        });
+        panels.forEach(function (panel) {
+          var match = panel.id === 'panel-' + key;
+          panel.hidden = !match;
+        });
+      }
+
+      tabs.forEach(function (tab, idx) {
+        tab.addEventListener('click', function () {
+          activate(tab.getAttribute('data-studio'), false);
+        });
+        tab.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+            e.preventDefault();
+            var nextIdx = e.key === 'ArrowRight' ? (idx + 1) % tabs.length : (idx - 1 + tabs.length) % tabs.length;
+            activate(tabs[nextIdx].getAttribute('data-studio'), true);
+          }
+        });
+      });
+
+      activate('director', false);
+    })();
+  </script>
 </body>
 </html>
