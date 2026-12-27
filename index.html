@@ -129,7 +129,7 @@
       {
         "@type": "SoftwareApplication",
         "name": "Branham Hills Legacy Edition NFL Pool",
-        "url": "https://49caliber.com/nfl-pool/",
+        "url": "https://49caliber.com/branham-hills/",
         "operatingSystem": "Android, Web PWA, iOS Safari",
         "applicationCategory": "EntertainmentApplication",
         "description": "Automated straight-up NFL pick'em league app for commissioners (up to 20 or 50 players) with live ESPN standings, kickoff lockouts, and free contender access.",
@@ -195,14 +195,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "No. BiteWindow Vector7 works out of the box on any phone or browser for 50-state NOAA tides, USGS river flow, barometric pressure, solunar bite windows, and offline fishing regulations. Pairing a 915 MHz pocket LoRa radio over Bluetooth or USB-C is completely optional for boaters and canyon anglers who want off-grid texting where cell coverage drops to zero."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do players in my NFL pool have to pay or create passwords?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Only the League Commissioner buys the app ($10 for up to 20 contenders, or $20 for up to 50 contenders). Every invited friend, family member, or coworker joins and submits weekly straight-up picks completely free without account passwords or ads. All pool editions are strictly non-gambling entertainment and bragging-rights trackers."
             }
           },
           {
@@ -409,13 +401,36 @@
       margin: 0 auto;
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 6px 24px;
+      gap: 20px 28px;
+    }
+    .menu-category {
+      display: flex;
+      flex-direction: column;
+    }
+    .menu-cat-title {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--sky);
+      padding: 4px 8px 8px;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.35);
+      margin-bottom: 2px;
+    }
+    .menu-cat-title--amber {
+      color: var(--amber-light);
+      border-bottom-color: rgba(245, 158, 11, 0.38);
+    }
+    .menu-cat-title--emerald {
+      color: var(--emerald-light);
+      border-bottom-color: rgba(16, 185, 129, 0.38);
     }
     .mobile-drawer a {
       display: block;
       padding: 9px 8px;
       border-bottom: 1px solid var(--border);
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 600;
       color: var(--text-body);
       transition: color 140ms ease;
@@ -1175,23 +1190,38 @@
 
     <div id="mobile-nav-drawer" class="mobile-drawer">
       <div class="menu-grid">
-        <a href="./authors-suite/" onclick="closeMobileNav()" style="color: var(--amber-light);">49Caliber Authors Suite</a>
-        <a href="./interrogator/" onclick="closeMobileNav()">The Interrogator: Biographies</a>
-        <a href="./provocateur/" onclick="closeMobileNav()">The Provocateur: Fiction</a>
-        <a href="./engineer/" onclick="closeMobileNav()">The Engineer: Manuals &amp; Cookbooks</a>
-        <a href="./director/" onclick="closeMobileNav()">The Director: Screenplays</a>
-        <a href="./companion/" onclick="closeMobileNav()" style="color: var(--emerald-light);">Authors Mobile Companion (Free)</a>
-        <a href="./nfl-pool/" onclick="closeMobileNav()">Branham Hills NFL Pool</a>
-        <a href="./bitewindow/" onclick="closeMobileNav()">BiteWindow Vector7 Fishing</a>
-        <a href="./tokenreupper/" onclick="closeMobileNav()">TokenReUpper: Multi-LLM Guardrail</a>
-        <a href="./azurereupper/" onclick="closeMobileNav()">AzureReUpper: 60-Day FinOps</a>
-        <a href="./umpire-pool/" onclick="closeMobileNav()">Umpire Pool (Free Open-Source)</a>
-        <a href="./ace10/" onclick="closeMobileNav()">ACE-10 Architect Council</a>
-        <a href="./tools/" onclick="closeMobileNav()">Free Calculators</a>
-        <a href="./rf-broadband.html" onclick="closeMobileNav()">915 MHz RF &amp; Antenna Lab</a>
-        <a href="./hydro-telemetry.html" onclick="closeMobileNav()">Hydrology Telemetry</a>
-        <a href="./team.html" onclick="closeMobileNav()">About the Founder</a>
-        <a href="https://oriongeneral.com/" target="_blank" rel="noopener noreferrer" onclick="closeMobileNav()">OrionGC Construction &nearr;</a>
+        <div class="menu-category">
+          <div class="menu-cat-title menu-cat-title--amber">Authors Suite &amp; Writing Studios</div>
+          <a href="./authors-suite/" onclick="closeMobileNav()" style="color: var(--amber-light);">49Caliber Authors Suite</a>
+          <a href="./interrogator/" onclick="closeMobileNav()">The Interrogator: Biographies</a>
+          <a href="./provocateur/" onclick="closeMobileNav()">The Provocateur: Fiction</a>
+          <a href="./engineer/" onclick="closeMobileNav()">The Engineer: Manuals &amp; Cookbooks</a>
+          <a href="./director/" onclick="closeMobileNav()">The Director: Screenplays</a>
+          <a href="./companion/" onclick="closeMobileNav()" style="color: var(--emerald-light);">Authors Mobile Companion (Free)</a>
+        </div>
+
+        <div class="menu-category">
+          <div class="menu-cat-title">Sports &amp; Outdoor Apps</div>
+          <a href="./branham-hills/" onclick="closeMobileNav()">Branham Hills NFL Pool</a>
+          <a href="./bitewindow/" onclick="closeMobileNav()">BiteWindow Vector7 Fishing</a>
+          <a href="./umpire-pool/" onclick="closeMobileNav()" style="color: var(--emerald-light);">Umpire Pool (Free Open-Source)</a>
+        </div>
+
+        <div class="menu-category">
+          <div class="menu-cat-title menu-cat-title--emerald">AI, FinOps &amp; Dev Tools (Free MIT)</div>
+          <a href="./tokenreupper/" onclick="closeMobileNav()">TokenReUpper: Multi-LLM Guardrail</a>
+          <a href="./azurereupper/" onclick="closeMobileNav()">AzureReUpper: 60-Day FinOps</a>
+          <a href="./ace10/" onclick="closeMobileNav()">ACE-10 Architect Council</a>
+          <a href="./tools/" onclick="closeMobileNav()">Free Calculators &amp; Tools</a>
+        </div>
+
+        <div class="menu-category">
+          <div class="menu-cat-title">RF Lab &amp; Company</div>
+          <a href="./rf-broadband.html" onclick="closeMobileNav()">915 MHz RF &amp; Antenna Lab</a>
+          <a href="./hydro-telemetry.html" onclick="closeMobileNav()">Hydrology Telemetry</a>
+          <a href="./team.html" onclick="closeMobileNav()">About the Founder</a>
+          <a href="https://oriongeneral.com/" target="_blank" rel="noopener noreferrer" onclick="closeMobileNav()">OrionGC Construction &nearr;</a>
+        </div>
       </div>
     </div>
   </header>
@@ -1246,7 +1276,7 @@
             <div class="aud-jump">Explore Authors Suite &rarr;</div>
           </a>
 
-          <a href="./nfl-pool/" class="audience-card">
+          <a href="./branham-hills/" class="audience-card">
             <div>
               <div class="aud-tag" style="color: var(--sky);">Sunday Commissioners</div>
               <h3>Family, Office &amp; Club NFL Pools</h3>
@@ -1443,53 +1473,9 @@
         </div>
       </article>
 
-      <!-- Shelf Part B: Flagship Mobile & Web Apps -->
-      <div class="studio-grid" style="margin-bottom: 0;">
-        <!-- Branham Hills NFL Pool -->
-        <article id="nfl-pool-card" class="product-card">
-          <div>
-            <div class="card-top-meta">
-              <span class="price-pill sky">COMMISSIONER LICENSE &bull; PLAYERS JOIN FREE</span>
-              <span class="platform-tag">Android + iPhone/Web PWA</span>
-            </div>
-            <h3>Branham Hills Legacy Edition NFL Pool</h3>
-            <p class="replaces-line">Replaces Sunday spreadsheet headaches and missing group-text picks&mdash;invited players join free.</p>
-
-            <div class="shot-grid-4">
-              <div class="shot-thumb" onclick="openLightbox('assets/img/nfl-pool-live-matrix.png', 'Live NFL Scoreboard &amp; Weekly Pick Matrix')">
-                <img src="assets/img/nfl-pool-live-matrix.png" alt="Branham Hills NFL Pool Live Score Matrix" loading="lazy">
-              </div>
-              <div class="shot-thumb" onclick="openLightbox('assets/img/nfl-pool-weekly-picks.png', 'Tap-to-Pick Weekly Matchup Sheet')">
-                <img src="assets/img/nfl-pool-weekly-picks.png" alt="Branham Hills NFL Pool Weekly Pick Sheet" loading="lazy">
-              </div>
-              <div class="shot-thumb" onclick="openLightbox('assets/img/nfl-pool-season-standings.png', 'Automated Season Standings &amp; Weekly Winners')">
-                <img src="assets/img/nfl-pool-season-standings.png" alt="Branham Hills NFL Pool Season Standings" loading="lazy">
-              </div>
-              <div class="shot-thumb" onclick="openLightbox('assets/img/nfl-pool-32-team-themes.png', '32 NFL Team Themes &amp; Weekly Dispatches')">
-                <img src="assets/img/nfl-pool-32-team-themes.png" alt="Branham Hills NFL Pool 32 Team Themes" loading="lazy">
-              </div>
-            </div>
-
-            <ul class="clean-bullets">
-              <li><strong>Zero Contender Passwords or Fees:</strong> You buy once as Commissioner; up to 20 or 50 players pick free on any phone.</li>
-              <li><strong>Automatic Kickoff Locks &amp; Live ESPN Scoring:</strong> Monday Night tiebreakers, Friday/Tuesday recaps, and 32 team themes.</li>
-              <li><strong>Strictly Non-Gambling Entertainment:</strong> Built for family, office, and community bragging rights with zero ads ever.</li>
-            </ul>
-          </div>
-
-          <div class="card-actions">
-            <a href="https://buy.stripe.com/5kQ14mcxR3Z16BubUf4wM01" onclick="trackCheckout('nfl-pool-std', 'Branham Hills NFL Pool Standard', 10)" class="btn btn-amber btn-sm">
-              Buy Standard (&le;20) &mdash; $10
-            </a>
-            <a href="https://buy.stripe.com/4gMcN469tanp9NG3nJ4wM02" onclick="trackCheckout('nfl-pool-league', 'NFL Pool League 50', 20)" class="btn btn-sky btn-sm">
-              Buy League (&le;50) &mdash; $20
-            </a>
-            <a href="./nfl-pool/" class="btn btn-secondary btn-sm">Details &rarr;</a>
-          </div>
-        </article>
-
-        <!-- BiteWindow Vector7 -->
-        <article id="bitewindow-product-card" class="product-card">
+      <!-- Shelf Part B: Flagship Mobile & Web App (BiteWindow Vector7) -->
+      <article id="bitewindow-product-card" class="product-card" style="margin-bottom: 0; border-color: rgba(56, 189, 248, 0.35);">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; align-items: center;">
           <div>
             <div class="card-top-meta">
               <span class="price-pill sky">OFFLINE TIDES, RIVER FLOW &amp; SOLUNAR</span>
@@ -1497,40 +1483,38 @@
             </div>
             <h3>BiteWindow Vector7</h3>
             <p class="replaces-line">Replaces five weather, tide, and river-gauge browser tabs with one offline fishing screen.</p>
-
-            <div class="shot-grid-4">
-              <div class="shot-thumb" onclick="openLightbox('assets/img/bitewindow-360-horizon.png', 'BiteWindow 24-Hour Bite, Tide &amp; Barometer Dial')">
-                <img src="assets/img/bitewindow-360-horizon.png" alt="BiteWindow Vector7 24-Hour Bite and Tide Dial" loading="lazy">
-              </div>
-              <div class="shot-thumb" onclick="openLightbox('assets/img/bitewindow-6gauge-dashboard.png', '6-Gauge Water Temp, Wind, Barometer &amp; Solunar HUD')">
-                <img src="assets/img/bitewindow-6gauge-dashboard.png" alt="BiteWindow Vector7 6-Gauge Fishing Dashboard" loading="lazy">
-              </div>
-              <div class="shot-thumb" onclick="openLightbox('assets/img/tactical-hydro-telemetry.png', '50-State Live USGS River &amp; NOAA Tidal Flow')">
-                <img src="assets/img/tactical-hydro-telemetry.png" alt="BiteWindow Vector7 Live USGS Streamflow and Tides" loading="lazy">
-              </div>
-              <div class="shot-thumb" onclick="openLightbox('assets/img/bitewindow-terminal-rigging.png', 'Water-Clarity Rigging Blueprints &amp; Bag Limits')">
-                <img src="assets/img/bitewindow-terminal-rigging.png" alt="BiteWindow Vector7 Rigging Blueprints and Rules" loading="lazy">
-              </div>
-            </div>
-
             <ul class="clean-bullets">
               <li><strong>All 50 States on One Screen:</strong> Live USGS river flows, NOAA tides, barometric trends, and major/minor solunar bite windows.</li>
               <li><strong>Works Where Cell Service Dies:</strong> Caches trip telemetry + state bag/slot rules offline; no hardware required.</li>
               <li><strong>Optional Off-Grid Radio Pairing:</strong> Connects to pocket 915 MHz LoRa radios to text waypoints across cell-dead canyons.</li>
             </ul>
+            <div class="card-actions" style="margin-top: 16px;">
+              <a href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=bitewindow" onclick="trackCheckout('bitewindow', 'BiteWindow Vector7', 10)" class="btn btn-amber btn-sm">
+                Buy Web / APK &mdash; $10
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=com.caliber49labs.bitewindow" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                Google Play &nearr;
+              </a>
+              <a href="./bitewindow/" class="btn btn-secondary btn-sm">Details &rarr;</a>
+            </div>
           </div>
 
-          <div class="card-actions">
-            <a href="https://buy.stripe.com/4gM3cv1io9n43Nfa0H7g400" onclick="trackCheckout('bitewindow', 'BiteWindow Vector7', 10)" class="btn btn-amber btn-sm">
-              Buy Web / APK &mdash; $10
-            </a>
-            <a href="https://play.google.com/store/apps/details?id=com.caliber49labs.bitewindow" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-              Google Play &nearr;
-            </a>
-            <a href="./bitewindow/" class="btn btn-secondary btn-sm">Details &rarr;</a>
+          <div class="shot-grid-4" style="grid-template-columns: repeat(2, 1fr);">
+            <div class="shot-thumb" onclick="openLightbox('assets/img/bitewindow-360-horizon.png', 'BiteWindow 24-Hour Bite, Tide &amp; Barometer Dial')">
+              <img src="assets/img/bitewindow-360-horizon.png" alt="BiteWindow Vector7 24-Hour Bite and Tide Dial" loading="lazy">
+            </div>
+            <div class="shot-thumb" onclick="openLightbox('assets/img/bitewindow-6gauge-dashboard.png', '6-Gauge Water Temp, Wind, Barometer &amp; Solunar HUD')">
+              <img src="assets/img/bitewindow-6gauge-dashboard.png" alt="BiteWindow Vector7 6-Gauge Fishing Dashboard" loading="lazy">
+            </div>
+            <div class="shot-thumb" onclick="openLightbox('assets/img/tactical-hydro-telemetry.png', '50-State Live USGS River &amp; NOAA Tidal Flow')">
+              <img src="assets/img/tactical-hydro-telemetry.png" alt="BiteWindow Vector7 Live USGS Streamflow and Tides" loading="lazy">
+            </div>
+            <div class="shot-thumb" onclick="openLightbox('assets/img/bitewindow-terminal-rigging.png', 'Water-Clarity Rigging Blueprints &amp; Bag Limits')">
+              <img src="assets/img/bitewindow-terminal-rigging.png" alt="BiteWindow Vector7 Rigging Blueprints and Rules" loading="lazy">
+            </div>
           </div>
-        </article>
-      </div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -1762,11 +1746,6 @@
         </div>
 
         <div class="faq-item">
-          <h3>Do players in my NFL pool have to pay or create accounts?</h3>
-          <p><strong>Never.</strong> Only the League Commissioner buys the edition matching their roster size (up to 20 or up to 50 players). Every invited friend, relative, or coworker submits weekly picks completely free with no password drama. Strictly non-gambling entertainment.</p>
-        </div>
-
-        <div class="faq-item">
           <h3>How do instant downloads, re-downloads, and free updates work?</h3>
           <p>Right after Stripe checkout, your signed download and web unlock appear immediately at <a href="./download.html" style="color: var(--sky); text-decoration: underline;">My Downloads</a>. Switch computers or phones years later? Enter your receipt email on that page for a 1-click re-download link including all v1.x updates.</p>
         </div>
@@ -1944,6 +1923,13 @@
     </div>
   </div>
 
+  <!-- Community & Customer Reviews -->
+  <section id="reviews" class="section-band">
+    <div class="container">
+      <div data-reviews-widget data-limit="4" data-heading="Customer &amp; Season Player Reviews"></div>
+    </div>
+  </section>
+
   <!-- Clean Footer with Verified Corporate Credentials -->
   <footer class="site-footer">
     <div class="container">
@@ -1955,8 +1941,12 @@
             <div style="font-size: 12px;">Purpose built apps and technical software solutions for work and play</div>
           </div>
         </div>
-        <button type="button" onclick="openDownloadsModal()" class="btn btn-secondary btn-sm">Downloads</button>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="./reviews.html" class="btn btn-secondary btn-sm">Reviews</a>
+          <button type="button" onclick="openDownloadsModal()" class="btn btn-secondary btn-sm">Downloads</button>
+        </div>
       </div>
+      <script src="/assets/js/reviews-widget.js"></script>
 
       <div class="footer-links">
         <a href="./authors-suite/">Authors Suite</a>
@@ -1965,7 +1955,7 @@
         <a href="./engineer/">The Engineer</a>
         <a href="./director/">The Director</a>
         <a href="./companion/">Authors Mobile Companion</a>
-        <a href="./nfl-pool/">NFL Pool</a>
+        <a href="./branham-hills/">Branham Hills NFL Pool</a>
         <a href="./bitewindow/">BiteWindow</a>
         <a href="./tokenreupper/">TokenReUpper</a>
         <a href="./azurereupper/">AzureReUpper</a>
