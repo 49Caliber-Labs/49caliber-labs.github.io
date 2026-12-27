@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Branham Hills Legacy Edition NFL Pool | Standard &amp; League Commercial Editions</title>
+    <meta
+      name="description"
+      content="Run a 40-year-tradition straight-up NFL football pool with zero ads, lifetime updates, the on-board Commish personality, and automated Friday, Sunday & Tuesday email dispatches. Standard (up to 20 contenders) or League (up to 50 contenders)."
+    />
+    <meta name="theme-color" content="#1b3a2b" />
+    <meta property="og:title" content="Branham Hills Legacy Edition NFL Pool — Commercial Editions" />
+    <meta
+      property="og:description"
+      content="One-time lifetime license. Zero ads ever. All invited players join free. Features the on-board Commish personality and authentic weekly BroadSheet email dispatches."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://49caliber.com/branham-hills/" />
+    <meta property="og:url" content="https://49caliber.com/branham-hills/" />
+    <meta property="og:image" content="https://49caliber.com/branham-hills/assets/hero-phone-gameday.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google tag (gtag.js) — Production 49caliber.com only; skipped on localhost/file -->
+    <script>
+      (function () {
+        var h = window.location.hostname;
+        var p = window.location.protocol;
+        var isLocal =
+          p === 'file:' ||
+          p === 'capacitor:' ||
+          h === 'localhost' ||
+          h === '127.0.0.1';
+        if (!isLocal) {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-W81F0VN40N';
+          document.head.appendChild(s);
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = function () { window.dataLayer.push(arguments); };
+          window.gtag('js', new Date());
+          window.gtag('set', 'linker', {
+            domains: ['49caliber.com', 'www.49caliber.com', 'caliber-labs.web.app', 'caliber-labs.firebaseapp.com', '49caliber-labs.github.io'],
+            accept_incoming: true
+          });
+          window.gtag('config', 'G-W81F0VN40N');
+          window.gtag('config', 'G-6S9T9EQYT6');
+          window.trackCheckout = function (sku, itemName, priceUsd) {
+            if (typeof window.gtag === 'function') {
+              window.gtag('event', 'begin_checkout', {
+                currency: 'USD',
+                value: priceUsd,
+                items: [{ item_id: sku, item_name: itemName, price: priceUsd, quantity: 1 }]
+              });
+            }
+          };
+        }
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Courier+Prime:wght@400;700&family=Inter:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/branham-hills/styles.css" />
+  </head>
+  <body>
+    <!-- Reusable 40th Anniversary Gold Star Seal (exact geometry from AnniversaryBadge.tsx) -->
+    <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+      <defs>
+        <linearGradient id="annivGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#FFFBEB" />
+          <stop offset="15%" stop-color="#FDE68A" />
+          <stop offset="45%" stop-color="#F59E0B" />
+          <stop offset="75%" stop-color="#D97706" />
+          <stop offset="100%" stop-color="#92400E" />
+        </linearGradient>
+        <radialGradient id="annivInnerDisc" cx="50%" cy="45%" r="50%">
+          <stop offset="0%" stop-color="#FFFBEB" />
+          <stop offset="55%" stop-color="#FEF3C7" />
+          <stop offset="85%" stop-color="#FDE68A" />
+          <stop offset="100%" stop-color="#F59E0B" />
+        </radialGradient>
+        <symbol id="anniversary-seal" viewBox="0 0 64 64">
+          <polygon
+            points="32.0,1.5 36.0,6.8 41.4,3.0 43.6,9.2 49.9,7.3 50.1,13.9 56.7,14.1 54.8,20.4 61.0,22.6 57.2,28.0 62.5,32.0 57.2,36.0 61.0,41.4 54.8,43.6 56.7,49.9 50.1,50.1 49.9,56.7 43.6,54.8 41.4,61.0 36.0,57.2 32.0,62.5 28.0,57.2 22.6,61.0 20.4,54.8 14.1,56.7 13.9,50.1 7.3,49.9 9.2,43.6 3.0,41.4 6.8,36.0 1.5,32.0 6.8,28.0 3.0,22.6 9.2,20.4 7.3,14.1 13.9,13.9 14.1,7.3 20.4,9.2 22.6,3.0 28.0,6.8"
+            fill="url(#annivGoldGrad)"
+            stroke="#78350F"
+            stroke-width="0.85"
+            stroke-linejoin="round"
+          />
+          <circle cx="32" cy="32" r="23" fill="url(#annivInnerDisc)" stroke="#B45309" stroke-width="0.8" />
+          <circle cx="32" cy="32" r="20.5" fill="none" stroke="#92400E" stroke-width="0.6" stroke-dasharray="2,1.6" opacity="0.8" />
+          <text x="32" y="26.5" text-anchor="middle" fill="#451A03" font-size="12.5" font-weight="900" font-family="Inter, Arial, sans-serif">40th</text>
+          <text x="32" y="35" text-anchor="middle" fill="#78350F" font-size="4.4" font-weight="900" letter-spacing="0.08em" font-family="Inter, Arial, sans-serif">ANNIVERSARY</text>
+          <text x="32" y="41" text-anchor="middle" fill="#92400E" font-size="3.6" font-weight="800" letter-spacing="0.05em" font-family="Inter, Arial, sans-serif">1986–2026</text>
+        </symbol>
+      </defs>
+    </svg>
+
+    <!-- ================================================================
+         STICKY APP-STYLE HEADER + LIVE SCOREBOARD TICKER
+         ================================================================ -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-link" aria-label="Branham Hills Legacy Edition NFL Pool Home">
+          <div class="brand-icon" aria-hidden="true">🏈</div>
+          <div class="brand-text">
+            <div class="brand-title-row">
+              <span class="brand-title">Branham Hills Legacy Edition</span>
+              <svg class="anniv-seal" aria-label="40th Anniversary 1986–2026"><use href="#anniversary-seal" /></svg>
+            </div>
+            <span class="brand-subtitle">40th Season NFL Pool • Straight-Up • Zero Ads Ever</span>
+          </div>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#in-action" class="nav-pill">In Action</a>
+          <a href="#commish" class="nav-pill">The Commish</a>
+          <a href="#dispatches" class="nav-pill">Email Dispatches</a>
+          <a href="#editions" class="nav-pill nav-pill--gold">Compare Editions →</a>
+        </nav>
+
+        <button
+          id="mobile-menu-btn"
+          class="mobile-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          ☰
+        </button>
+      </div>
+
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+        <a href="#in-action" class="nav-pill">In Action (Phones &amp; Computers)</a>
+        <a href="#commish" class="nav-pill">On-Board Commish Personality</a>
+        <a href="#dispatches" class="nav-pill">Weekly Email Dispatches</a>
+        <a href="#editions" class="nav-pill nav-pill--gold">Compare Editions →</a>
+      </nav>
+
+      <!-- Live Scoreboard Ticker (City/Region names only — Don's Code!) -->
+      <div class="ticker-bar" aria-label="Sample live NFL scoreboard ticker">
+        <div class="container ticker-inner">
+          <div class="ticker-label">
+            <span class="ticker-dot" aria-hidden="true"></span>
+            <span>Week 6 Wire</span>
+          </div>
+          <div class="ticker-viewport">
+            <div class="ticker-track">
+              <span class="ticker-chip">Denver <strong>17</strong> @ Seattle <strong>14</strong> <span class="ticker-status">FINAL</span></span>
+              <span class="ticker-chip">Washington <strong>17</strong> @ San Francisco <strong>23</strong> <span class="ticker-status ticker-status--live">MNF FINAL</span></span>
+              <span class="ticker-chip">Baltimore <strong>10</strong> @ Cleveland <strong>13</strong> <span class="ticker-status">FINAL</span></span>
+              <span class="ticker-chip">Indianapolis <strong>20</strong> @ Tennessee <strong>26</strong> <span class="ticker-status">FINAL</span></span>
+              <span class="ticker-chip">Philadelphia <strong>14</strong> @ Carolina <strong>25</strong> <span class="ticker-status">FINAL</span></span>
+              <span class="ticker-chip">LA Rams <strong>16</strong> @ Arizona <strong>18</strong> <span class="ticker-status">FINAL</span></span>
+              <span class="ticker-chip">Week 6 Crown: <strong>Jessica 9–5</strong> <span class="ticker-status ticker-status--live">CERTIFIED</span></span>
+              <!-- Duplicate for seamless loop -->
+              <span class="ticker-chip">Denver <strong>17</strong> @ Seattle <strong>14</strong> <span class="ticker-status">FINAL</span></span>
+              <span class="ticker-chip">Washington <strong>17</strong> @ San Francisco <strong>23</strong> <span class="ticker-status ticker-status--live">MNF FINAL</span></span>
+              <span class="ticker-chip">Baltimore <strong>10</strong> @ Cleveland <strong>13</strong> <span class="ticker-status">FINAL</span></span>
+              <span class="ticker-chip">Indianapolis <strong>20</strong> @ Tennessee <strong>26</strong> <span class="ticker-status">FINAL</span></span>
+              <span class="ticker-chip">Philadelphia <strong>14</strong> @ Carolina <strong>25</strong> <span class="ticker-status">FINAL</span></span>
+              <span class="ticker-chip">LA Rams <strong>16</strong> @ Arizona <strong>18</strong> <span class="ticker-status">FINAL</span></span>
+              <span class="ticker-chip">Week 6 Crown: <strong>Jessica 9–5</strong> <span class="ticker-status ticker-status--live">CERTIFIED</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ================================================================
+           SECTION 1: HERO
+           ================================================================ -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow eyebrow--gold">⭐ 40-Year Tradition • Commercial Editions (1986–2026)</span>
+            <h1>
+              Your NFL Pool Deserves a <span class="gold-text">Real Commish</span> &amp; Real Dispatches.
+            </h1>
+            <p class="hero-lead">
+              Built from forty straight seasons of neighborhood football bragging rights, the
+              <strong>Branham Hills Legacy Edition NFL Pool</strong> pairs zero-login mobile straight-up
+              picks with an on-board Commish personality, the Umpire Penalty Jar, and automated
+              Friday, Sunday &amp; Tuesday BroadSheet email dispatches.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#editions" class="btn btn--gold">Compare Editions →</a>
+              <a href="#dispatches" class="btn btn--ghost-light">Read an Actual Dispatch</a>
+            </div>
+
+            <div class="hero-trust-strip">
+              <span class="hero-trust-item"><span class="check">✓</span> Set Up Roster Once — Automated All Season</span>
+              <span class="hero-trust-item"><span class="check">✓</span> One-Time Lifetime License</span>
+              <span class="hero-trust-item"><span class="check">✓</span> Invited Players Always Join Free</span>
+              <span class="hero-trust-item"><span class="check">✓</span> Zero Ads Ever</span>
+              <span class="hero-trust-item"><span class="check">✓</span> Web, PWA &amp; Android APK</span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-photo-frame">
+              <img
+                src="/branham-hills/assets/hero-phone-gameday.png"
+                alt="Friends smiling and locking in straight-up NFL pool picks on their phones in a sunlit living room on Sunday afternoon"
+              />
+              <div class="hero-photo-caption">
+                <span>Zero-login picks in 15 seconds from any couch or phone.</span>
+                <span class="pill">Live Sunday Slate</span>
+              </div>
+            </div>
+
+            <!-- Interactive straight-up mini pick preview (City/Region only — Don's Code!) -->
+            <div class="mini-pick-sheet" aria-label="Interactive straight-up pick demo">
+              <div class="mini-pick-header">
+                <span class="mini-pick-title">Try It • Straight-Up Weekly Picks (No Spreads)</span>
+                <span id="hero-pick-counter" class="mini-pick-counter">3/3 Locked</span>
+              </div>
+              <div class="mini-pick-body">
+                <div class="pick-row" data-pick-game="1">
+                  <button type="button" class="pick-btn is-picked" data-team="San Francisco" aria-pressed="true">
+                    <span>San Francisco</span><span class="pick-badge">PICKED ✓</span>
+                  </button>
+                  <span class="pick-vs">@</span>
+                  <button type="button" class="pick-btn" data-team="Atlanta" aria-pressed="false">
+                    <span>Atlanta</span><span class="pick-badge">TAP</span>
+                  </button>
+                </div>
+                <div class="pick-row" data-pick-game="2">
+                  <button type="button" class="pick-btn is-picked" data-team="LA Rams" aria-pressed="true">
+                    <span>LA Rams</span><span class="pick-badge">PICKED ✓</span>
+                  </button>
+                  <span class="pick-vs">@</span>
+                  <button type="button" class="pick-btn" data-team="Seattle" aria-pressed="false">
+                    <span>Seattle</span><span class="pick-badge">TAP</span>
+                  </button>
+                </div>
+                <div class="pick-row" data-pick-game="3">
+                  <button type="button" class="pick-btn" data-team="Kansas City" aria-pressed="false">
+                    <span>Kansas City</span><span class="pick-badge">TAP</span>
+                  </button>
+                  <span class="pick-vs">@</span>
+                  <button type="button" class="pick-btn is-picked" data-team="Buffalo" aria-pressed="true">
+                    <span>Buffalo</span><span class="pick-badge">PICKED ✓</span>
+                  </button>
+                </div>
+              </div>
+              <div class="mini-pick-footer">
+                <span id="hero-pick-status">Locked: San Francisco • LA Rams • Buffalo</span>
+                <span class="status-pill">City Names Only!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SECTION 2: PEOPLE ENGAGED ON PHONES & COMPUTERS
+           ================================================================ -->
+      <section id="in-action" class="section section--paper">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow eyebrow--green">📱💻 Built for Every Screen on Game Day</span>
+            <h2>From Sunday Couches to Tuesday Morning Coffee</h2>
+            <p>
+              No clunky spreadsheets, no forgotten passwords, and no app-store hoops for your players.
+              Send one league link and everyone picks, trash-talks, and reads the weekly BroadSheet
+              right from their phone, tablet, or laptop.
+            </p>
+          </div>
+
+          <div class="gallery-grid">
+            <article class="gallery-card">
+              <div class="gallery-img-wrap">
+                <img
+                  src="/branham-hills/assets/group-phones-pizza.png"
+                  alt="Multi-generational family and friends laughing over pizza on Monday Night Football while checking the green-and-gold pool app on their phones"
+                />
+                <span class="gallery-tag">Monday Night Pizza • Phones</span>
+              </div>
+              <div class="gallery-body">
+                <h3>Built for Real Leagues &amp; Family Banter</h3>
+                <p>
+                  Compare picks right at the table, follow the live MNF showdown together, and keep
+                  20 or 50 friends connected in the Locker Room chat all season long.
+                </p>
+              </div>
+            </article>
+
+            <article class="gallery-card">
+              <div class="gallery-img-wrap">
+                <div class="device-scene" role="img" aria-label="Laptop showing the green-and-gold Legacy Leaderboard Matrix and Admin Hub controls">
+                  <span class="gallery-tag">The Commish Desk • Laptop</span>
+                  <div class="laptop-shell">
+                    <div class="laptop-screen">
+                      <div class="mini-matrix">
+                        <div class="mini-matrix-topbar">
+                          <span class="mini-matrix-brand">🏈 Legacy Matrix • Wk 6</span>
+                          <span class="mini-matrix-pill">✉ Gmail Dispatch</span>
+                        </div>
+                        <div class="mini-matrix-tabs">
+                          <span>Picks</span>
+                          <span class="is-on">Standings</span>
+                          <span>Commish</span>
+                          <span>Dispatches</span>
+                          <span>Admin</span>
+                        </div>
+                        <table class="mini-matrix-table">
+                          <thead>
+                            <tr><th>RK</th><th>CONTENDER</th><th>WK1</th><th>WK4</th><th>WK6</th><th>PTS</th></tr>
+                          </thead>
+                          <tbody>
+                            <tr><td>#1</td><td><strong>Rudy</strong></td><td><span class="mini-matrix-chip">👑13</span></td><td>9</td><td>7</td><td><strong>59</strong></td></tr>
+                            <tr><td>#2</td><td><strong>Lanny</strong></td><td>11</td><td>10</td><td>6</td><td><strong>58</strong></td></tr>
+                            <tr class="is-gold"><td>#3👑</td><td>Jessica</td><td>11</td><td>9</td><td><span class="mini-matrix-chip">👑9</span></td><td>57</td></tr>
+                            <tr><td>#4</td><td>Elvis (Bot)</td><td>10</td><td>9</td><td>7</td><td><strong>56</strong></td></tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div class="laptop-base"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="gallery-body">
+                <h3>One-Click Admin Hub &amp; Legacy Matrix</h3>
+                <p>
+                  Track every contender week by week on a full-width green-and-gold matrix, review
+                  pick sheets, and push formatted Gmail dispatches from your laptop.
+                </p>
+              </div>
+            </article>
+
+            <article class="gallery-card">
+              <div class="gallery-img-wrap">
+                <div class="device-scene" role="img" aria-label="Tablet and smartphone displaying the Week 6 Legacy Edition BroadSheet email dispatch">
+                  <span class="gallery-tag">Tuesday Morning • BroadSheet</span>
+                  <div class="tablet-duo">
+                    <div class="mini-tablet">
+                      <div class="mini-broadsheet">
+                        <div class="mini-bs-head">
+                          <span class="k">Dispatch 3 of 3 • Weekly Final</span>
+                          <div class="t">LEGACY EDITION</div>
+                        </div>
+                        <div class="mini-bs-podium">
+                          <div class="mini-bs-box mini-bs-box--g">👑 #1<br />Jessica<br />9–5</div>
+                          <div class="mini-bs-box mini-bs-box--s">🥈 T-#2<br />Brian • Don<br />8–6</div>
+                          <div class="mini-bs-box mini-bs-box--b">📊 Top<br />Rudy<br />59 pts</div>
+                        </div>
+                        <div class="mini-bs-lines">
+                          <span></span>
+                          <span></span>
+                          <span class="short"></span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mini-phone">
+                      <div class="mini-phone-screen">
+                        <div class="mini-phone-alert">Inbox • 6:00 AM</div>
+                        <div class="mini-phone-score">Week 6<br />Crown:<br />Jessica 9–5</div>
+                        <div class="mini-phone-sub">PDF • DOCX</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="gallery-body">
+                <h3>Inbox Gold Every Friday, Sunday &amp; Tuesday</h3>
+                <p>
+                  Every dispatch arrives formatted like a championship BroadSheet—with podium cards,
+                  cumulative crown standings, and PDF/DOCX attachments ready to print.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Season-Long Autopilot Highlight -->
+          <div class="autopilot-band" aria-label="Full season automation overview">
+            <div class="autopilot-head">
+              <span class="eyebrow eyebrow--gold">⚙️ Built-In Master Clock • Zero Weekly Babysitting</span>
+              <h3>Set Up Your Roster Once. Fully Automated All Season.</h3>
+              <p>
+                No Sunday scorekeeping, no chasing late sheets, and no Tuesday math. The Commissioner
+                sets the initial roster once in the Setup Wizard—the built-in Master Clock runs the
+                entire 18-week season automatically.
+              </p>
+            </div>
+            <div class="autopilot-grid">
+              <div class="autopilot-step">
+                <span class="autopilot-num">Step 01</span>
+                <strong>One-Time Roster Setup</strong>
+                <span>Add your contenders once, pick your rules, and share one private league link.</span>
+              </div>
+              <div class="autopilot-step">
+                <span class="autopilot-num">Step 02</span>
+                <strong>Auto Kickoff Lock &amp; Live Scores</strong>
+                <span>Every NFL matchup locks at its exact kickoff and pulls live scores automatically.</span>
+              </div>
+              <div class="autopilot-step">
+                <span class="autopilot-num">Step 03</span>
+                <strong>Auto Standings &amp; Week Rollover</strong>
+                <span>Outright wins, MNF tiebreakers, optional Vegas autofills, and next week’s slate advance by themselves.</span>
+              </div>
+              <div class="autopilot-step">
+                <span class="autopilot-num">Step 04</span>
+                <strong>Auto Weekly Dispatches</strong>
+                <span>Friday, Sunday, and Tuesday BroadSheet emails generate on schedule with zero weekly grunt work.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Highlight Callout 1 (swap cleanly with a real contender quote anytime) -->
+          <div class="callout-quote callout-quote--light" aria-label="Automation product highlight">
+            <span class="callout-quote-mark" aria-hidden="true">“</span>
+            <div class="callout-quote-body">
+              <p class="callout-quote-text">
+                Set the roster once and forget the spreadsheets—kickoff locks, live scores, standings,
+                and weekly dispatches run automatically from Week 1 through Week 18.
+              </p>
+              <span class="callout-quote-tag">Built-In Master Clock • Full-Season Automation</span>
+            </div>
+          </div>
+
+          <div class="platform-strip" aria-label="Supported platforms and features">
+            <span class="platform-chip">📱 iPhone &amp; iPad PWA</span>
+            <span class="platform-chip">🤖 Android PWA &amp; APK</span>
+            <span class="platform-chip">💻 Mac &amp; Windows Browser</span>
+            <span class="platform-chip">🎨 32 NFL Team Themes</span>
+            <span class="platform-chip">🔐 Zero-Login Player Links</span>
+            <span class="platform-chip">📄 PDF &amp; DOCX BroadSheets</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SECTION 3: ON-BOARD COMMISH PERSONALITY & 40-YEAR LORE
+           ================================================================ -->
+      <section id="commish" class="section section--forest">
+        <div class="container">
+          <div class="section-header section-header--dark">
+            <span class="eyebrow eyebrow--gold">⚾ On-Board Commish Personality</span>
+            <h2>Not Another Soulless Sports Spreadsheet</h2>
+            <p>
+              Every commercial edition ships with forty years of authentic umpire authority,
+              dry wit, rotating Commish quotes, the honorary Penalty Jar, and an autonomous Vegas
+              favorite bot named Elvis.
+            </p>
+          </div>
+
+          <div class="commish-layout">
+            <div class="commish-tribute-card">
+              <div class="commish-head">
+                <div class="commish-avatar" aria-hidden="true">⚾</div>
+                <div>
+                  <span class="eyebrow eyebrow--gold">Branham Hills Lore Vault</span>
+                  <h3>The Consultant’s Corner</h3>
+                  <p>Built from 40 consecutive seasons • 1986–2026</p>
+                </div>
+              </div>
+
+              <p class="lore-copy">
+                Most pool sites give you a sterile grid of checkboxes and forget your friends exist.
+                Branham Hills grew out of Little League dugouts, volunteer umpires, Sunday doughnut
+                shops, and Monday Night pizza booths—so the software talks like a real Commissioner
+                who actually watches the games and knows your league’s history.
+              </p>
+              <p class="lore-copy">
+                Whether you keep the classic Branham Hills lore or customize your Admin Name,
+                Consultant Name, Bot Name, and Penalty Jar inside the Setup Wizard, the Crew Chief
+                delivers sharp, good-natured commentary on every upset, tiebreaker heartbreaker,
+                and Thursday Night donut card.
+              </p>
+              <div class="commish-callout">
+                <strong>Don’s Code — Four Simple Rules:</strong> Straight-up winners only (no
+                spreads). Monday Night combined points break 1st-place ties only. Individual kickoff
+                locks. City, state, or region names only—never mascots!
+              </div>
+            </div>
+
+            <!-- Interactive Quote Vault -->
+            <div class="quote-vault" aria-live="polite">
+              <div class="quote-vault-header">
+                <span class="quote-vault-label">📜 Commish Archive Quote Vault</span>
+                <span id="quote-counter" class="quote-counter">1 / 10</span>
+              </div>
+
+              <div class="quote-filter-row" role="group" aria-label="Filter Commish quotes by category">
+                <button type="button" class="quote-filter-btn is-active" data-quote-filter="all">All Decrees</button>
+                <button type="button" class="quote-filter-btn" data-quote-filter="authority">Authority</button>
+                <button type="button" class="quote-filter-btn" data-quote-filter="rules">Rules &amp; Mascot Ban</button>
+                <button type="button" class="quote-filter-btn" data-quote-filter="roasts">Cellar Roasts</button>
+                <button type="button" class="quote-filter-btn" data-quote-filter="elvis">Legend of Elvis</button>
+              </div>
+
+              <div class="quote-stage">
+                <p id="quote-text" class="quote-text">“If I pick better than You, Or you pick better than Me, I'm still Commish....anyone want this Job?”</p>
+                <div id="quote-meta" class="quote-meta">— The Commish • 2018 Week 1 Dispatch • Umpire Authority</div>
+              </div>
+
+              <div class="quote-actions">
+                <span class="quote-note">Rotates automatically inside your weekly email dispatches.</span>
+                <button id="next-quote-btn" type="button" class="btn btn--forest">Pull Next Decree →</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="personality-grid">
+            <div class="personality-card">
+              <div class="card-emoji" aria-hidden="true">🚩</div>
+              <h4>The Umpire Penalty Jar</h4>
+              <p>
+                Log late picks, mascot slips, bad excuses, and “I object!” moments as honorary
+                Penalty Flags—purely comedic bragging rights with zero cash value.
+              </p>
+            </div>
+            <div class="personality-card">
+              <div class="card-emoji" aria-hidden="true">🕶️</div>
+              <h4>Elvis — Autonomous Vegas Bot</h4>
+              <p>
+                Toggle ON/OFF anytime and rename the bot for your league. Elvis auto-picks consensus
+                favorites so human contenders have a benchmark to beat every week.
+              </p>
+            </div>
+            <div class="personality-card">
+              <div class="card-emoji" aria-hidden="true">🎙️</div>
+              <h4>Optional Gemini Crew Chief AI</h4>
+              <p>
+                Paste your own Gemini API key for custom witty write-ups (hard-capped at 20/day),
+                or run 100% locally with the built-in deterministic BroadSheet engine.
+              </p>
+            </div>
+          </div>
+
+          <!-- Product Highlight Callout 2 (swap cleanly with a real contender quote anytime) -->
+          <div class="callout-quote callout-quote--dark" aria-label="Commish personality product highlight">
+            <span class="callout-quote-mark" aria-hidden="true">“</span>
+            <div class="callout-quote-body">
+              <p class="callout-quote-text">
+                Not another run-of-the-mill pick’em grid—forty years of genuine league history, dry
+                umpire wit, and real Commish personality built straight into the software.
+              </p>
+              <span class="callout-quote-tag">Branham Hills Heritage • 40 Seasons (1986–2026)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SECTION 4: ACTUAL WEEKLY EMAIL DISPATCHES SHOWCASE
+           ================================================================ -->
+      <section id="dispatches" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow eyebrow--green">📰 Actual Output From the App</span>
+            <h2>Three Weekly Email Dispatches Your League Will Actually Open</h2>
+            <p>
+              Inspect real Week 6 BroadSheets styled straight from our Weekly Dispatch Wire—complete
+              with Thursday roll calls, Monday Night showdowns, podium cards, and crown-stamped
+              cumulative standings.
+            </p>
+          </div>
+
+          <div class="wire-banner">
+            <div>
+              <div class="wire-banner-badges">
+                <span class="wire-gold-badge">⭐ 40th Anniversary Season • Est. 1986</span>
+                <span style="font-size:12px;font-weight:700;color:#6ee7b7;">Week 6 BroadSheet Archive</span>
+              </div>
+              <h3>The Weekly Dispatch Wire</h3>
+              <p>Scaled 8.5" × 11" digital dispatches ready for Gmail, PDF export, and DOCX printing.</p>
+            </div>
+
+            <div class="view-mode-toggle" role="group" aria-label="Switch dispatch preview layout">
+              <button type="button" class="view-toggle-btn is-active" data-dispatch-view="inbox">✉ Email Inbox</button>
+              <button type="button" class="view-toggle-btn" data-dispatch-view="broadsheet">📄 8.5" × 11" Sheet</button>
+            </div>
+          </div>
+
+          <div class="slot-selector-panel">
+            <div class="slot-selector-label">Weekly Dispatch Sequence • Click any slot to read</div>
+            <div class="slot-grid">
+              <button type="button" class="slot-card" data-dispatch-slot="friday" aria-pressed="false">
+                <div class="slot-card-top">
+                  <span class="slot-tag">Slot 1 • Preview</span>
+                  <span class="slot-time">FRI 6:05 AM</span>
+                </div>
+                <span class="slot-title">Friday Kickoff Preview</span>
+                <span class="slot-desc">TNF roll call, injury watch &amp; weekend marquee matchups.</span>
+              </button>
+
+              <button type="button" class="slot-card" data-dispatch-slot="sunday" aria-pressed="false">
+                <div class="slot-card-top">
+                  <span class="slot-tag">Slot 2 • Live Race</span>
+                  <span class="slot-time">SUN 9:05 PM</span>
+                </div>
+                <span class="slot-title">Sunday Night Live</span>
+                <span class="slot-desc">Sunday frenzy, upset ledger &amp; MNF showdown split.</span>
+              </button>
+
+              <button type="button" class="slot-card is-active" data-dispatch-slot="tuesday" aria-pressed="true">
+                <div class="slot-card-top">
+                  <span class="slot-tag">Slot 3 • Official Final</span>
+                  <span class="slot-time">TUE 6:00 AM</span>
+                </div>
+                <span class="slot-title">The Weekly Final</span>
+                <span class="slot-desc">Actual Week 6 crown (Jessica 9–5) &amp; full season matrix.</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="dispatch-stage">
+            <div id="dispatch-frame" class="dispatch-frame">
+              <div class="inbox-chrome">
+                <div class="inbox-subject-row">
+                  <div id="inbox-subject" class="inbox-subject">[Branham Hills Pool] The Weekly Final • Week 6 (Jessica Wins, Brian Thinks It’s Basketball)</div>
+                  <span id="inbox-label" class="inbox-label">Dispatch 3 of 3</span>
+                </div>
+                <div class="inbox-meta">
+                  <div class="inbox-sender">
+                    <span class="inbox-avatar" aria-hidden="true">🏈</span>
+                    <span id="inbox-sender">Branham Hills Crew Chief &lt;commish@branhamhills-pool.app&gt;</span>
+                  </div>
+                  <span id="inbox-time">Tue, Oct 20 • 6:00 AM PT</span>
+                </div>
+                <div id="inbox-attachments" class="inbox-attachments"></div>
+              </div>
+              <div id="dispatch-body" class="dispatch-body-shell"></div>
+            </div>
+          </div>
+
+          <div class="dispatch-feature-row">
+            <div class="dispatch-feature-pill">
+              <strong>✉ 1-Click Gmail Draft</strong>
+              <span>Push the formatted HTML BroadSheet straight into Gmail ready to send to your entire roster.</span>
+            </div>
+            <div class="dispatch-feature-pill">
+              <strong>🖨️ Crisp PDF &amp; Editable DOCX</strong>
+              <span>Export print-ready 8.5" × 11" pages for the breakroom wall or tweak notes inside Word.</span>
+            </div>
+            <div class="dispatch-feature-pill">
+              <strong>🧮 Verified Ground-Truth Math</strong>
+              <span>Every win, tiebreaker, crown chip, and cellar citation is calculated directly from locked picks.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SECTION 5: TWO COMMERCIAL EDITIONS PRICING
+           ================================================================ -->
+      <section id="editions" class="section section--paper">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow eyebrow--green">🏆 Simple Lifetime Licensing</span>
+            <h2>Two Commercial Editions. Zero Subscriptions. Zero Ads.</h2>
+            <p>
+              Pay once as the Commissioner. Every single player you invite joins free using your
+              private pool link—season after season, with free updates included.
+            </p>
+          </div>
+
+          <div class="roster-picker">
+            <div class="roster-picker-label">How many contenders are in your pool?</div>
+            <div class="roster-btn-row" role="group" aria-label="Choose your pool size">
+              <button type="button" class="roster-btn" data-roster-size="12">Up to 12</button>
+              <button type="button" class="roster-btn" data-roster-size="20">Up to 20</button>
+              <button type="button" class="roster-btn is-active" data-roster-size="30">21–35 (Office)</button>
+              <button type="button" class="roster-btn" data-roster-size="50">Up to 50</button>
+            </div>
+            <div id="roster-calc-note" class="roster-calc-note">
+              Recommended: League Edition (up to 50 contenders) • One-time Commissioner license. Invited players always join FREE.
+            </div>
+          </div>
+
+          <div class="pricing-grid">
+            <!-- STANDARD EDITION -->
+            <div id="card-standard" class="price-card price-card--standard">
+              <div>
+                <div class="price-tier">Standard Edition • Commercial</div>
+                <h3>Friends &amp; Family Pool</h3>
+                <p class="price-target">Everything you need for tight-knit family, friend, and neighborhood pools.</p>
+
+                <div class="price-amount-row">
+                  <span class="price-amount">$10</span>
+                  <span class="price-term">one-time • lifetime license</span>
+                </div>
+                <span class="price-cap-pill">Up to 20 Human Contenders (+ Optional Elvis Bot)</span>
+
+                <ul class="price-list">
+                  <li><strong>Set up your roster once — fully automated all season</strong></li>
+                  <li>Full on-board Commish personality &amp; 40-year lore vault</li>
+                  <li>Automated Friday, Sunday &amp; Tuesday BroadSheet dispatches</li>
+                  <li>1-click Gmail Draft export + PDF &amp; DOCX generators</li>
+                  <li>Umpire Penalty Jar (honorary non-monetary Flags)</li>
+                  <li>Autonomous Vegas Favorite Bot (toggle ON/OFF &amp; rename)</li>
+                  <li>32 NFL franchise color themes + live ESPN score sync</li>
+                  <li>Zero-login mobile PWA, Web App &amp; signed Android APK</li>
+                  <li>Free lifetime updates • Zero ads ever</li>
+                </ul>
+              </div>
+
+              <a
+                href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=nfl-pool-standard"
+                onclick="if(window.trackCheckout)window.trackCheckout('nfl-pool-std','Branham Hills NFL Pool Standard',10)"
+                class="btn btn--forest price-cta"
+              >
+                Buy Standard Edition →
+              </a>
+            </div>
+
+            <!-- LEAGUE EDITION -->
+            <div id="card-league" class="price-card price-card--league is-recommended">
+              <span class="price-ribbon">Best Value • Office &amp; Club Pools</span>
+              <div>
+                <div class="price-tier">League Edition • Commercial</div>
+                <h3>Office, Club &amp; Community</h3>
+                <p class="price-target">Built for larger workplaces, sports bars, alumni groups, and big family clans.</p>
+
+                <div class="price-amount-row">
+                  <span class="price-amount">$20</span>
+                  <span class="price-term">one-time • lifetime license</span>
+                </div>
+                <span class="price-cap-pill">Up to 50 Human Contenders (+ Optional Elvis Bot)</span>
+
+                <ul class="price-list">
+                  <li><strong>2.5× roster capacity</strong> — up to 50 human contenders</li>
+                  <li><strong>Set up your roster once — fully automated all season</strong></li>
+                  <li>Full on-board Commish personality &amp; 40-year lore vault</li>
+                  <li>Automated Friday, Sunday &amp; Tuesday BroadSheet dispatches</li>
+                  <li>1-click Gmail Draft export + PDF &amp; DOCX generators</li>
+                  <li>Umpire Penalty Jar (honorary non-monetary Flags)</li>
+                  <li>Autonomous Vegas Favorite Bot (toggle ON/OFF &amp; rename)</li>
+                  <li>32 NFL franchise color themes + live ESPN score sync</li>
+                  <li>Zero-login mobile PWA, Web App &amp; signed Android APK</li>
+                  <li>Free lifetime updates • Zero ads ever</li>
+                </ul>
+              </div>
+
+              <a
+                href="https://api-fsnjepkrlq-uc.a.run.app/api/checkout?sku=nfl-pool-league"
+                onclick="if(window.trackCheckout)window.trackCheckout('nfl-pool-league','NFL Pool League 50',20)"
+                class="btn btn--gold price-cta"
+              >
+                Buy League Edition →
+              </a>
+            </div>
+          </div>
+
+          <div class="recovery-bar">
+            <div>
+              <strong>Already purchased a Standard or League license?</strong>
+              <p>Verify your checkout email to unlock the Web App instantly and grab your signed Android APK.</p>
+            </div>
+            <a href="https://49caliber.com/download.html#nfl-pool" class="btn btn--sky">
+              Unlock via Email →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SECTION 6: FAQ & COMPLIANCE CHARTER
+           ================================================================ -->
+      <section id="faq" class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow eyebrow--green">Quick Answers</span>
+            <h2>Before Kickoff</h2>
+            <p>Everything your league asks before locking in Week 1.</p>
+          </div>
+
+          <div class="faq-grid">
+            <div class="faq-card">
+              <h3>Do my players have to pay or create accounts?</h3>
+              <p>
+                No. Only the Commissioner buys a single lifetime license. Everyone you invite
+                opens your private league link, taps their name, and submits picks with zero logins.
+              </p>
+            </div>
+            <div class="faq-card">
+              <h3>Can we rename the Commish, Bot, and Penalty Jar?</h3>
+              <p>
+                Yes. The built-in Setup Wizard lets you configure your Pool Name, Admin/Consultant
+                names, tiebreaker rule (closest overall or Price Is Right), missed-pick policy, and
+                Penalty Jar labels in minutes—without touching code.
+              </p>
+            </div>
+            <div class="faq-card">
+              <h3>Do I need a paid Gemini AI key for weekly dispatches?</h3>
+              <p>
+                No. Out of the box, the built-in deterministic BroadSheet generator runs 100% free
+                with zero API keys. Adding a Gemini API key is optional if you want extra custom AI
+                Crew Chief phrasing (hard-capped at 20/day).
+              </p>
+            </div>
+            <div class="faq-card">
+              <h3>How much weekly work does the Commissioner have to do?</h3>
+              <p>
+                Almost none. Add your initial roster once in the Setup Wizard, and the app runs
+                hands-off all season—locking games at kickoff, syncing live scores, certifying
+                standings, advancing weeks, and generating your Friday, Sunday, and Tuesday
+                dispatches automatically. Zero monthly fees from 49Caliber Labs.
+              </p>
+            </div>
+          </div>
+
+          <div class="compliance-banner">
+            <strong>Strict Non-Gambling &amp; Zero-Ad Guarantee:</strong> Branham Hills Legacy Edition
+            NFL Pool operates strictly as a recreational straight-up pick’em ledger, weekly scoresheet
+            organizer, and bragging-rights tracker. It collects zero wagers, handles zero entry fees or
+            escrow, and pays out zero money. All Penalty Jar citations are purely honorary
+            <em>Penalty Flags</em> with zero cash value. Zero ads ever.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+         FOOTER
+         ================================================================ -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="brand-link">
+            <svg class="anniv-seal anniv-seal--lg" aria-label="40th Anniversary 1986–2026"><use href="#anniversary-seal" /></svg>
+            <div>
+              <div style="font-size:18px;font-weight:900;color:#ffffff;">Branham Hills Legacy Edition NFL Pool</div>
+              <div style="font-size:12.5px;color:#a7f3d0;">49Caliber Labs • Est. 1986 • Zero Ads Ever</div>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <a href="https://49caliber.com/">&larr; 49Caliber Labs Home</a>
+            <a href="https://49caliber.com/nfl-pool/">Launch Web App</a>
+            <a href="https://49caliber.com/download.html#nfl-pool">License Recovery &amp; APK</a>
+            <a href="https://49caliber.com/umpire-pool/">Free Open-Source Umpire Pool</a>
+            <a href="https://49caliber.com/nfl-pool/privacy.html">Privacy Policy</a>
+            <a href="mailto:jthreet@49caliber.com">Support</a>
+          </div>
+        </div>
+
+        <div class="footer-copy">
+          <span>© 2026 49Caliber Labs • Solano County, California</span>
+          <span>Non-wagering entertainment &amp; bragging-rights software • Lifetime updates included</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/branham-hills/app.js" defer></script>
+  </body>
+</html>
