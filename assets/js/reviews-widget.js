@@ -31,7 +31,7 @@
   function mountWidget(el) {
     var product = el.getAttribute('data-product') || '';
     var limit = parseInt(el.getAttribute('data-limit') || '3', 10);
-    var heading = el.getAttribute('data-heading') || 'Verified User &amp; Player Reviews';
+    var heading = el.getAttribute('data-heading') || 'Verified User & Player Reviews';
     var url = product ? API_BASE + '?product=' + encodeURIComponent(product) : API_BASE;
     var writeHref = product ? '/reviews.html?product=' + encodeURIComponent(product) : '/reviews.html';
 
@@ -40,11 +40,11 @@
       '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;">' +
       '<div>' +
       '<div style="font-family:\'JetBrains Mono\',monospace;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#F59E0B;">' +
-      heading +
+      escapeHtml(heading) +
       '</div>' +
       '<div class="rv-summary" style="font-size:13px;color:#CBD5E1;margin-top:2px;">Loading live reviews...</div>' +
       '</div>' +
-      '<a href="' + writeHref + '" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:9px;background:#F59E0B;color:#020617;font-size:12px;font-weight:800;text-decoration:none;">Leave a Review &rarr;</a>' +
+      '<a href="' + escapeHtml(writeHref) + '" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:9px;background:#F59E0B;color:#020617;font-size:12px;font-weight:800;text-decoration:none;">Leave a Review &rarr;</a>' +
       '</div>' +
       '<div class="rv-list" style="display:grid;gap:10px;"></div>' +
       '</div>';
