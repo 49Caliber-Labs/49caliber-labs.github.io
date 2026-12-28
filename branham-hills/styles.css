@@ -1199,6 +1199,78 @@ button {
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
+/* ==========================================================================
+   SUPER BOWL LXI RELEASE PARTY STRIP (ZERO DOLLAR AMOUNTS)
+   ========================================================================== */
+
+.release-party-strip {
+  background: linear-gradient(120deg, #022c22 0%, #064e3b 52%, #0e2017 100%);
+  border-bottom: 2px solid var(--theme-gold);
+  color: #ffffff;
+  padding: 18px 0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+.release-party-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.release-party-copy {
+  flex: 1 1 420px;
+  min-width: 0;
+}
+
+.release-party-badge {
+  display: inline-block;
+  background: rgba(251, 191, 36, 0.18);
+  color: var(--theme-gold-headline);
+  border: 1px solid var(--theme-gold);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.release-party-headline {
+  margin: 0 0 4px;
+  font-size: clamp(1.05rem, 1.9vw, 1.35rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+.release-party-headline strong {
+  color: var(--theme-gold-bright);
+}
+
+.release-party-features {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: rgba(236, 253, 245, 0.9);
+}
+
+.release-party-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.release-party-note {
+  font-size: 11px;
+  color: #a7f3d0;
+  font-weight: 600;
+}
+
 .autopilot-step:hover {
   border-color: var(--theme-gold-bright);
   transform: translateY(-2px);
