@@ -469,6 +469,24 @@
                       '</a>') +
                 '</div>';
 
+      function resolveReviewProductSlug(order) {
+        const key = String((order && (order.sku || order.product || order.productName)) || '').toLowerCase();
+        if (key.includes('bitewindow')) return 'bitewindow';
+        if (key.includes('umpire')) return 'umpire-pool';
+        if (key.includes('nfl')) return 'nfl-pool';
+        if (key.includes('authors-suite')) return 'authors-suite';
+        if (key.includes('interrogator')) return 'interrogator';
+        if (key.includes('provocateur')) return 'provocateur';
+        if (key.includes('engineer')) return 'engineer';
+        if (key.includes('director')) return 'director';
+        if (key.includes('meshmule')) return 'meshmule';
+        if (key.includes('ace10')) return 'ace10';
+        return 'authors-suite';
+      }
+
+      const reviewSlug = resolveReviewProductSlug(order);
+      const reviewHref = '/reviews.html?product=' + encodeURIComponent(reviewSlug);
+
             return (
               '<div class="rounded-2xl border border-[#1E293B] bg-[#0F172A] p-5 space-y-4">' +
                 '<div class="flex flex-wrap items-start justify-between gap-2">' +
@@ -482,6 +500,10 @@
                   (order.maxContenders ? '<span class="px-2.5 py-1 rounded-full text-[11px] font-mono font-bold bg-[#00F0FF]/15 text-[#00F0FF] border border-[#00F0FF]/35">Up to ' + escapeHtml(order.maxContenders) + ' Contenders</span>' : '') +
                 '</div>' +
                 suiteBtnsHtml +
+                '<div class="pt-3 border-t border-[#1E293B] flex flex-wrap items-center justify-between gap-2">' +
+                  '<span class="text-xs text-slate-300">Enjoying it? Enter your purchase email on the review form for the <strong class="text-emerald-300">Verified Buyer</strong> badge.</span>' +
+                  '<a href="' + reviewHref + '" class="inline-flex items-center gap-1 rounded-lg bg-amber-400 hover:bg-amber-300 text-[#020617] text-xs font-extrabold px-3.5 py-2 transition whitespace-nowrap">Leave a Verified Buyer Review &rarr;</a>' +
+                '</div>' +
               '</div>'
             );
           })
