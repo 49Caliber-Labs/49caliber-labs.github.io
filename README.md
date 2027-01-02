@@ -24,7 +24,7 @@ Official corporate storefront, Sub-GHz Canyon DEM & Fresnel link simulator, open
    - **[RX-Only Broadbanding & VNA Antennas](https://49caliber.com/rf-broadband.html)** (`10 MHz–1.2 GHz` passive capture, handheld LoRa tags, IP67 solar rim repeaters).
 3. **Prong 03 — OrionGC Physical Site Execution ([Orion General Contracting, Inc.](https://49caliber-labs.github.io/orion-general-contracting/))**
    - **Corporate & Licensing Identifiers:** `OrionGC` • `CA Corp #6187889` • `CSLB #1004573`.
-   - **30-Year Heavy Civil & Multi-Sector Pedigree (`1995–Present`):** `$10M–$20M` commercial and industrial builds (86,000 SF tilt-up cold storage, stainless brew-vessel rigging, retail & multi-family complexes), zero-downtime healthcare (`OSHPD`/`ICRA`), 260-unit hospitality building-envelope remediation, earthwork/shoring/utilities, and Alcatraz Island restoration training active-duty military and transitioning veterans (DoD SkillBridge / National Park Service).
+   - **30-Year Heavy Civil & Multi-Sector Pedigree (`1995–Present`):** `$10M–$20M` commercial and industrial builds (86,000 SF tilt-up cold storage, stainless brew-vessel setting, retail & multi-family complexes), zero-downtime healthcare (`OSHPD`/`ICRA`), 260-unit hospitality building-envelope remediation, earthwork/shoring/utilities, and Alcatraz Island restoration training active-duty military and transitioning veterans (DoD SkillBridge / National Park Service).
    - **Credentials:** Procore Certified Superintendent, ACI Accredited Course Instructor & Evaluator, 3M Fall Protection Competent Person & Instructor, Journey-Level Carpenter (J.A.T.C.), OSHA 30/10, Lean Construction, CFTT Grade I, EPA/HUD RRP.
 
 ---
