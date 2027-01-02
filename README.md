@@ -1,11 +1,11 @@
-# 49Caliber Labs, Inc. — Official Trident Portal (`49caliber.com`)
+# 49Caliber Labs — Official Trident Portal (`49caliber.com`)
 
 [![Live Portal](https://img.shields.io/badge/Live_Portal-https%3A%2F%2F49caliber.com-00F0FF.svg?labelColor=020617)](https://49caliber.com)
 [![Catalog](https://img.shields.io/badge/Catalog-Commercial_%26_MIT_Open--Source-38BDF8.svg?labelColor=020617)](https://49caliber.com/#prong-software)
 [![GitHub Org](https://img.shields.io/badge/GitHub-49Caliber--Labs-0F172A.svg)](https://github.com/49Caliber-Labs)
 [![Orion Sister Corp](https://img.shields.io/badge/Sister_Corp-Orion_General_Contracting,_Inc.-38BDF8.svg?labelColor=020617)](https://49caliber-labs.github.io/orion-general-contracting/)
 
-Official corporate storefront, Sub-GHz Canyon DEM & Fresnel link simulator, open-source R&D hub, and software catalog for **49Caliber Labs, Inc.** (`CA C-Corp #B20260491034` • `PO Box 44, Vallejo, CA 94590` HUBZone • NVIDIA Inception Member) and sister field-infrastructure corporation **Orion General Contracting, Inc. (`OrionGC`)** (`CA Corp #6187889` • `CSLB #1004573`).
+Official corporate storefront, Sub-GHz Canyon DEM & Fresnel link simulator, open-source R&D hub, and software catalog for **49Caliber Labs** (`CA C-Corp #B20260491034` • `PO Box 44, Vallejo, CA 94590` HUBZone • NVIDIA Inception Member) and sister field-infrastructure corporation **Orion General Contracting, Inc. (`OrionGC`)** (`CA Corp #6187889` • `CSLB #1004573`).
 
 ---
 
@@ -29,4 +29,4 @@ Official corporate storefront, Sub-GHz Canyon DEM & Fresnel link simulator, open
 
 ---
 
-© 2026 **49Caliber Labs, Inc.** • PO Box 44, Vallejo, CA 94590 • [jthreet@49caliber.com](mailto:jthreet@49caliber.com)
+© 2026 **49Caliber Labs** • PO Box 44, Vallejo, CA 94590 • [jthreet@49caliber.com](mailto:jthreet@49caliber.com)

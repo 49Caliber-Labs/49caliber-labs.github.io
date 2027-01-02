@@ -1,4 +1,4 @@
-# 49Caliber Labs, Inc.
+# 49Caliber Labs
 
 > Independent software studio and open-source engineering lab in Northern California (CA C-Corp #B20260491034 • Google Play Developer #6535267808510616058 • NVIDIA Inception Member), founded by Joel D. Threet Jr. Every commercial app is a flat one-time purchase with zero recurring subscriptions, zero ads, and free lifetime support; open-source tools and the Authors Mobile Companion are free. Sister company to [Orion General Contracting, Inc. (OrionGC)](https://oriongeneral.com/) (CA Corp #6187889 • CSLB #1004573).
 
